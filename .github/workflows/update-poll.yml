@@ -1,0 +1,65 @@
+name: Update poll
+
+on:
+  schedule:
+    # Every Monday at 06:00 UTC.
+    - cron: '0 6 * * 1'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: update-poll
+  cancel-in-progress: false
+
+jobs:
+  update:
+    name: Fetch, validate and commit the latest poll
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    outputs:
+      changed: ${{ steps.update.outputs.changed }}
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 24
+      - uses: oven-sh/setup-bun@v2
+      - run: bun install --frozen-lockfile
+
+      # Exits with an error, and writes nothing, if the page cannot be parsed or the poll is invalid.
+      # A failed scheduled run is reported by GitHub to the repository's maintainers.
+      - name: Update data/poll.json
+        id: update
+        run: bun run update-poll
+
+      - name: Check the site with the new data
+        if: steps.update.outputs.changed == 'true'
+        run: |
+          bun run test
+          bun run build
+
+      - name: Commit
+        if: steps.update.outputs.changed == 'true'
+        env:
+          POLL: ${{ steps.update.outputs.poll }}
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add data/poll.json
+          git commit -m "chore(data): update poll to $POLL"
+          git push
+
+  deploy:
+    name: Test and deploy
+    needs: update
+    if: needs.update.outputs.changed == 'true'
+    uses: ./.github/workflows/ci.yml
+    with:
+      ref: main
+    permissions:
+      contents: read
+      pages: write
+      id-token: write

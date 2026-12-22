@@ -1,0 +1,143 @@
+@import 'tailwindcss';
+@import '@skeletonlabs/skeleton';
+@import '@skeletonlabs/skeleton/themes/mint';
+
+/* The site is dark only: `class="dark"` is set on <html> in app.html. */
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* The colour-blind palette is on: app.html sets the attribute from the saved choice before the first paint. */
+@custom-variant colour-blind (&:where([data-palette='colour-blind'], [data-palette='colour-blind'] *));
+
+@theme {
+	/* Self-hosted (Fontsource packages, imported in +layout.svelte). */
+	--font-sans: 'Source Sans 3 Variable', system-ui, -apple-system, 'Segoe UI', Arial, sans-serif;
+	--font-serif: 'Newsreader Variable', Georgia, 'Times New Roman', serif;
+}
+
+/* Neutral greys instead of the mint greens: the party colours are the only colour on the page. */
+[data-theme='mint'] {
+	--typo-base--font-family: var(--font-sans);
+	--radius-base: 0.25rem;
+	--radius-container: 0.375rem;
+
+	--color-surface-50: #f4f4f4;
+	--color-surface-100: #dedede;
+	--color-surface-200: #bdbdbd;
+	--color-surface-300: #a0a0a0;
+	--color-surface-400: #7d7d7d;
+	--color-surface-500: #5c5c5c;
+	--color-surface-600: #474747;
+	--color-surface-700: #363636;
+	--color-surface-800: #262626;
+	--color-surface-900: #1b1b1b;
+	--color-surface-950: #121212;
+
+	--color-primary-50: #ffffff;
+	--color-primary-100: #fbfbfb;
+	--color-primary-200: #f7f7f7;
+	--color-primary-300: #f2f2f2;
+	--color-primary-400: #ececec;
+	--color-primary-500: #e6e6e6;
+	--color-primary-600: #bdbdbd;
+	--color-primary-700: #9a9a9a;
+	--color-primary-800: #6e6e6e;
+	--color-primary-900: #3d3d3d;
+	--color-primary-950: #262626;
+	--color-primary-contrast-dark: #121212;
+	--color-primary-contrast-light: #ffffff;
+}
+
+/* Majority status icons (✕, ⚠ and ✓): the shape carries the meaning, the colour repeats it. */
+:root {
+	--status-no: #ef4444;
+	--status-weak: #f59e0b;
+	--status-yes: #22c55e;
+}
+
+:root[data-palette='colour-blind'] {
+	--status-no: #d55e00;
+	--status-weak: #f0e442;
+	--status-yes: #009e73;
+}
+
+@layer components {
+	/*
+	 * An element showing a party colour sets the custom properties from partyVars() inline and has
+	 * this class. Its styles, and its children's, then use var(--party) and var(--party-ink).
+	 */
+	.party {
+		--party: var(--party-official);
+		--party-ink: #ffffff;
+	}
+
+	:where([data-palette='colour-blind']) .party {
+		--party: var(--party-cb);
+		--party-ink: var(--party-cb-ink);
+	}
+
+	/* Tells apart two parties that share a colour in the colour-blind palette. */
+	:where([data-palette='colour-blind']) .party-hatch {
+		background-image: repeating-linear-gradient(
+			-45deg,
+			color-mix(in srgb, var(--party-ink) 55%, transparent) 0 1.5px,
+			transparent 1.5px 5px
+		);
+	}
+}
+
+@layer base {
+	html {
+		background-color: var(--color-surface-950);
+		-webkit-text-size-adjust: 100%;
+		text-size-adjust: 100%;
+	}
+
+	body {
+		min-height: 100dvh;
+		color: var(--color-surface-50);
+		line-height: 1.5;
+	}
+
+	:focus-visible {
+		outline: 2px solid var(--color-surface-50);
+		outline-offset: 2px;
+	}
+
+	a {
+		color: inherit;
+		text-decoration: underline;
+		text-decoration-color: var(--color-surface-400);
+		text-underline-offset: 0.2em;
+	}
+
+	a:hover {
+		color: var(--color-surface-50);
+		text-decoration-color: currentColor;
+	}
+
+	@media (prefers-reduced-motion: reduce) {
+		*,
+		*::before,
+		*::after {
+			animation-duration: 0.01ms !important;
+			transition-duration: 0.01ms !important;
+			scroll-behavior: auto !important;
+		}
+	}
+}
+
+@utility muted {
+	color: var(--color-surface-200);
+}
+
+/* Small section label: quieter than the serif headings. */
+@utility subhead {
+	font-size: var(--text-sm);
+	font-weight: 600;
+	color: var(--color-surface-200);
+}
+
+/* Text box trimmed to the cap height, so that labels sit exactly in the middle of their badge. */
+@utility trim-cap {
+	text-box: trim-both cap alphabetic;
+}

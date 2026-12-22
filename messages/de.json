@@ -1,0 +1,85 @@
+{
+	"meta.title": "Belgischer Koalitionssimulator",
+	"meta.description": "Bilden Sie Ihre eigene Mehrheit in der belgischen Abgeordnetenkammer, ausgehend von der neuesten Umfrage.",
+
+	"skip.toMain": "Zum Simulator springen",
+
+	"header.title": "Koalitionssimulator",
+	"header.subtitle": "Bilden Sie eine Mehrheit in der belgischen Abgeordnetenkammer, mit einer Sitzprojektion aus der neuesten verfügbaren Umfrage.",
+
+	"lang.label": "Sprache",
+
+	"root.continue": "Weiter auf Deutsch",
+
+	"error.title": "Seite nicht gefunden",
+	"error.back": "Zurück zum Simulator",
+
+	"poll.summary": "Neueste Umfrage: {pollster} für {clients}",
+	"poll.fieldwork": "Befragung: {dates}",
+	"poll.published": "Veröffentlicht am {date}",
+	"poll.publishedFallback": "Befragung beendet am {date} (Veröffentlichungsdatum nicht gefunden)",
+	"poll.source": "Quelle:",
+	"poll.wikipedia": "Umfragetabelle auf Wikipedia (verwendete Version)",
+
+	"source.legend": "Sitzverteilung",
+	"source.calc": "Berechnung dieser Seite",
+	"source.projection": "Projektion von {pollster}",
+	"source.projectionNote": "Sitzprojektion, veröffentlicht von {pollster} am {date}.",
+	"source.noProjection": "Sitze von dieser Seite aus der Umfrage berechnet.",
+
+	"chamber.title": "Abgeordnetenkammer, 150 Sitze",
+	"chamber.description": "{coalition} Sitze in der Koalition, {others} Sitze außerhalb, {unallocated} nicht vergeben.",
+	"chamber.president": "Präsident",
+
+	"summary.heading": "Ihre Koalition",
+	"summary.reached": "Mehrheit erreicht",
+	"summary.none": "Keine Mehrheit",
+	"summary.weak.nl": "Zu wenige NL-Sitze",
+	"summary.weak.fr": "Zu wenige FR-Sitze",
+	"summary.missing_one": "{count} Sitz fehlt zur Mehrheit",
+	"summary.missing_other": "{count} Sitze fehlen zur Mehrheit",
+	"summary.status": "{seats} von 150 Sitzen. {majority}. Niederländische Sprachgruppe: {nl}. Französische Sprachgruppe: {fr}.",
+
+	"group.nl": "Niederländische Sprachgruppe",
+	"group.fr": "Französische Sprachgruppe",
+	"group.nl.short": "NL",
+	"group.fr.short": "FR",
+	"group.count": "{seats} von {size} Sitzen, {needed} nötig",
+	"group.ok": "Mehrheit",
+	"group.missing": "Keine Mehrheit",
+
+	"conflicts.heading": "Gegenseitige Ausschlüsse",
+	"conflicts.warning": "{a} und {b} haben eine gemeinsame Regierung ausgeschlossen ({kind}).",
+	"conflicts.kind.cordon-sanitaire": "Cordon sanitaire",
+	"conflicts.kind.stated-refusal": "erklärte Ablehnung",
+	"conflicts.source": "Quelle",
+
+	"presets.heading": "Mit einer bekannten Koalition starten",
+	"presets.clear": "Koalition leeren",
+
+	"parties.heading": "Parteien",
+	"party.seats_one": "{count} Sitz",
+	"party.seats_other": "{count} Sitze",
+
+	"edit.toggle": "Sitze bearbeiten",
+	"edit.decrease": "Einen Sitz von {party} entfernen ({group})",
+	"edit.increase": "{party} einen Sitz hinzufügen ({group})",
+	"edit.input": "Sitze von {party} ({group})",
+	"edit.reset": "Auf neueste Umfrage zurücksetzen",
+	"edit.unallocated_one": "{count} Sitz ist nicht vergeben.",
+	"edit.unallocated_other": "{count} Sitze sind nicht vergeben.",
+	"edit.full": "Alle 150 Sitze sind vergeben. Um einer Partei mehr Sitze zu geben, entfernen Sie zuerst Sitze bei einer anderen.",
+
+	"palette.toggle": "Farbenblindmodus",
+
+	"share.button": "Teilen",
+	"share.copied": "Link kopiert",
+	"share.failed": "Kopieren fehlgeschlagen: Teilen Sie diese Seite über die Adressleiste.",
+	"share.stale": "Dieser Link wurde mit einer älteren Umfrage erstellt. Seine Sitzänderungen wurden auf die aktuelle Umfrage angewendet.",
+
+	"method.link": "Methode, Quellen und Grenzen: GitHub",
+
+	"footer.licence": "Code unter MIT-Lizenz. Umfragedaten von Wikipedia (CC BY-SA 4.0) und den dort zitierten Quellen.",
+	"footer.logos": "Die Parteilogos gehören den jeweiligen Parteien.",
+	"footer.independent": "Ein unabhängiges Projekt, ohne Verbindung zu Parteien, Umfrageinstituten oder Medien."
+}

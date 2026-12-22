@@ -1,0 +1,227 @@
+{
+	"election": "2024-06-09",
+	"assembly": "chamber",
+	"source": {
+		"publisher": "FPS Interior (SPF Intérieur / FOD Binnenlandse Zaken)",
+		"page": "https://elections.fgov.be/elections-du-9-juin-2024-tableaux-des-resultats",
+		"file": "https://elections.fgov.be/sites/2024.elections.fgov.be/files/inline-files/CK_CEListes_2024.xlsx",
+		"sha256": "45aef2aacca862f9338cc657efb5373c558c035b83cb79ebb632e73c8269e659",
+		"retrieved": "2026-12-21",
+		"notes": "Votes are each list's electoral figure (chiffre électoral / stemcijfer) from the 'Eléments du chiffre électoral' sheets. Lists other than the twelve tracked parties are summed into 'others' (this includes Team Fouad Ahidar in Brussels). Seats come from the official seat-allocation sheets; the East Flanders sheet omits the cd&v column, so its 2 seats are completed from the constituency's 20-seat total."
+	},
+	"constituencies": {
+		"antwerp": {
+			"votes": {
+				"pvda-ptb": 125257,
+				"groen": 90370,
+				"vooruit": 127973,
+				"cdv": 125894,
+				"anders": 70890,
+				"nva": 368877,
+				"vb": 249826,
+				"others": 32100
+			},
+			"seats": {
+				"pvda-ptb": 2,
+				"groen": 2,
+				"vooruit": 3,
+				"cdv": 3,
+				"anders": 1,
+				"nva": 8,
+				"vb": 5
+			}
+		},
+		"east-flanders": {
+			"votes": {
+				"pvda-ptb": 75942,
+				"groen": 103722,
+				"vooruit": 127758,
+				"cdv": 125871,
+				"anders": 119200,
+				"nva": 231470,
+				"vb": 234888,
+				"others": 19806
+			},
+			"seats": {
+				"pvda-ptb": 1,
+				"groen": 2,
+				"vooruit": 3,
+				"cdv": 2,
+				"anders": 2,
+				"nva": 5,
+				"vb": 5
+			}
+		},
+		"west-flanders": {
+			"votes": {
+				"pvda-ptb": 44129,
+				"groen": 45502,
+				"vooruit": 137422,
+				"cdv": 121447,
+				"anders": 65840,
+				"nva": 192037,
+				"vb": 202800,
+				"others": 17878
+			},
+			"seats": {
+				"pvda-ptb": 1,
+				"groen": 1,
+				"vooruit": 3,
+				"cdv": 2,
+				"anders": 1,
+				"nva": 4,
+				"vb": 4
+			}
+		},
+		"flemish-brabant": {
+			"votes": {
+				"pvda-ptb": 57600,
+				"groen": 57395,
+				"vooruit": 98092,
+				"cdv": 93465,
+				"anders": 83744,
+				"nva": 182883,
+				"vb": 119345,
+				"others": 24161
+			},
+			"seats": {
+				"pvda-ptb": 1,
+				"groen": 1,
+				"vooruit": 2,
+				"cdv": 2,
+				"anders": 2,
+				"nva": 4,
+				"vb": 3
+			}
+		},
+		"limburg": {
+			"votes": {
+				"pvda-ptb": 52303,
+				"groen": 27619,
+				"vooruit": 75191,
+				"cdv": 90715,
+				"anders": 40985,
+				"nva": 136606,
+				"vb": 141988,
+				"others": 11367
+			},
+			"seats": {
+				"pvda-ptb": 1,
+				"vooruit": 2,
+				"cdv": 2,
+				"anders": 1,
+				"nva": 3,
+				"vb": 3
+			}
+		},
+		"brussels": {
+			"votes": {
+				"pvda-ptb": 86927,
+				"ecolo": 58645,
+				"ps": 96516,
+				"defi": 34143,
+				"le": 49425,
+				"mr": 120155,
+				"nva": 14472,
+				"vb": 12754,
+				"others": 45889
+			},
+			"seats": {
+				"pvda-ptb": 3,
+				"ecolo": 2,
+				"ps": 4,
+				"defi": 1,
+				"le": 2,
+				"mr": 4
+			}
+		},
+		"hainaut": {
+			"votes": {
+				"pvda-ptb": 103339,
+				"ecolo": 36750,
+				"ps": 213501,
+				"defi": 15189,
+				"le": 114559,
+				"mr": 192759,
+				"nva": 14184,
+				"others": 49570
+			},
+			"seats": {
+				"pvda-ptb": 3,
+				"ps": 6,
+				"le": 3,
+				"mr": 5
+			}
+		},
+		"liege": {
+			"votes": {
+				"pvda-ptb": 91188,
+				"ecolo": 49936,
+				"ps": 137443,
+				"defi": 13816,
+				"le": 103711,
+				"mr": 179296,
+				"nva": 10840,
+				"others": 45685
+			},
+			"seats": {
+				"pvda-ptb": 2,
+				"ecolo": 1,
+				"ps": 3,
+				"le": 3,
+				"mr": 5
+			}
+		},
+		"namur": {
+			"votes": {
+				"pvda-ptb": 31463,
+				"ecolo": 22014,
+				"ps": 52913,
+				"defi": 8151,
+				"le": 90694,
+				"mr": 80042,
+				"nva": 5526,
+				"others": 21372
+			},
+			"seats": {
+				"pvda-ptb": 1,
+				"ps": 1,
+				"le": 3,
+				"mr": 2
+			}
+		},
+		"walloon-brabant": {
+			"votes": {
+				"pvda-ptb": 20221,
+				"ecolo": 23587,
+				"ps": 31741,
+				"defi": 8750,
+				"le": 58077,
+				"mr": 90486,
+				"nva": 5753,
+				"others": 17657
+			},
+			"seats": {
+				"ps": 1,
+				"le": 1,
+				"mr": 3
+			}
+		},
+		"luxembourg": {
+			"votes": {
+				"ecolo": 13506,
+				"ps": 29488,
+				"defi": 3975,
+				"le": 56289,
+				"mr": 54196,
+				"nva": 4413,
+				"others": 13542
+			},
+			"seats": {
+				"ps": 1,
+				"le": 2,
+				"mr": 1
+			}
+		}
+	}
+}

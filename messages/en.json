@@ -1,0 +1,85 @@
+{
+	"meta.title": "Belgian coalition simulator",
+	"meta.description": "Build your own majority in the Belgian Chamber of Representatives, starting from the latest poll.",
+
+	"skip.toMain": "Skip to the simulator",
+
+	"header.title": "Coalition simulator",
+	"header.subtitle": "Build a majority in the Belgian Chamber of Representatives, with seats projected from the latest available poll.",
+
+	"lang.label": "Language",
+
+	"root.continue": "Continue in English",
+
+	"error.title": "Page not found",
+	"error.back": "Back to the simulator",
+
+	"poll.summary": "Latest poll: {pollster} for {clients}",
+	"poll.fieldwork": "Fieldwork {dates}",
+	"poll.published": "Published {date}",
+	"poll.publishedFallback": "Fieldwork ended {date} (publication date not found)",
+	"poll.source": "Source:",
+	"poll.wikipedia": "Wikipedia polling table (revision used)",
+
+	"source.legend": "Seat distribution",
+	"source.calc": "This site's calculation",
+	"source.projection": "{pollster}'s projection",
+	"source.projectionNote": "Seat projection published by {pollster} on {date}.",
+	"source.noProjection": "Seats calculated by this site from the poll.",
+
+	"chamber.title": "Chamber of Representatives, 150 seats",
+	"chamber.description": "{coalition} seats in the coalition, {others} seats outside it, {unallocated} unallocated.",
+	"chamber.president": "President",
+
+	"summary.heading": "Your coalition",
+	"summary.reached": "Majority reached",
+	"summary.none": "No majority",
+	"summary.weak.nl": "Too few NL seats",
+	"summary.weak.fr": "Too few FR seats",
+	"summary.missing_one": "{count} seat short of a majority",
+	"summary.missing_other": "{count} seats short of a majority",
+	"summary.status": "{seats} seats out of 150. {majority}. Dutch-speaking group: {nl}. French-speaking group: {fr}.",
+
+	"group.nl": "Dutch-speaking group",
+	"group.fr": "French-speaking group",
+	"group.nl.short": "NL",
+	"group.fr.short": "FR",
+	"group.count": "{seats} of {size} seats, {needed} needed",
+	"group.ok": "Majority",
+	"group.missing": "No majority",
+
+	"conflicts.heading": "Mutual exclusions",
+	"conflicts.warning": "{a} and {b} have ruled out governing together ({kind}).",
+	"conflicts.kind.cordon-sanitaire": "cordon sanitaire",
+	"conflicts.kind.stated-refusal": "stated refusal",
+	"conflicts.source": "Source",
+
+	"presets.heading": "Start from a known coalition",
+	"presets.clear": "Clear coalition",
+
+	"parties.heading": "Parties",
+	"party.seats_one": "{count} seat",
+	"party.seats_other": "{count} seats",
+
+	"edit.toggle": "Edit seats",
+	"edit.decrease": "Remove one seat from {party} ({group})",
+	"edit.increase": "Add one seat to {party} ({group})",
+	"edit.input": "Seats for {party} ({group})",
+	"edit.reset": "Reset to latest poll",
+	"edit.unallocated_one": "{count} seat is unallocated.",
+	"edit.unallocated_other": "{count} seats are unallocated.",
+	"edit.full": "All 150 seats are allocated. To give a party more seats, first remove seats from another party.",
+
+	"palette.toggle": "Colour-blind mode",
+
+	"share.button": "Share",
+	"share.copied": "Link copied",
+	"share.failed": "Copying failed: use the address bar to share this page.",
+	"share.stale": "This link was made with an older poll. Its seat changes have been applied to the current poll.",
+
+	"method.link": "Method, sources and limitations: GitHub",
+
+	"footer.licence": "Code under the MIT licence. Poll data from Wikipedia (CC BY-SA 4.0) and the sources it cites.",
+	"footer.logos": "Party logos belong to their parties.",
+	"footer.independent": "An independent project, not affiliated with any party, pollster or media outlet."
+}

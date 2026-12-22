@@ -1,0 +1,470 @@
+[
+	{
+		"id": "pvda-ptb",
+		"short": {
+			"en": "PVDA-PTB",
+			"fr": "PVDA-PTB",
+			"nl": "PVDA-PTB",
+			"de": "PVDA-PTB"
+		},
+		"name": {
+			"en": "Workers' Party of Belgium",
+			"fr": "Parti du travail de Belgique",
+			"nl": "Partij van de Arbeid van België",
+			"de": "Partei der Arbeit Belgiens"
+		},
+		"color": "#EF4135",
+		"colorSource": {
+			"url": "https://www.pvda.be/",
+			"note": "Main brand colour in the stylesheets of pvda.be and ptb.be, and the red of the party logo.",
+			"retrieved": "2026-12-22"
+		},
+		"colorBlind": {
+			"color": "vermillion",
+			"hatched": true
+		},
+		"groups": ["nl", "fr"],
+		"brusselsGroup": "fr",
+		"order": 1,
+		"pollLabels": ["PVDA", "PTB", "PVDA/PTB", "PVDA-PTB", "PTB-PVDA"],
+		"logo": {
+			"file": "logos/pvda-ptb.svg",
+			"source": "https://commons.wikimedia.org/wiki/File:PVDAPTB-2022-icon-profile01.svg",
+			"author": "Secretariaat PVDA, Ukulelevillain",
+			"license": "CC BY-SA 4.0",
+			"licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+			"note": "Licensed CC BY-SA 4.0 on Wikimedia Commons and redistributed unmodified under the same licence. The logo remains a trademark of the party.",
+			"retrieved": "2026-12-21"
+		}
+	},
+	{
+		"id": "ecolo",
+		"short": {
+			"en": "Ecolo",
+			"fr": "Ecolo",
+			"nl": "Ecolo",
+			"de": "Ecolo"
+		},
+		"name": {
+			"en": "Ecolo",
+			"fr": "Ecolo",
+			"nl": "Ecolo",
+			"de": "Ecolo"
+		},
+		"color": "#09B876",
+		"colorSource": {
+			"url": "https://ecolo.be/",
+			"note": "The \"--primary\" colour in the ecolo.be stylesheet.",
+			"retrieved": "2026-12-22"
+		},
+		"colorBlind": {
+			"color": "yellow",
+			"hatched": true
+		},
+		"groups": ["fr"],
+		"brusselsGroup": "fr",
+		"order": 2,
+		"pollLabels": ["Eco", "Ecolo"],
+		"logo": {
+			"file": "logos/ecolo.svg",
+			"source": "https://commons.wikimedia.org/wiki/File:Ecolo_Logo.svg",
+			"author": "Unknown author",
+			"license": "Public domain",
+			"note": "Marked as public domain on Wikimedia Commons. A viewBox attribute was added so that the image scales; the artwork is unchanged. The logo remains a trademark of the party and is shown only to identify it.",
+			"retrieved": "2026-12-22"
+		}
+	},
+	{
+		"id": "groen",
+		"short": {
+			"en": "Groen",
+			"fr": "Groen",
+			"nl": "Groen",
+			"de": "Groen"
+		},
+		"name": {
+			"en": "Groen",
+			"fr": "Groen",
+			"nl": "Groen",
+			"de": "Groen"
+		},
+		"color": "#00A34C",
+		"colorSource": {
+			"url": "https://www.groen.be/",
+			"note": "Main brand colour in the groen.be stylesheet.",
+			"retrieved": "2026-12-22"
+		},
+		"colorBlind": {
+			"color": "bluishGreen",
+			"hatched": false
+		},
+		"groups": ["nl"],
+		"brusselsGroup": "nl",
+		"order": 3,
+		"pollLabels": ["Groen"],
+		"logo": {
+			"file": "logos/groen.svg",
+			"source": "https://commons.wikimedia.org/wiki/File:Groen_logo_2022.svg",
+			"author": "Groen",
+			"license": "Public domain",
+			"note": "Marked as public domain on Wikimedia Commons. The logo remains a trademark of the party and is shown only to identify it.",
+			"retrieved": "2026-12-21"
+		}
+	},
+	{
+		"id": "ps",
+		"short": {
+			"en": "PS",
+			"fr": "PS",
+			"nl": "PS",
+			"de": "PS"
+		},
+		"name": {
+			"en": "Socialist Party",
+			"fr": "Parti socialiste",
+			"nl": "Socialistische Partij",
+			"de": "Sozialistische Partei"
+		},
+		"color": "#FF0000",
+		"colorSource": {
+			"url": "https://www.ps.be/",
+			"note": "The red of the party logo, also used in the ps.be stylesheet.",
+			"retrieved": "2026-12-22"
+		},
+		"colorBlind": {
+			"color": "vermillion",
+			"hatched": false
+		},
+		"groups": ["fr"],
+		"brusselsGroup": "fr",
+		"order": 4,
+		"pollLabels": ["PS"],
+		"logo": {
+			"file": "logos/ps.svg",
+			"source": "https://commons.wikimedia.org/wiki/File:Socialist_Party_(Belgium)_logo.svg",
+			"author": "Parti socialiste",
+			"license": "Public domain",
+			"note": "Marked as public domain on Wikimedia Commons. The logo remains a trademark of the party and is shown only to identify it.",
+			"retrieved": "2026-12-22"
+		}
+	},
+	{
+		"id": "vooruit",
+		"short": {
+			"en": "Vooruit",
+			"fr": "Vooruit",
+			"nl": "Vooruit",
+			"de": "Vooruit"
+		},
+		"name": {
+			"en": "Vooruit",
+			"fr": "Vooruit",
+			"nl": "Vooruit",
+			"de": "Vooruit"
+		},
+		"color": "#FF2900",
+		"colorSource": {
+			"url": "https://www.vooruit.org/",
+			"note": "Main brand colour in the vooruit.org stylesheet, and the colour of the party logo.",
+			"retrieved": "2026-12-22"
+		},
+		"colorBlind": {
+			"color": "orange",
+			"hatched": true
+		},
+		"groups": ["nl"],
+		"brusselsGroup": "nl",
+		"order": 5,
+		"pollLabels": ["Vooruit"],
+		"logo": {
+			"file": "logos/vooruit.svg",
+			"source": "https://commons.wikimedia.org/wiki/File:Vooruit_logo_(2020).svg",
+			"author": "Vooruit",
+			"license": "Public domain",
+			"note": "Marked as public domain on Wikimedia Commons. The logo remains a trademark of the party and is shown only to identify it.",
+			"retrieved": "2026-12-21"
+		}
+	},
+	{
+		"id": "defi",
+		"short": {
+			"en": "DéFI",
+			"fr": "DéFI",
+			"nl": "DéFI",
+			"de": "DéFI"
+		},
+		"name": {
+			"en": "DéFI",
+			"fr": "DéFI",
+			"nl": "DéFI",
+			"de": "DéFI"
+		},
+		"color": "#EC017F",
+		"colorSource": {
+			"url": "https://www.defi.be/",
+			"note": "Main brand colour in the defi.be stylesheet.",
+			"retrieved": "2026-12-22"
+		},
+		"colorBlind": {
+			"color": "reddishPurple",
+			"hatched": false
+		},
+		"groups": ["fr"],
+		"brusselsGroup": "fr",
+		"order": 6,
+		"pollLabels": ["DéFI", "DeFI"],
+		"logo": {
+			"file": "logos/defi.svg",
+			"source": "https://commons.wikimedia.org/wiki/File:DéFI_logo.svg",
+			"author": "DéFI",
+			"license": "Public domain",
+			"note": "Marked as public domain on Wikimedia Commons. The logo remains a trademark of the party and is shown only to identify it.",
+			"retrieved": "2026-12-22"
+		}
+	},
+	{
+		"id": "le",
+		"short": {
+			"en": "LE",
+			"fr": "LE",
+			"nl": "LE",
+			"de": "LE"
+		},
+		"name": {
+			"en": "Les Engagés",
+			"fr": "Les Engagés",
+			"nl": "Les Engagés",
+			"de": "Les Engagés"
+		},
+		"color": "#00E6D2",
+		"colorSource": {
+			"url": "https://www.lesengages.be/",
+			"note": "Main brand colour in the lesengages.be stylesheet, and the turquoise of the party logo.",
+			"retrieved": "2026-12-22"
+		},
+		"colorBlind": {
+			"color": "bluishGreen",
+			"hatched": true
+		},
+		"groups": ["fr"],
+		"brusselsGroup": "fr",
+		"order": 7,
+		"pollLabels": ["LE", "Les Engagés"],
+		"logo": {
+			"file": "logos/le.svg",
+			"source": "https://commons.wikimedia.org/wiki/File:Logo_les_Engagés_2022.svg",
+			"author": "Lenny Ellipse",
+			"license": "Public domain",
+			"note": "Marked as public domain on Wikimedia Commons. The logo remains a trademark of the party and is shown only to identify it.",
+			"retrieved": "2026-12-22"
+		}
+	},
+	{
+		"id": "cdv",
+		"short": {
+			"en": "CD&V",
+			"fr": "CD&V",
+			"nl": "CD&V",
+			"de": "CD&V"
+		},
+		"name": {
+			"en": "Christian Democratic and Flemish",
+			"fr": "Chrétiens-démocrates et flamands",
+			"nl": "Christen-Democratisch en Vlaams",
+			"de": "Christlich-Demokratisch und Flämisch"
+		},
+		"color": "#FF6000",
+		"colorSource": {
+			"url": "https://www.cdenv.be/",
+			"note": "The brand orange in the cdenv.be stylesheet (\"--plyr-color-main\"), and the colour of the party logo.",
+			"retrieved": "2026-12-22"
+		},
+		"colorBlind": {
+			"color": "orange",
+			"hatched": false
+		},
+		"groups": ["nl"],
+		"brusselsGroup": "nl",
+		"order": 8,
+		"pollLabels": ["CD&V"],
+		"logo": {
+			"file": "logos/cdv.svg",
+			"source": "https://commons.wikimedia.org/wiki/File:Logo_of_the_Christian_Democratic_and_Flemish_(2022).svg",
+			"author": "Christen-Democratisch en Vlaams",
+			"license": "Public domain",
+			"note": "Marked as public domain on Wikimedia Commons. The logo remains a trademark of the party and is shown only to identify it.",
+			"retrieved": "2026-12-21"
+		}
+	},
+	{
+		"id": "anders",
+		"short": {
+			"en": "Anders",
+			"fr": "Anders",
+			"nl": "Anders",
+			"de": "Anders"
+		},
+		"name": {
+			"en": "Anders (formerly Open Vld)",
+			"fr": "Anders (anciennement Open Vld)",
+			"nl": "Anders (voorheen Open Vld)",
+			"de": "Anders (ehemals Open Vld)"
+		},
+		"color": "#4038FF",
+		"colorSource": {
+			"url": "https://www.anders.be/",
+			"note": "Main brand colour in the anders.be stylesheet, and the colour of the party logo.",
+			"retrieved": "2026-12-22"
+		},
+		"colorBlind": {
+			"color": "skyBlue",
+			"hatched": false
+		},
+		"groups": ["nl"],
+		"brusselsGroup": "nl",
+		"order": 9,
+		"pollLabels": ["Anders", "Open Vld"],
+		"logo": {
+			"file": "logos/anders.svg",
+			"source": "https://commons.wikimedia.org/wiki/File:Anders_logo_grijs.svg",
+			"author": "Anders",
+			"license": "Public domain",
+			"note": "Marked as public domain on Wikimedia Commons. The logo remains a trademark of the party and is shown only to identify it.",
+			"retrieved": "2026-12-21"
+		}
+	},
+	{
+		"id": "mr",
+		"short": {
+			"en": "MR",
+			"fr": "MR",
+			"nl": "MR",
+			"de": "MR"
+		},
+		"name": {
+			"en": "Reformist Movement",
+			"fr": "Mouvement réformateur",
+			"nl": "Reformistische Beweging",
+			"de": "Reformbewegung"
+		},
+		"color": "#002EFF",
+		"colorSource": {
+			"url": "https://www.mr.be/",
+			"note": "Main brand colour in the mr.be stylesheet, and the blue of the party logo.",
+			"retrieved": "2026-12-22"
+		},
+		"colorBlind": {
+			"color": "blue",
+			"hatched": false
+		},
+		"groups": ["fr"],
+		"brusselsGroup": "fr",
+		"order": 10,
+		"pollLabels": ["MR"],
+		"logo": {
+			"file": "logos/mr.svg",
+			"source": "https://commons.wikimedia.org/wiki/File:Mouvement_réformateur_2023.svg",
+			"author": "Mouvement réformateur",
+			"license": "Public domain",
+			"note": "Marked as public domain on Wikimedia Commons. The logo remains a trademark of the party and is shown only to identify it.",
+			"retrieved": "2026-12-21"
+		}
+	},
+	{
+		"id": "nva",
+		"short": {
+			"en": "N-VA",
+			"fr": "N-VA",
+			"nl": "N-VA",
+			"de": "N-VA"
+		},
+		"name": {
+			"en": "New Flemish Alliance",
+			"fr": "Alliance néo-flamande",
+			"nl": "Nieuw-Vlaamse Alliantie",
+			"de": "Neu-Flämische Allianz"
+		},
+		"color": "#FCBD1B",
+		"colorSource": {
+			"url": "https://commons.wikimedia.org/wiki/File:Logo_of_the_New_Flemish_Alliance.svg",
+			"note": "The yellow of the party logo. n-va.be refuses automated requests, so its stylesheet could not be checked.",
+			"retrieved": "2026-12-22"
+		},
+		"colorBlind": {
+			"color": "yellow",
+			"hatched": false
+		},
+		"groups": ["nl"],
+		"brusselsGroup": "nl",
+		"order": 11,
+		"pollLabels": ["N-VA"],
+		"logo": {
+			"file": "logos/nva.svg",
+			"source": "https://commons.wikimedia.org/wiki/File:Logo_of_the_New_Flemish_Alliance.svg",
+			"author": "Nieuw-Vlaamse Alliantie",
+			"license": "Public domain",
+			"note": "Marked as public domain on Wikimedia Commons. The logo remains a trademark of the party and is shown only to identify it.",
+			"retrieved": "2026-12-21"
+		}
+	},
+	{
+		"id": "vb",
+		"short": {
+			"en": "VB",
+			"fr": "VB",
+			"nl": "VB",
+			"de": "VB"
+		},
+		"name": {
+			"en": "Vlaams Belang",
+			"fr": "Vlaams Belang",
+			"nl": "Vlaams Belang",
+			"de": "Vlaams Belang"
+		},
+		"color": "#FFE500",
+		"colorSource": {
+			"url": "https://www.vlaamsbelang.org/",
+			"note": "The yellow of the party logo on vlaamsbelang.org, also \"--color2\" in its stylesheet.",
+			"retrieved": "2026-12-22"
+		},
+		"colorBlind": {
+			"color": "blue",
+			"hatched": true
+		},
+		"groups": ["nl"],
+		"brusselsGroup": "nl",
+		"order": 12,
+		"pollLabels": ["VB", "Vlaams Belang"],
+		"logo": null,
+		"logoNote": "No freely licensed version of the logo exists on Wikimedia Commons (the English Wikipedia copy is non-free), so a text badge is shown."
+	},
+	{
+		"id": "others",
+		"short": {
+			"en": "Others",
+			"fr": "Autres",
+			"nl": "Andere",
+			"de": "Andere"
+		},
+		"name": {
+			"en": "Other parties",
+			"fr": "Autres partis",
+			"nl": "Andere partijen",
+			"de": "Andere Parteien"
+		},
+		"color": "#707782",
+		"colorSource": {
+			"note": "No official colour: a neutral grey chosen by this site."
+		},
+		"colorBlind": {
+			"color": "grey",
+			"hatched": false
+		},
+		"groups": ["nl", "fr"],
+		"brusselsGroup": "fr",
+		"order": 13,
+		"isOthers": true,
+		"pollLabels": ["Others", "TFA", "Team Fouad Ahidar"],
+		"logo": null
+	}
+]

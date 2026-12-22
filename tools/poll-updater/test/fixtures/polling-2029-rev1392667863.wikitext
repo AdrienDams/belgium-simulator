@@ -1,0 +1,1075 @@
+{{Short description|none}}
+Various organisations continually conduct opinion polls to gauge voter intention in anticipation of the next Belgian federal and regional elections. The elections are expected to take place on the same day in 2029.<ref>{{cite web|url=https://www.vlaanderen.be/over-de-overheid/verkiezingen-in-vlaanderen|title=Verkiezingen in Vlaanderen|language=nl-BE}}</ref> The results of nationwide polls are usually numerically split into the three [[Communities, regions, and language areas of Belgium|Belgian regions]]: [[Flanders]], [[Brussels]] and [[Wallonia]]. Federal seat projections for the [[Chamber of Representatives (Belgium)|Chamber of Representatives]] are presented together under these regional polls
+
+== Federal election ==
+This section includes opinion polls that do not explicitly concern the federal election, since the federal election are expected to take place on the same day as the regional elections.
+
+=== Flanders ===
+The table below shows the results for the opinion polls conducted in the Flemish Region, as well as for polls conducted nationwide the part of the results related to the Flemish Region.
+
+{| class="wikitable sortable sticky-header-multi mw-datatable" style="text-align:center; font-size:90%; line-height:14px;"
+! rowspan="2"|Date(s)<br/>conducted
+! rowspan="2"|Pollster
+! rowspan="2"|Client
+! rowspan="2" data-sort-type="number"|Sample<br/>size
+! class="unsortable" style="width:50px;" class="sorttop"|[[New Flemish Alliance|N-VA]]
+! class="unsortable" style="width:50px;" class="sorttop"|[[Vlaams Belang|VB]]
+! class="unsortable" style="width:50px;" class="sorttop"|[[Vooruit (political party)|Vooruit]]
+! class="unsortable" style="width:50px;" class="sorttop"|[[Christian Democratic and Flemish|CD&V]]
+! class="unsortable" style="width:50px;" class="sorttop"|[[Anders (political party)|Anders]]
+! class="unsortable" style="width:50px;" class="sorttop"|[[Workers' Party of Belgium|PVDA]]
+! class="unsortable" style="width:50px;" class="sorttop"|[[Groen (political party)|Groen]]
+! rowspan="2" class="unsortable" style="width:50px;" |Others
+! rowspan="2" data-sort-type="number"|Lead
+|-
+! data-sort-type="number" style="background:{{party color|New Flemish Alliance}};"|
+! data-sort-type="number" style="background:{{party color|Vlaams Belang}};"|
+! data-sort-type="number" style="background:{{party color|Vooruit (political party)}};"|
+! data-sort-type="number" style="background:{{party color|Christian Democratic and Flemish}};"|
+! data-sort-type="number" style="background:{{party color|Anders (political party)}};"|
+! data-sort-type="number" style="background:{{party color|Workers' Party of Belgium}};"|
+! data-sort-type="number" style="background:{{party color|Groen (political party)}};"|
+|-
+|12-16 Dec 2026
+|Ipsos
+|''Le Soir'', ''RTL TVI'', ''Het Laatste Nieuws'', ''VTM''
+|1,000
+|style="background:#e8e8e8"|22.2%
+|style="background:#fff0004d; color: black;"|'''30.0%'''
+|16.3%
+|13.0%
+|3.8%
+|6.9%
+|6.6%
+|1.2%
+|style="background:{{party color|Vlaams Belang}}; color:#000;"|7.8
+|-
+|{{opdrts|8|15|Sep|2026|year}}
+|Ipsos<ref name="LeSoir-2026-09-18" />
+|''Le Soir'', ''RTL TVI'', ''Het Laatste Nieuws'', ''VTM''
+|1,000
+|style="background:#e8e8e8"|23.0%
+|style="background:#fff0004d; color: black;"|'''27.8%'''
+|12.9%
+|13.3%
+|6.1%
+|10.0%
+|6.2%
+|0.7%
+|style="background:{{party color|Vlaams Belang}}; color:#000;"|4.8
+|-
+|{{opdrts|1|9|Jun|2026|year}}
+|Ipsos<ref name="LeSoir-2026-06-12" />
+|''Le Soir'', ''RTL TVI'', ''Het Laatste Nieuws'', ''VTM''
+|1,001
+|style="background:#e8e8e8"|22.3%
+|style="background:#fff0004d; color: black;"|'''26.6%'''
+|12.9%
+|12.6%
+|6.9%
+|10.1%
+|7.0%
+|1.6%
+|style="background:{{party color|Vlaams Belang}}; color:#000;"|4.3
+|-
+|{{opdrts|9|5|Apr|2026|year}}
+|[[Université libre de Bruxelles|ULB]], [[University of Antwerp|UAntwerp]]<ref name="RTBF-2026-05-29" />
+|''RTBF'', ''VRT'', ''de Standaard''
+|2,145
+|style="background:#f2bd2e4d; color: black;"|'''27.7%'''
+|style="background:#e8e8e8"|20.8%
+|12.9%
+|12.2%
+|6.9%
+|10.6%
+|7.3%
+|1.5%
+|style="background:{{party color|New Flemish Alliance}}; color:#000;"|6.9
+|-
+|{{opdrts|2|9|Mar|2026|year}}
+|Ipsos<ref name="LeSoir-2026-03-13-F">{{Cite web |title=Grand Baromètre : en Flandre, la N-VA leader stable, flop pour Anders (ex-Open VLD)|url=https://www.lesoir.be/734443/article/2026-03-13/grand-barometre-en-flandre-la-n-va-leader-stable-flop-pour-anders-ex-open-vld|access-date=14 March 2026|publisher=Le Soir|language=fr |publication-date=13 March 2026}}</ref>
+|''Le Soir'', ''RTL TVI'', ''Het Laatste Nieuws'', ''VTM''
+|1,001
+|style="background:#f2bd2e4d; color: black;"|'''25.5%'''
+|style="background:#e8e8e8"|25.4%
+|12.8%
+|12.6%
+|5.6%
+|9.8%
+|7.7%
+|0.6%
+|style="background:{{party color|New Flemish Alliance}}; color:#000;"|0.1
+|-
+|{{opdrts||19|Jan|2026|year}}
+| colspan="12" |Open VLD changes its name to [[Anders (political party)|Anders]]
+|-
+|{{opdrts|1|9|Dec|2025|year}}
+|Ipsos<ref name="LeSoir-2025-12-12" />
+|''Le Soir'', ''RTL TVI'', ''Het Laatste Nieuws'', ''VTM''
+|1,000
+|style="background:#f2bd2e4d; color: black;"|'''25.6%'''
+|style="background:#e8e8e8"|23.9%
+|11.4%
+|13.9%
+|7.1%
+|10.2%
+|7.0%
+|0.9%
+|style="background:{{party color|New Flemish Alliance}}; color:#000;"|1.7
+|-
+|{{opdrts|16|23|Sep|2025|year}}
+|Ipsos<ref name="LeSoir-2025-09-26" />
+|''Le Soir'', ''RTL TVI'', ''Het Laatste Nieuws'', ''VTM''
+|1,000
+|style="background:#e8e8e8"|23.4%
+|style="background:#fff0004d; color: black;"|'''26.7%'''
+|13.6%
+|13.4%
+|5.7%
+|9.1%
+|7.3%
+|0.8%
+|style="background:{{party color|Vlaams Belang}}; color:#000;"|3.3
+|-
+|{{opdrts|27|3|Jun|2025|year}}
+|Ipsos<ref name="LeSoir-2025-06-07-F">{{Cite web |title=Grand Baromètre : en Flandre, le CD&V passe devant Vooruit, la N-VA largement en tête|url=https://www.lesoir.be/680390/article/2025-06-07/grand-barometre-en-flandre-le-cdv-passe-devant-vooruit-la-n-va-largement-en-tete|access-date=7 June 2025|publisher=Le Soir|language=fr |publication-date=7 June 2025}}</ref>
+|''Le Soir'', ''RTL TVI'', ''Het Laatste Nieuws'', ''VTM''
+|1,000
+|style="background:#f2bd2e4d; color: black;"|'''26.3%'''
+|style="background:#e8e8e8"|22.8%
+|13.4%
+|14.5%
+|6.1%
+|8.9%
+|7.4%
+|0.6%
+|style="background:{{party color|New Flemish Alliance}}; color:#000;"|3.5
+|-
+|{{opdrts||23|May|2025|year}}
+|[[Université libre de Bruxelles|ULB]], [[University of Antwerp|UAntwerp]]<ref name="RTBF-2025-05-23" />
+|''VRT'', ''de Standaard'', ''RTBF''
+|2,278
+|style="background:#f2bd2e4d; color: black;"|'''26.6%'''
+|style="background:#e8e8e8"|20.6%
+|14.8%
+|13.7%
+|5.7%
+|8.9%
+|7.3%
+|2.1%
+|style="background:{{party color|New Flemish Alliance}}; color:#000;"|6.0
+|-
+|{{opdrts|4|11|Mar|2025|year}}
+|Ipsos<ref name="LeSoir-2025-03-14" />
+|''Le Soir'', ''RTL TVI'', ''Het Laatste Nieuws'', ''VTM''
+|1,000
+|style="background:#e8e8e8"|25.5%
+|style="background:#fff0004d; color: black;"|'''25.7%'''
+|14.3%
+|11.7%
+|6.0%
+|10.0%
+|6.6%
+|0.2%
+|style="background:{{party color|Vlaams Belang}}; color:#000;"|0.2
+|-
+|{{opdrts|18|21|Nov|2024|year}}
+|Ipsos<ref name="LeSoir-2024-11-24-F">{{Cite web |title=Grand Baromètre : la N-VA toujours toute puissante en Flandre, Vooruit en forme|url=https://www.lesoir.be/638030/article/2024-11-24/grand-barometre-la-n-va-toujours-toute-puissante-en-flandre-vooruit-en-forme|access-date=25 November 2024|publisher=Le Soir|language=fr |publication-date=24 November 2024}}</ref>
+|''Le Soir'', ''RTL TVI'', ''Het Laatste Nieuws'', ''VTM''
+|1,000
+|style="background:#f2bd2e4d; color: black;"|'''24.6%'''
+|style="background:#e8e8e8"|23.5%
+|15.5%
+|13.3%
+|7.2%
+|7.9%
+|6.9%
+|1.1%
+|style="background:{{party color|New Flemish Alliance}}; color:#000;"|1.1
+|-
+|{{opdrts|11|17|Sep|2024|year}}
+|Ipsos<ref name="LeSoir-2024-09-20-F">{{Cite web |title=Grand Baromètre : en Flandre, la N-VA s’envole en tête, devant le Vlaams Belang (infographies)|url=https://www.lesoir.be/624174/article/2024-09-20/grand-barometre-en-flandre-la-n-va-senvole-en-tete-devant-le-vlaams-belang|access-date=21 September 2024|publisher=Le Soir|language=fr |publication-date=20 September 2024}}</ref>
+|''Le Soir'', ''RTL TVI'', ''Het Laatste Nieuws'', ''VTM''
+|1,000
+|style="background:#f2bd2e4d; color: black;"|'''26.7%'''
+|style="background:#e8e8e8"|23.2%
+|14.8%
+|11.3%
+|6.8%
+|8.9%
+|6.5%
+|1.8%
+|style="background:{{party color|New Flemish Alliance}}; color:#000;"|3.5
+|-
+| colspan="4" style="background:#e9e9e9;" |'''[[2024 Belgian federal election|2024 federal election]]'''
+| style="background:#f2bd2e4d;"|'''25.56%'''
+| style="background:#d9d9d9;"| 21.81%
+| style="background:#e9e9e9;"| 13.02%
+| style="background:#e9e9e9;"| 12.81%
+| style="background:#e9e9e9;"| 8.75%
+| style="background:#e9e9e9;"| 8.16%
+| style="background:#e9e9e9;"| 7.46%
+| style="background:#e9e9e9;"| 2.43%
+| style="background:{{party color|New Flemish Alliance}}; color:#000;"| 3.75
+|-
+| colspan="4" style="background:#e9e9e9;" |'''[[2024 Belgian regional elections#Flemish Parliament|2024 Flemish regional election]]'''
+| style="background:#f2bd2e4d;"|'''23.88%'''
+| style="background:#d9d9d9;"| 22.66%
+| style="background:#e9e9e9;"| 13.85%
+| style="background:#e9e9e9;"| 13.04%
+| style="background:#e9e9e9;"| 8.33%
+| style="background:#e9e9e9;"| 8.31%
+| style="background:#e9e9e9;"| 7.29%
+| style="background:#e9e9e9;"| 2.64%
+| style="background:{{party color|New Flemish Alliance}}; color:#000;"| 1.22
+|}
+
+=== Wallonia ===
+The table below shows the results for the opinion polls conducted in the Walloon Region, as well as for polls conducted nationwide the part of the results related to the Walloon Region.
+
+{| class="wikitable sortable sticky-header-multi mw-datatable" style="text-align:center; font-size:90%; line-height:14px;"
+! rowspan="2"|Date(s)<br/>conducted
+! rowspan="2"|Pollster
+! rowspan="2"|Client
+! rowspan="2" data-sort-type="number"|Sample<br/>size
+! class="unsortable" style="width:50px;" class="sorttop"|[[Reformist Movement|MR]]
+! class="unsortable" style="width:50px;" class="sorttop"|[[Socialist Party (Belgium)|PS]]
+! class="unsortable" style="width:50px;" class="sorttop"|[[Les Engagés|LE]]
+! class="unsortable" style="width:50px;" class="sorttop"|[[Workers' Party of Belgium|PTB]]
+! class="unsortable" style="width:50px;" class="sorttop"|[[Ecolo|Eco]]
+! class="unsortable" style="width:50px;" class="sorttop"|[[DéFI]]
+! rowspan="2" class="unsortable" style="width:50px;" |Others
+! rowspan="2" data-sort-type="number"|Lead
+|-
+! data-sort-type="number" style="background:{{party color|Reformist Movement}};"|
+! data-sort-type="number" style="background:{{party color|Socialist Party (Belgium)}};"|
+! data-sort-type="number" style="background:{{party color|Les Engagés}};"|
+! data-sort-type="number" style="background:{{party color|Workers' Party of Belgium}};"|
+! data-sort-type="number" style="background:{{party color|Ecolo}};"|
+! data-sort-type="number" style="background:{{party color|DéFI}};"|
+|-
+|12-16 Dec 2026
+|Ipsos
+|''Le Soir'', ''RTL TVI'', ''Het Laatste Nieuws'', ''VTM''
+|1,000
+|21.6%
+|style="background:{{party color|Socialist Party (Belgium)}}4d; color: black;"|'''28.1%'''
+|14.8%
+|style="background:#e8e8e8"|24.5%
+|7.2%
+| -
+|3.8%
+|style="background:{{party color|Socialist Party (Belgium)}}; color:#fff;"|3.6
+|-
+|{{opdrts|8|15|Sep|2026|year}}
+|Ipsos<ref name="LeSoir-2026-09-18">{{Cite web |title=Grand Baromètre : le PS domine un MR qui se stabilise, le PTB chute à Bruxelles|url=https://www.lesoir.be/771780/article/2026-09-18/grand-barometre-le-ps-domine-un-mr-qui-se-stabilise-le-ptb-chute-bruxelles|access-date=25 October 2026|publisher=Le Soir|language=fr |publication-date=18 September 2026}}</ref>
+|''Le Soir'', ''RTL TVI'', ''Het Laatste Nieuws'', ''VTM''
+|1,000
+|style="background:#e8e8e8"|20.3%
+|style="background:{{party color|Socialist Party (Belgium)}}4d; color: black;"|'''29.0%'''
+|17.6%
+|18.9%
+|8.9%
+|–
+|5.3%
+|style="background:{{party color|Socialist Party (Belgium)}}; color:#fff;"|8.7
+|-
+|{{opdrts|1|9|Jun|2026|year}}
+|Ipsos<ref name="LeSoir-2026-06-12">{{Cite web |title=Grand Baromètre : le MR rattrapé par Les Engagés en Wallonie, l’extrême gauche domine à Bruxelles|url=https://www.lesoir.be/752656/article/2026-06-12/grand-barometre-le-mr-rattrape-par-les-engages-en-wallonie-lextreme-gauche|access-date=25 October 2026|publisher=Le Soir|language=fr |publication-date=12 June 2026}}</ref>
+|''Le Soir'', ''RTL TVI'', ''Het Laatste Nieuws'', ''VTM''
+|1,002
+|20.1%
+|style="background:{{party color|Socialist Party (Belgium)}}4d; color: black;"|'''29.0%'''
+|style="background:#e8e8e8"|20.2%
+|16.8%
+|8.1%
+|–
+|5.8%
+|style="background:{{party color|Socialist Party (Belgium)}}; color:#fff;"|8.8
+|-
+|{{opdrts|9|5|Apr|2026|year}}
+|[[Université libre de Bruxelles|ULB]], [[University of Antwerp|UAntwerp]]<ref name="RTBF-2026-05-29">{{Cite web |title=L’Enquête nationale 2026 : le MR dégringole, le PS et le PTB en profitent pour devenir leaders en Wallonie et à Bruxelles|url=https://www.rtbf.be/article/l-enquete-nationale-2026-le-mr-degringole-le-ps-et-le-ptb-en-profitent-pour-devenir-leaders-en-wallonie-et-a-bruxelles-11729854|access-date=25 October 2026|publisher=RTBF|language=fr |publication-date=29 May 2026}}</ref>
+|''RTBF'', ''VRT'', ''de Standaard''
+|2,126
+|style="background:#e8e8e8"|20.0%
+|style="background:{{party color|Socialist Party (Belgium)}}4d; color: black;"|'''24.9%'''
+|19.3%
+|18.6%
+|6.8%
+|–
+|10.4%
+|style="background:{{party color|Socialist Party (Belgium)}}; color:#fff;"|4.9
+|-
+|{{opdrts|2|9|Mar|2026|year}}
+|Ipsos<ref name="LeSoir-2026-03-13-W">{{Cite web |title=Grand Baromètre : Les Engagés dans la foulée du MR en Wallonie|url=https://www.lesoir.be/734439/article/2026-03-13/grand-barometre-les-engages-dans-la-foulee-du-mr-en-wallonie|access-date=14 March 2026|publisher=Le Soir|language=fr |publication-date=13 March 2026}}</ref>
+|''Le Soir'', ''RTL TVI'', ''Het Laatste Nieuws'', ''VTM''
+|1,001
+|style="background:#e8e8e8"|21.0%
+|style="background:{{party color|Socialist Party (Belgium)}}4d; color: black;"|'''27.9%'''
+|19.4%
+|17.0%
+|7.9%
+|–
+|6.8%
+|style="background:{{party color|Socialist Party (Belgium)}}; color:#fff;"|6.9
+|-
+|{{opdrts|1|9|Dec|2025|year}}
+|Ipsos<ref name="LeSoir-2025-12-12">{{Cite web |title=Grand Baromètre : le PS frôle les 30 % en Wallonie, le PTB conforte son leadership à Bruxelles (infographies)|url=https://www.lesoir.be/716606/article/2025-12-12/grand-barometre-le-ps-frole-les-30-en-wallonie-le-ptb-conforte-son-leadership|access-date=13 December 2025|publisher=Le Soir|language=fr |publication-date=12 December 2025}}</ref>
+|''Le Soir'', ''RTL TVI'', ''Het Laatste Nieuws'', ''VTM''
+|1,002
+|style="background:#e8e8e8"|21.4%
+|style="background:{{party color|Socialist Party (Belgium)}}4d; color: black;"|'''29.0%'''
+|17.3%
+|19.6%
+|7.4%
+|–
+|5.3%
+|style="background:{{party color|Socialist Party (Belgium)}}; color:#fff;"|7.6
+|-
+|{{opdrts|16|23|Sep|2025|year}}
+|Ipsos<ref name="LeSoir-2025-09-26">{{Cite web |title=Grand Baromètre : le PTB prend la première place à Bruxelles, le MR dégringole|url=https://www.lesoir.be/701384/article/2025-09-26/grand-barometre-le-ptb-prend-la-premiere-place-bruxelles-le-mr-degringole|access-date=28 September 2025|publisher=Le Soir|language=fr |publication-date=26 September 2025}}</ref>
+|''Le Soir'', ''RTL TVI'', ''Het Laatste Nieuws'', ''VTM''
+|1,000
+|style="background:#e8e8e8"|23.9%
+|style="background:{{party color|Socialist Party (Belgium)}}4d; color: black;"|'''26.2%'''
+|18.2%
+|18.4%
+|7.7%
+|–
+|5.6%
+|style="background:{{party color|Socialist Party (Belgium)}}; color:#fff;"|2.3
+|-
+|{{opdrts|27|3|Jun|2025|year}}
+|Ipsos<ref name="LeSoir-2025-06-07-W">{{Cite web |title=Grand Baromètre : PS et MR au coude-à-coude après un an, avantage PS|url=https://www.lesoir.be/680394/article/2025-06-07/grand-barometre-ps-et-mr-au-coude-coude-apres-un-avantage-ps|access-date=7 June 2025|publisher=Le Soir|language=fr |publication-date=7 June 2025}}</ref>
+|''Le Soir'', ''RTL TVI'', ''Het Laatste Nieuws'', ''VTM''
+|1,000
+|style="background:#e8e8e8"|24.0%
+|style="background:{{party color|Socialist Party (Belgium)}}4d; color: black;"|'''25.5%'''
+|19.2%
+|16.8%
+|8.6%
+|3.2%
+|2.7%
+|style="background:{{party color|Socialist Party (Belgium)}}; color:#fff;"|1.5
+|-
+|{{opdrts||23|May|2025|year}}
+|[[Université libre de Bruxelles|ULB]], [[University of Antwerp|UAntwerp]]<ref name="RTBF-2025-05-23">{{Cite web |title=L’Enquête Nationale RTBF : le MR en baisse en Wallonie, le PTB et le PS en hausse, statu quo à Bruxelles, l’Open VLD à la dérive|url=https://www.rtbf.be/article/l-enquete-nationale-le-mr-en-baisse-en-wallonie-le-ptb-en-hausse-statu-quo-a-bruxelles-l-open-vld-a-la-derive-11549339|access-date=25 May 2025|publisher=RTBF|language=fr |publication-date=23 May 2025}}</ref>
+|''VRT'', ''de Standaard'', ''RTBF''
+|2,064<ref name="VRT-2025-05-23">{{Cite web |title=Peiling De Stemming: Vooruit beloond voor regeringsdeelname, Open VLD flirt met kiesdrempel|url=https://www.vrt.be/vrtnws/nl/2025/05/20/de-stemming-peiling/|access-date=24 May 2025|publisher=VRT NWS|language=nl |publication-date=23 May 2025}}</ref>
+|style="background:#e8e8e8"|22.8%
+|style="background:{{party color|Socialist Party (Belgium)}}4d; color: black;"|'''24.0%'''
+|20.3%
+|17.1%
+|7.1%
+|–
+|8.7%
+|style="background:{{party color|Socialist Party (Belgium)}}; color:#fff;"|1.2
+|-
+|{{opdrts||24|Apr|2025|year}}
+| colspan="11" |[[Free and Responsible|lib.res]] is founded
+|-
+|{{opdrts|4|11|Mar|2025|year}}
+|Ipsos<ref name="LeSoir-2025-03-14">{{Cite web |title=Grand Baromètre : le PTB remonte en Wallonie, le MR repasse en tête à Bruxelles, le Vlaams Belang premier en Flandre|url=https://www.lesoir.be/661734/article/2025-03-14/grand-barometre-le-ptb-remonte-en-wallonie-le-mr-repasse-en-tete-bruxelles-le|access-date=14 March 2025|publisher=Le Soir|language=fr |publication-date=14 March 2025}}</ref>
+|''Le Soir'', ''RTL TVI'', ''Het Laatste Nieuws'', ''VTM''
+|1,000
+|style="background:#e8e8e8"|24.8%
+|style="background:{{party color|Socialist Party (Belgium)}}4d; color: black;"|'''25.8%'''
+|18.5%
+|17.4%
+|7.8%
+|–
+|5.7%
+|style="background:{{party color|Socialist Party (Belgium)}}; color:#fff;"|1.0
+|-
+|{{opdrts|18|21|Nov|2024|year}}
+|Ipsos<ref name="LeSoir-2024-11-24-W">{{Cite web |title=Grand Baromètre : en Wallonie, MR et Engagés comme au 9 juin, le PS récupère|url=https://www.lesoir.be/638032/article/2024-11-24/grand-barometre-en-wallonie-mr-et-engages-comme-au-9-juin-le-ps-recupere|access-date=25 November 2024|publisher=Le Soir|language=fr |publication-date=24 November 2024}}</ref>
+|''Le Soir'', ''RTL TVI'', ''Het Laatste Nieuws'', ''VTM''
+|1,000
+|style="background:{{party color|Reformist Movement}}4d; color: black;"|'''27.4%'''
+|style="background:#e8e8e8"|24.6%
+|20.6%
+|12.9%
+|8.1%
+|–
+|6.4%
+|style="background:{{party color|Reformist Movement}}; color:#fff;"|2.8
+|-
+|{{opdrts|11|17|Sep|2024|year}}
+|Ipsos<ref name="LeSoir-2024-09-20-W">{{Cite web |title=Grand Baromètre : Les Engagés doublent le PS en Wallonie (infographies)|url=https://www.lesoir.be/624173/article/2024-09-20/grand-barometre-les-engages-doublent-le-ps-en-wallonie-infographies|access-date=21 September 2024|publisher=Le Soir|language=fr |publication-date=20 September 2024}}</ref>
+|''Le Soir'', ''RTL TVI'', ''Het Laatste Nieuws'', ''VTM''
+|1,000
+|style="background:{{party color|Reformist Movement}}4d; color: black;"|'''26.6%'''
+|21.7%
+|style="background:#e8e8e8"|22.6%
+|13.1%
+|8.1%
+|–
+|7.9%
+|style="background:{{party color|Reformist Movement}}; color:#fff;"|4.0
+|-
+| colspan="4" style="background:#e9e9e9;" |'''[[2024 Belgian federal election|2024 federal election]]'''
+| style="background:{{party color|Reformist Movement}}4d;"|'''28.21%'''
+| style="background:#d9d9d9;"| 21.98%
+| style="background:#e9e9e9;"| 20.01%
+| style="background:#e9e9e9;"| 11.64%
+| style="background:#e9e9e9;"| 6.89%
+| style="background:#e9e9e9;"| 2.36%
+| style="background:#e9e9e9;"| 8.91%
+| style="background:{{party color|Reformist Movement}}; color:#fff;"| 6.23
+|-
+| colspan="4" style="background:#e9e9e9;" |'''[[2024 Belgian regional elections#Walloon Parliament|2024 Walloon regional election]]<ref name="IBZ-Wallonia-2024">{{Cite web |title=Élections 2024 - Parlement wallon - Résultats 2024|url=https://resultatselection.belgium.be/fr/election-results/parlement-wallon/2024/région/251715|publisher=IBZ|language=fr}}</ref>'''
+| style="background:{{party color|Reformist Movement}}4d;"|'''29.58%'''
+| style="background:#d9d9d9;"| 23.20%
+| style="background:#e9e9e9;"| 20.65%
+| style="background:#e9e9e9;"| 12.09%
+| style="background:#e9e9e9;"| 6.97%
+| style="background:#e9e9e9;"| 2.69%
+| style="background:#e9e9e9;"| 4.82%
+| style="background:{{party color|Reformist Movement}}; color:#fff;"| 6.38
+|}
+
+=== Brussels ===
+The table below shows polling results in the [[Communities, regions and language areas of Belgium#Brussels-Capital Region|Brussels Region]].
+
+{| class="wikitable sortable sticky-header-multi mw-datatable" style="text-align:center; font-size:80%; line-height:14px;"
+! rowspan="2"|Date(s)<br/>conducted
+! rowspan="2"|Pollster
+! rowspan="2"|Client
+! rowspan="2" data-sort-type="number"|Sample<br/>size
+! class="unsortable" style="width:40px;" class="sorttop"|[[Reformist Movement|MR]]
+! class="unsortable" style="width:40px;" class="sorttop"|[[Socialist Party (Belgium)|PS]]
+! class="unsortable" style="width:40px;" class="sorttop"|[[Workers' Party of Belgium|PTB]]
+! class="unsortable" style="width:40px;" class="sorttop"|[[Ecolo|Eco]]
+! class="unsortable" style="width:40px;" class="sorttop"|[[Les Engagés|LE]]
+! class="unsortable" style="width:40px;" class="sorttop"|[[DéFI]]
+! class="unsortable" style="width:40px;" class="sorttop"|[[Groen (political party)|Groen]]
+! class="unsortable" style="width:40px;" class="sorttop"|[[Team Fouad Ahidar|TFA]]
+! class="unsortable" style="width:40px;" class="sorttop"|[[New Flemish Alliance|N-VA]]
+! class="unsortable" style="width:40px;" class="sorttop"|[[Anders (political party)|Anders]]
+! class="unsortable" style="width:40px;" class="sorttop"|[[Vlaams Belang|VB]]
+! class="unsortable" style="width:40px;" class="sorttop"|[[Vooruit (political party)|Vooruit]]
+! class="unsortable" style="width:40px;" class="sorttop"|[[Workers' Party of Belgium|PVDA]]
+! class="unsortable" style="width:40px;" class="sorttop"|[[Christian Democratic and Flemish|CD&V]]
+! rowspan="2" class="unsortable" style="width:40px;" |Others
+! rowspan="2" data-sort-type="number"|Lead
+|-
+! data-sort-type="number" style="background:{{party color|Reformist Movement}};"|
+! data-sort-type="number" style="background:{{party color|Socialist Party (Belgium)}};"|
+! data-sort-type="number" style="background:{{party color|Workers' Party of Belgium}};"|
+! data-sort-type="number" style="background:{{party color|Ecolo}};"|
+! data-sort-type="number" style="background:{{party color|Les Engagés}};"|
+! data-sort-type="number" style="background:{{party color|DéFI}};"|
+! data-sort-type="number" style="background:{{party color|Groen (political party)}};"|
+! data-sort-type="number" style="background:{{party color|Team Fouad Ahidar}};"|
+! data-sort-type="number" style="background:{{party color|New Flemish Alliance}};"|
+! data-sort-type="number" style="background:{{party color|Anders (political party)}};"|
+! data-sort-type="number" style="background:{{party color|Vlaams Belang}};"|
+! data-sort-type="number" style="background:{{party color|Vooruit (political party)}};"|
+! data-sort-type="number" style="background:{{party color|Workers' Party of Belgium}};"|
+! data-sort-type="number" style="background:{{party color|Christian Democratic and Flemish}};"|
+|-
+|{{opdrts|12|16|Dec|2026|year}}
+|Ipsos<ref>{{Cite web |last=Dieu |first=Maxime |date=2026-12-19 |title=Grand Baromètre : le PTB reste largement en tête à Bruxelles, le MR passe devant le PS |url=https://bx1.be/categories/politique/grand-barometre-le-ptb-reste-largement-en-tete-a-bruxelles-le-mr-passe-devant-le-ps/ |access-date=2026-12-21 |website=BX1 |language=fr-FR}}</ref><ref name="RTL-2026-12-18">{{Cite web |title=Si on revotait aujourd’hui, voici quels partis gagneraient les élections : le PTB continue sa percée spectaculaire, un parti est puni|url=https://www.rtl.be/actu/belgique/politique/si-revotait-aujourdhui-voici-quels-partis-gagneraient-les-elections-le-ptb/2026-12-18/article/810414|access-date=21 December 2026|publisher=RTL Info|language=fr |publication-date=18 December 2026}}</ref>
+|''Le Soir'', ''RTL TVI'', ''Het Laatste Nieuws'', ''VTM''
+|561
+|16.6%
+|style="background:#e8e8e8"|15.9%
+|style="background:{{party color|Workers' Party of Belgium}}4d; color: black;"|'''24.0%'''
+|7.7%
+|10.7%
+|5.4%
+|–
+|–
+|–
+|–
+|–
+|–
+|–
+|–
+|–
+|style="background:{{party color|Workers' Party of Belgium}}; color:#fff;"|8.1
+|-
+|-
+|{{opdrts|8|15|Sep|2026|year}}
+|Ipsos<ref name="LeSoir-2026-09-18" /><ref name="HLN-2026-09-18">{{Cite web |title=Grand Baromètre : le PTB reste largement en tête à Bruxelles, le MR passe devant le PS |access-date=21 December 2026 |publisher=BX1 |language=nl |publication-date=}}</ref><ref name="RTL-2026-09-18">{{Cite web |title=Si on revotait aujourd’hui, quels seraient les résultats des élections ? Du neuf dans le trio de tête en Wallonie|url=https://www.rtl.be/actu/belgique/politique/si-revotait-aujourdhui-quels-seraient-les-resultats-des-elections-du-neuf-dans/2026-09-18/article/800663|access-date=18 September 2026|publisher=RTL Info|language=fr |publication-date=18 September 2026}}</ref>
+|''Le Soir'', ''RTL TVI'', ''Het Laatste Nieuws'', ''VTM''
+|600
+|15.5%
+|style="background:#e8e8e8"|20.3%
+|style="background:{{party color|Workers' Party of Belgium}}4d; color: black;"|'''21.4%'''
+|9.9%
+|9.5%
+|5.2%
+|3.4%
+|1.3%
+|4.8%
+|0.2%
+|3.4%
+|1.9%
+|1.8%
+|0.0%
+|1.4%
+|style="background:{{party color|Workers' Party of Belgium}}; color:#fff;"|1.1
+|-
+|{{opdrts|1|9|Jun|2026|year}}
+|Ipsos<ref name="LeSoir-2026-06-12" /><ref name="HLN-2026-06-12">{{Cite web |title=Slechtste peiling voor N-VA sinds verkiezingen, Vlaams Belang met voorsprong grootste partij van Vlaanderen|url=https://www.hln.be/binnenland/slechtste-peiling-voor-n-va-sinds-verkiezingen-vlaams-belang-met-voorsprong-grootste-partij-van-vlaanderen~a58d933c/|access-date=12 June 2026|publisher=Het Laatste Nieuws|language=nl |publication-date=12 June 2026}}</ref>
+|''Le Soir'', ''RTL TVI'', ''Het Laatste Nieuws'', ''VTM''
+|602
+|13.9%
+|style="background:#e8e8e8"|18.3%
+|style="background:{{party color|Workers' Party of Belgium}}4d; color: black;"|'''24.8%'''
+|8.9%
+|9.4%
+|6.0%
+|2.8%
+|1.9%
+|5.1%
+|1.2%
+|3.0%
+|1.1%
+|1.5%
+|0.4%
+|1.7%
+|style="background:{{party color|Workers' Party of Belgium}}; color:#fff;"|6.5
+|-
+|{{opdrts|9|5|Apr|2026|year}}
+|[[Université libre de Bruxelles|ULB]], [[University of Antwerp|UAntwerp]]<ref name="RTBF-2026-05-29" />
+|''RTBF'', ''VRT'', ''de Standaard''
+|1,083
+|14.2%
+|style="background:#e8e8e8"|15.9%
+|style="background:{{party color|Workers' Party of Belgium}}4d; color: black;"|'''24.4%'''
+|6.5%
+|11.4%
+|7.3%
+|4.2%
+|–
+|4.6%
+|1.1%
+|1.6%
+|3.0%
+|–
+|1.5%
+|4.1%
+|style="background:{{party color|Workers' Party of Belgium}}; color:#fff;"|8.5
+|-
+|{{opdrts|2|9|Mar|2026|year}}
+|Ipsos<ref name="LeSoir-2026-03-13-B">{{Cite web |title=Grand Baromètre : nouveau record pour le PTB, à 25 % à Bruxelles|url=https://www.lesoir.be/734440/article/2026-03-13/grand-barometre-nouveau-record-pour-le-ptb-25-bruxelles|access-date=14 March 2026|publisher=Le Soir|language=fr |publication-date=13 March 2026}}</ref><ref name="HLN-2026-03-13">{{Cite web |title=N-VA en Vlaams Belang nek aan nek, Anders flirt opnieuw met kiesdrempel|url=https://www.hln.be/binnenland/n-va-en-vlaams-belang-nek-aan-nek-anders-flirt-opnieuw-met-kiesdrempel~a7c65a66/|access-date=14 March 2026|publisher=Het Laatste Nieuws|language=nl |publication-date=13 March 2026}}</ref>
+|''Le Soir'', ''RTL TVI'', ''Het Laatste Nieuws'', ''VTM''
+|600
+|16.4%
+|style="background:#e8e8e8"|18.4%
+|style="background:{{party color|Workers' Party of Belgium}}4d; color: black;"|'''25.5%'''
+|7.1%
+|11.7%
+|4.5%
+|2.0%
+|0.9%
+|3.7%
+|0.9%
+|2.9%
+|1.4%
+|1.0%
+|1.5%
+|2.1%
+|style="background:{{party color|Workers' Party of Belgium}}; color:#fff;"|7.1
+|-
+|{{opdrts||19|Jan|2026|year}}
+| colspan="19" |Open VLD changes its name to [[Anders (political party)|Anders]]
+|-
+|{{opdrts|1|9|Dec|2025|year}}
+|Ipsos<ref name="LeSoir-2025-12-12" /><ref name="HLN-2025-12-12">{{Cite web |title=N-VA weer de grootste partij van Vlaanderen, kleine opsteker voor Open Vld|url=https://www.hln.be/nieuws/n-va-weer-de-grootste-partij-van-vlaanderen-kleine-opsteker-voor-open-vld~af865cab/|access-date=13 December 2025|publisher=Het Laatste Nieuws|language=nl |publication-date=12 December 2025}}</ref>
+|''Le Soir'', ''RTL TVI'', ''Het Laatste Nieuws'', ''VTM''
+|600
+|17.2%
+|style="background:#e8e8e8"|19.8%
+|style="background:{{party color|Workers' Party of Belgium}}4d; color: black;"|'''22.3%'''
+|7.4%
+|9.0%
+|5.6%
+|2.8%
+|2.3%
+|3.2%
+|1.0%
+|5.1%
+|1.1%
+|0.6%
+|1.3%
+|1.3%
+|style="background:{{party color|Workers' Party of Belgium}}; color:#fff;"|2.5
+|-
+|{{opdrts|16|23|Sep|2025|year}}
+|Ipsos<ref name="LeSoir-2025-09-26" /><ref name="HLN-2025-09-26">{{Cite web |title=Vlaams Belang springt weer over N-VA en is met voorsprong grootste partij van Vlaanderen|url=https://www.hln.be/binnenland/vlaams-belang-springt-weer-over-n-va-en-is-met-voorsprong-grootste-partij-van-vlaanderen~ae5f07f3/|access-date=28 September 2025|publisher=Het Laatste Nieuws|language=nl |publication-date=26 September 2025}}</ref><ref name="7sur7-2025-09-27">{{Cite web |title=Le PTB en tête des sondages à Bruxelles, le PS en Wallonie, le Vlaams Belang en Flandre|url=https://www.7sur7.be/belgique/le-ptb-en-tete-des-sondages-a-bruxelles-le-ps-en-wallonie-le-vlaams-belang-en-flandre~a018fdc9/|access-date=28 September 2025|publisher=7sur7|language=fr |publication-date=27 September 2025}}</ref>
+|''Le Soir'', ''RTL TVI'', ''Het Laatste Nieuws'', ''VTM''
+|600
+|16.9%
+|style="background:#e8e8e8"|20.3%
+|style="background:{{party color|Workers' Party of Belgium}}4d; color: black;"|'''20.6%'''
+|9.5%
+|9.7%
+|3.8%
+|2.9%
+|0.6%
+|3.2%
+|1.1%
+|4.3%
+|2.8%
+|1.0%
+|0.8%
+|2.5%
+|style="background:{{party color|Workers' Party of Belgium}}; color:#fff;"|0.3
+|-
+|{{opdrts|27|3|Jun|2025|year}}
+|Ipsos<ref name="LeSoir-2025-06-07-W" /><ref name="RTL-2025-06-06">{{Cite web |title=Le PS revient en force: si on revotait aujourd’hui, les résultats seraient bien différents de ceux de juin 2024|url=https://www.rtl.be/actu/belgique/politique/le-ps-revient-en-force-si-revotait-aujourdhui-les-resultats-seraient-bien/2025-06-06/article/752413|access-date=7 June 2025|publisher=RTL Info|language=fr |publication-date=6 June 2025}}</ref>
+|''Le Soir'', ''RTL TVI'', ''Het Laatste Nieuws'', ''VTM''
+|600
+|style="background:#e8e8e8"|21.4%
+|style="background:{{party color|Socialist Party (Belgium)}}4d; color: black;"|'''21.7%'''
+|17.4%
+|7.4%
+|9.2%
+|3.2%
+|2.4%
+|2.5%
+|3.2%
+|1.7%
+|3.8%
+|2.1%
+|1.3%
+|0.5%
+|2.2%
+|style="background:{{party color|Socialist Party (Belgium)}}; color:#fff;"|0.3
+|-
+|{{opdrts||23|May|2025|year}}
+|[[Université libre de Bruxelles|ULB]], [[University of Antwerp|UAntwerp]]<ref name="RTBF-2025-05-23" />
+|''VRT'', ''de Standaard'', ''RTBF''
+|1,542
+|style="background:{{party color|Reformist Movement}}4d; color: black;"|'''21.4%'''
+|17.8%
+|style="background:#e8e8e8"|19.0%
+|8.3%
+|9.1%
+|4.3%
+|3.7%
+|–
+|4.4%
+|1.5%
+|2.6%
+|1.9%
+|–
+|2.1%
+|4.0%
+|style="background:{{party color|Reformist Movement}}; color:#fff;"|2.4
+|-
+|{{opdrts||24|Apr|2025|year}}
+| colspan="19" |[[Free and Responsible|lib.res]] is founded
+|-
+|{{opdrts|4|11|Mar|2025|year}}
+|Ipsos<ref name="LeSoir-2025-03-14" /><ref name="RTL-2025-03-14">{{Cite web |title=Si les Belges devaient revoter ce dimanche, le MR ne serait plus le premier parti de Wallonie|url=https://www.rtl.be/actu/belgique/politique/si-les-belges-devaient-revoter-ce-dimanche-le-mr-ne-serait-plus-le-premier-parti/2025-03-14/article/742574|access-date=18 March 2025|publisher=RTL Info|language=fr |publication-date=14 March 2025}}</ref>
+|''Le Soir'', ''RTL TVI'', ''Het Laatste Nieuws'', ''VTM''
+|600
+|style="background:{{party color|Reformist Movement}}4d; color: black;"|'''21.8%'''
+|style="background:#e8e8e8"|20.1%
+|17.1%
+|9.0%
+|9.7%
+|6.9%
+|1.6%
+|1.3%
+|–
+|1.3%
+|–
+|1.4%
+|1.1%
+|0.5%
+|8.2%
+|style="background:{{party color|Reformist Movement}}; color:#fff;"|1.7
+|-
+|{{opdrts|18|21|Nov|2024|year}}
+|Ipsos<ref name="LeSoir-2024-11-24-B">{{Cite web |title=Grand Baromètre : à Bruxelles, le PTB enregistre un résultat historique, le MR cède la première place au PS|url=https://www.lesoir.be/638031/article/2024-11-24/grand-barometre-bruxelles-le-ptb-enregistre-un-resultat-historique-le-mr-cede-la|access-date=25 November 2024|publisher=Le Soir|language=fr |publication-date=24 November 2024}}</ref><ref name="HLN-2024-11-24">{{Cite web |title=DE GROTE PEILING. N-VA blijft grootste partij van Vlaanderen, Conner Rousseau niet afgestraft voor lange regeringsonderhandeling|url=https://www.hln.be/binnenland/de-grote-peiling-n-va-blijft-grootste-partij-van-vlaanderen-conner-rousseau-niet-afgestraft-voor-lange-regeringsonderhandeling~a51dd691/|access-date=25 November 2024|publisher=Het Laatste Nieuws|language=nl |publication-date=24 November 2024}}</ref>
+|''Le Soir'', ''RTL TVI'', ''Het Laatste Nieuws'', ''VTM''
+|591
+|style="background:#e8e8e8"|20.0%
+|style="background:{{party color|Socialist Party (Belgium)}}4d; color: black;"|'''20.2%'''
+|19.7%
+|11.2%
+|6.5%
+|5.7%
+|2.3%
+|2.5%
+|3.2%
+|0.7%
+|1.6%
+|2.9%
+|1.2%
+|0.8%
+|1.5%
+|style="background:{{party color|Socialist Party (Belgium)}}; color:#fff;"|0.2
+|-
+|{{opdrts|11|17|Sep|2024|year}}
+|Ipsos<ref name="LeSoir-2024-09-20-B">{{Cite web |title=Grand Baromètre : à Bruxelles, MR et PS se consolident en tête (infographies)|url=https://www.lesoir.be/624171/article/2024-09-20/grand-barometre-bruxelles-mr-et-ps-se-consolident-en-tete-infographies|access-date=21 September 2024|publisher=Le Soir|language=fr |publication-date=20 September 2024}}</ref><ref name="HLN-2024-09-20">{{Cite web |title=N-VA blijft grootste partij van Vlaanderen, nieuw drama voor Open Vld|url=https://www.hln.be/binnenland/n-va-blijft-grootste-partij-van-vlaanderen-nieuw-drama-voor-open-vld~af760e98/|access-date=21 September 2024|publisher=Het Laatste Nieuws|language=nl |publication-date=20 September 2024}}</ref>
+|''Le Soir'', ''RTL TVI'', ''Het Laatste Nieuws'', ''VTM''
+|600
+|style="background:{{party color|Reformist Movement}}4d; color: black;"|'''22.6%'''
+|style="background:#e8e8e8"|20.4%
+|15.4%
+|9.8%
+|8.4%
+|6.2%
+|2.0%
+|2.0%
+|2.0%
+|1.5%
+|2.7%
+|1.4%
+|1.8%
+|1.5%
+|2.3%
+|style="background:{{party color|Reformist Movement}}; color:#fff;"|2.2
+|-
+| colspan="4" style="background:#e9e9e9;" |'''[[2024 Belgian federal election|2024 federal election]]<ref name="IBZ-Brussels-federal-2024">{{Cite web |title=Élections 2024 - Chambre des représentants - Bruxelles-Capitale - Résultats 2024|url=https://resultatselection.belgium.be/fr/election-results/chambre-des-représentants/2024/circonscription-électorale/250990|publisher=IBZ|language=fr}}</ref>'''
+| style="background:{{party color|Reformist Movement}}4d;"|'''23.15%'''
+| style="background:#d9d9d9;"| 18.60%
+| style="background:#e9e9e9;"| 16.75%
+| style="background:#e9e9e9;"| 11.30%
+| style="background:#e9e9e9;"| 9.52%
+| style="background:#e9e9e9;"| 6.58%
+| style="background:#e9e9e9;"| –
+| style="background:#e9e9e9;"| 4.78%
+| style="background:#e9e9e9;"| 2.79%
+| style="background:#e9e9e9;"| –
+| style="background:#e9e9e9;"| 2.46%
+| style="background:#e9e9e9;"| –
+| style="background:#e9e9e9;"| –
+| style="background:#e9e9e9;"| –
+| style="background:#e9e9e9;"| 4.07%
+| style="background:{{party color|Reformist Movement}}; color:#fff;"| 4.55
+|-
+| colspan="4" style="background:#e9e9e9;" |'''[[2024 Belgian regional elections#Brussels Parliament|2024 Brussels regional election]]<ref name="IBZ-Brussels-regional-2024">{{Cite web |title=Élections 2024 - Parlement de la Région de Bruxelles-Capitale - Résultats 2024|url=https://resultatselection.belgium.be/fr/election-results/parlement-de-la-région-de-bruxelles-capitale/2024/circonscription-électorale/251716|publisher=IBZ|language=fr}}</ref>'''
+| style="background:{{party color|Reformist Movement}}4d;"|'''25.95%'''
+| style="background:#d9d9d9;"| 22.05%
+| style="background:#e9e9e9;"| 20.92%
+| style="background:#e9e9e9;"| 9.85%
+| style="background:#e9e9e9;"| 10.68%
+| style="background:#e9e9e9;"| 5.70%
+| style="background:#e9e9e9;"| –
+| style="background:#e9e9e9;"| –
+| style="background:#e9e9e9;"| –
+| style="background:#e9e9e9;"| –
+| style="background:#e9e9e9;"| –
+| style="background:#e9e9e9;"| –
+| style="background:#e9e9e9;"| –
+| style="background:#e9e9e9;"| –
+| style="background:#e9e9e9;"| 4.85%
+| style="background:{{party color|Reformist Movement}}; color:#fff;"| 3.90
+|}
+
+
+=== Seat projections ===
+The table below shows seat projections for the [[Chamber of Representatives (Belgium)|Chamber of Representatives]] according to a reporting newspaper or polling firm.
+
+{| class="wikitable sortable sticky-header-multi mw-datatable" style="text-align:center; font-size:90%; line-height:14px;"
+|+ 76 seats needed for a majority
+! rowspan="2"|Date(s)<br/>conducted
+! rowspan="2"|Pollster
+! rowspan="2"|Client
+! class="unsortable" style="width:40px;" class="sorttop"|[[New Flemish Alliance|N-VA]]
+! class="unsortable" style="width:40px;" class="sorttop"|[[Vlaams Belang|VB]]
+! class="unsortable" style="width:40px;" class="sorttop"|[[Reformist Movement|MR]]
+! class="unsortable" style="width:40px;" class="sorttop"|[[Socialist Party (Belgium)|PS]]
+! class="unsortable" style="width:40px;" class="sorttop"|[[Workers' Party of Belgium|PVDA/<br />PTB]]
+! class="unsortable" style="width:40px;" class="sorttop"|[[Les Engagés|LE]]
+! class="unsortable" style="width:40px;" class="sorttop"|[[Vooruit (political party)|Vooruit]]
+! class="unsortable" style="width:40px;" class="sorttop"|[[Christian Democratic and Flemish|CD&V]]
+! class="unsortable" style="width:40px;" class="sorttop"|[[Anders (political party)|Anders]]
+! class="unsortable" style="width:40px;" class="sorttop"|[[Groen (political party)|Groen]]
+! class="unsortable" style="width:40px;" class="sorttop"|[[Ecolo|Eco]]
+! class="unsortable" style="width:40px;" class="sorttop"|[[DéFI]]
+! rowspan="2" class="unsortable" style="width:40px;" |Others
+! rowspan="2" data-sort-type="number"|Lead
+! class="unsortable" |{{abbr|Maj.|N-VA, MR, Les Engagés, Vooruit, CD&V}}
+! class="unsortable" |{{abbr|Opp.|Vlaams Belang, PS, PTB-PVDA, Anders, Groen, Ecolo, DéFI}}
+! rowspan="2" data-sort-type="number"|Lead
+|-
+! data-sort-type="number" style="background:{{party color|New Flemish Alliance}};"|
+! data-sort-type="number" style="background:{{party color|Vlaams Belang}};"|
+! data-sort-type="number" style="background:{{party color|Reformist Movement}};"|
+! data-sort-type="number" style="background:{{party color|Socialist Party (Belgium)}};"|
+! data-sort-type="number" style="background:{{party color|Workers' Party of Belgium}};"|
+! data-sort-type="number" style="background:{{party color|Les Engagés}};"|
+! data-sort-type="number" style="background:{{party color|Vooruit (political party)}};"|
+! data-sort-type="number" style="background:{{party color|Christian Democratic and Flemish}};"|
+! data-sort-type="number" style="background:{{party color|Anders (political party)}};"|
+! data-sort-type="number" style="background:{{party color|Groen (political party)}};"|
+! data-sort-type="number" style="background:{{party color|Ecolo}};"|
+! data-sort-type="number" style="background:{{party color|DéFI}};"|
+! style="background:#D9E9F4"|
+! style="background:#ff77774d"|
+|-
+|{{opdrts|8|15|Sep|2026|year}}
+|Ipsos<ref name="LeSoir-2026-09-19-seats">{{Cite web |title=Grand Baromètre : les partis francophones de l’Arizona en grande difficulté à la Chambre (infographie)|url=https://www.lesoir.be/771843/article/2026-09-19/grand-barometre-les-partis-francophones-de-larizona-en-grande-difficulte-la|url-access=subscription|access-date=19 September 2026|publisher=Le Soir|language=fr |publication-date=19 September 2026}}</ref>
+|''Le Soir'', ''RTL TVI'', ''Het Laatste Nieuws'', ''VTM''
+|22
+|style="background:#fff0004d; color: black;"|'''26'''
+|13
+|19
+|style="background:#e8e8e8"|23
+|11
+|12
+|12
+|3
+|4
+|4
+|1
+|0
+|style="background:{{party color|Vlaams Belang}}; color:#000;"|3
+|70
+|style="background:#ff77774d"|80
+|style="background:#ff77774d"|10
+|-
+|{{opdrts|1|9|Jun|2026|year}}
+|Ipsos<ref name="LeSoir-2026-06-13-seats">{{Cite web |title=Grand Baromètre : l’Arizona plus faible que jamais|url=https://www.lesoir.be/752726/article/2026-06-13/grand-barometre-larizona-plus-faible-que-jamais|url-access=subscription|access-date=13 June 2026|publisher=Le Soir|language=fr |publication-date=13 June 2026}}</ref>
+|''Le Soir'', ''RTL TVI'', ''Het Laatste Nieuws'', ''VTM''
+|style="background:#e8e8e8"|22
+|style="background:#fff0004d; color: black;"|'''26'''
+|12
+|19
+|20
+|14
+|12
+|10
+|4
+|6
+|4
+|1
+|0
+|style="background:{{party color|Vlaams Belang}}; color:#000;"|4
+|70
+|style="background:#ff77774d"|80
+|style="background:#ff77774d"|10
+|-
+|{{opdrts|9|5|Apr|2026|year}}
+|[[Université libre de Bruxelles|ULB]], [[University of Antwerp|UAntwerp]]<ref name="RTBF-2026-05-29" />
+|''RTBF'', ''VRT'', ''de Standaard''
+|style="background:#f2bd2e4d; color: black;"|'''27'''
+|20
+|14
+|18
+|style="background:#e8e8e8"|23
+|12
+|12
+|10
+|4
+|6
+|3
+|1
+|0
+|style="background:{{party color|New Flemish Alliance}}; color:#000;"|4
+|75
+|style="background:#ff77774d"|75
+|style="background:#ff77774d"|0
+|-
+|{{opdrts|2|9|Mar|2026|year}}
+|Ipsos<ref name="LeSoir-2026-03-14-seats">{{Cite web |title=Grand Baromètre : avec 71 sièges à la Chambre, l’Arizona échoue à cinq sièges de la majorité|url=https://www.lesoir.be/734488/article/2026-03-14/grand-barometre-avec-71-sieges-la-chambre-larizona-echoue-cinq-sieges-de-la|url-access=subscription|access-date=14 March 2026|publisher=Le Soir|language=fr |publication-date=14 March 2026}}</ref>
+|''Le Soir'', ''RTL TVI'', ''Het Laatste Nieuws'', ''VTM''
+|style="background:#f2bd2e4d; color: black;"|'''25'''
+|style="background:#e8e8e8"|24
+|13
+|20
+|23
+|11
+|12
+|10
+|2
+|6
+|4
+|0
+|0
+|style="background:{{party color|New Flemish Alliance}}; color:#000;"|1
+|71
+|style="background:#ff77774d"|79
+|style="background:#ff77774d"|8
+|-
+|{{opdrts||19|Jan|2026|year}}
+| colspan="19" |Open VLD changes its name to [[Anders (political party)|Anders]]
+|-
+|{{opdrts|1|9|Dec|2025|year}}
+|Ipsos<ref name="LeSoir-2025-12-13-seats">{{Cite web |title=Grand Baromètre : l’Arizona plus du tout majoritaire à la Chambre (infographies)|url=https://www.lesoir.be/716669/article/2025-12-13/grand-barometre-larizona-plus-du-tout-majoritaire-la-chambre-infographies|url-access=subscription|access-date=13 December 2025|publisher=Le Soir|language=fr |publication-date=13 December 2025}}</ref>
+|''Le Soir'', ''RTL TVI'', ''Het Laatste Nieuws'', ''VTM''
+|style="background:#f2bd2e4d; color: black;"|'''26'''
+|style="background:#e8e8e8"|24
+|13
+|19
+|22
+|11
+|9
+|12
+|4
+|5
+|4
+|1
+|0
+|style="background:{{party color|New Flemish Alliance}}; color:#000;"|2
+|71
+|style="background:#ff77774d"|79
+|style="background:#ff77774d"|8
+|-
+|{{opdrts|16|23|Sep|2025|year}}
+|Ipsos<ref name="LeSoir-2025-09-27-seats">{{Cite web |title=Grand Baromètre : l’Arizona n’a plus de majorité au Parlement|url=https://www.lesoir.be/701444/article/2025-09-27/grand-barometre-larizona-na-plus-de-majorite-au-parlement|url-access=subscription|access-date=28 September 2025|publisher=Le Soir|language=fr |publication-date=27 September 2025}}</ref>
+|''Le Soir'', ''RTL TVI'', ''Het Laatste Nieuws'', ''VTM''
+|style="background:#e8e8e8"|22
+|style="background:#fff0004d; color: black;"|'''25'''
+|16
+|19
+|20
+|11
+|13
+|12
+|2
+|6
+|4
+|0
+|0
+|style="background:{{party color|Vlaams Belang}}; color:#000;"|3
+|74
+|style="background:#ff77774d"|76
+|style="background:#ff77774d"|2
+|-
+|{{opdrts|27|3|Jun|2025|year}}
+|Ipsos<ref name="LeSoir-2025-06-07-seats">{{Cite web |title=Grand Baromètre : la majorité Arizona plus courte qu’il y a un an (infographie)|url=https://www.lesoir.be/680387/article/2025-06-07/grand-barometre-la-majorite-arizona-plus-courte-quil-y-un-infographie|access-date=7 June 2025|publisher=Le Soir|language=fr |publication-date=7 June 2025}}</ref>
+|''Le Soir'', ''RTL TVI'', ''Het Laatste Nieuws'', ''VTM''
+|style="background:#f2bd2e4d; color: black;"|'''25'''
+|style="background:#e8e8e8"|21
+|16
+|19
+|19
+|10
+|13
+|13
+|4
+|5
+|5
+|0
+|0
+|style="background:{{party color|New Flemish Alliance}}; color:#000;"|4
+|style="background:#D9E9F4"|77
+|73
+|style="background:#D9E9F4"|4
+|-
+|{{opdrts||23|May|2025|year}}
+|[[Université libre de Bruxelles|ULB]], [[University of Antwerp|UAntwerp]]<ref name="VRT-2025-05-23" />
+|''VRT'', ''de Standaard'', ''RTBF''
+|style="background:#f2bd2e4d; color: black;"|'''26'''
+|style="background:#e8e8e8"|18
+|style="background:#e8e8e8"|18
+|16
+|17
+|13
+|14
+|12
+|4
+|6
+|5
+|1
+|0
+|style="background:{{party color|New Flemish Alliance}}; color:#000;"|8
+|style="background:#D9E9F4"|83<ref name="RTBF-2025-05-23" />
+|67
+|style="background:#D9E9F4"|16
+|-
+|{{opdrts||24|Apr|2025|year}}
+| colspan="19" |[[Free and Responsible|lib.res]] is founded
+|-
+|{{opdrts|4|11|Mar|2025|year}}
+|Ipsos<ref name="LeSoir-2025-03-14-seats">{{Cite web |title=Grand Baromètre : le PS et le PTB se réveillent en Wallonie, le Vlaams Belang reprend la tête en Flandre|url=https://www.lesoir.be/661736/article/2025-03-14/grand-barometre-le-ps-et-le-ptb-se-reveillent-en-wallonie-le-vlaams-belang|access-date=18 March 2025|publisher=Le Soir|language=fr |publication-date=14 March 2025}}</ref>
+|''Le Soir'', ''RTL TVI'', ''Het Laatste Nieuws'', ''VTM''
+|style="background:#f2bd2e4d; color: black;"|'''25'''
+|–
+|16
+|–
+|–
+|11
+|13
+|10
+|4
+|–
+|–
+|–
+|–
+|–
+|75
+|style="background:#ff77774d"|75
+|style="background:#ff77774d"|0
+|-
+|{{opdrts|18|21|Nov|2024|year}}
+|Ipsos<ref name="LeSoir-2024-11-25-seats">{{Cite web |title=Grand Baromètre : la projection des sièges à la Chambre fait perdre deux sièges à l’Arizona|url=https://www.lesoir.be/638070/article/2024-11-25/grand-barometre-la-projection-des-sieges-la-chambre-fait-perdre-deux-sieges|access-date=25 November 2024|publisher=Le Soir|language=fr |publication-date=25 November 2024}}</ref>
+|''Le Soir'', ''RTL TVI'', ''Het Laatste Nieuws'', ''VTM''
+|style="background:#f2bd2e4d; color: black;"|'''24'''
+|style="background:#e8e8e8"|23
+|16
+|17
+|16
+|14
+|14
+|11
+|5
+|5
+|4
+|1
+|0
+|style="background:{{party color|New Flemish Alliance}}; color:#000;"|1
+|style="background:#D9E9F4"|79
+|71
+|style="background:#D9E9F4"|8
+|-
+|{{opdrts|11|17|Sep|2024|year}}
+|Ipsos<ref name="LeSoir-2024-09-21-seats">{{Cite web |title=Grand Baromètre : l’Arizona s’impose toujours dans les chiffres, et se fait attendre dans la réalité (infographie)|url=https://www.lesoir.be/624239/article/2024-09-21/grand-barometre-larizona-simpose-toujours-dans-les-chiffres-et-se-fait-attendre|access-date=21 September 2024|publisher=Le Soir|language=fr |publication-date=21 September 2024}}</ref>
+|''Le Soir'', ''RTL TVI'', ''Het Laatste Nieuws'', ''VTM''
+|style="background:#f2bd2e4d; color: black;"|'''26'''
+|style="background:#e8e8e8"|23
+|17
+|15
+|17
+|15
+|13
+|10
+|5
+|4
+|4
+|1
+|0
+|style="background:{{party color|New Flemish Alliance}}; color:#000;"|3
+|style="background:#D9E9F4"|81
+|69
+|style="background:#D9E9F4"|12
+|-
+| colspan="3" style="background:#e9e9e9;" |'''[[2024 Belgian federal election|2024 federal election]]'''
+| style="background:#f2bd2e4d;"|'''24'''
+| style="background:#d9d9d9;"| 20
+| style="background:#e9e9e9;"| 19
+| style="background:#e9e9e9;"| 16
+| style="background:#e9e9e9;"| 15
+| style="background:#e9e9e9;"| 14
+| style="background:#e9e9e9;"| 13
+| style="background:#e9e9e9;"| 11
+| style="background:#e9e9e9;"| 8
+| style="background:#e9e9e9;"| 7
+| style="background:#e9e9e9;"| 2
+| style="background:#e9e9e9;"| 1
+| style="background:#e9e9e9;"| 0
+| style="background:{{party color|New Flemish Alliance}}; color:#000;"| 4
+| style="background:#e9e9e9;"| 81
+| style="background:#e9e9e9;"| 69
+| style="background:#e9e9e9;"| 12
+|}
+
+== See also ==
+* [[Opinion polling for the 2024 Belgian elections]]
+
+== References ==
+{{reflist}}
+
+{{Future opinion polling}}
+
+[[Category:Opinion polling in Belgium|2024]]
+[[Category:Opinion polling for future elections|Belgium]]

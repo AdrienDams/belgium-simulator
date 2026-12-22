@@ -1,0 +1,85 @@
+{
+	"meta.title": "Simulateur de coalition belge",
+	"meta.description": "Construisez votre propre majorité à la Chambre des représentants à partir du dernier sondage.",
+
+	"skip.toMain": "Aller au simulateur",
+
+	"header.title": "Simulateur de coalition",
+	"header.subtitle": "Construisez une majorité à la Chambre des représentants, avec les sièges projetés à partir du dernier sondage disponible.",
+
+	"lang.label": "Langue",
+
+	"root.continue": "Continuer en français",
+
+	"error.title": "Page introuvable",
+	"error.back": "Retour au simulateur",
+
+	"poll.summary": "Dernier sondage : {pollster} pour {clients}",
+	"poll.fieldwork": "Terrain : {dates}",
+	"poll.published": "Publié le {date}",
+	"poll.publishedFallback": "Fin du terrain le {date} (date de publication introuvable)",
+	"poll.source": "Source :",
+	"poll.wikipedia": "Tableau des sondages sur Wikipédia (version utilisée)",
+
+	"source.legend": "Répartition des sièges",
+	"source.calc": "Calcul de ce site",
+	"source.projection": "Projection de {pollster}",
+	"source.projectionNote": "Projection en sièges publiée par {pollster} le {date}.",
+	"source.noProjection": "Sièges calculés par ce site à partir du sondage.",
+
+	"chamber.title": "Chambre des représentants, 150 sièges",
+	"chamber.description": "{coalition} sièges dans la coalition, {others} sièges en dehors, {unallocated} non attribués.",
+	"chamber.president": "Président",
+
+	"summary.heading": "Votre coalition",
+	"summary.reached": "Majorité atteinte",
+	"summary.none": "Pas de majorité",
+	"summary.weak.nl": "Trop peu d'élus NL",
+	"summary.weak.fr": "Trop peu d'élus FR",
+	"summary.missing_one": "Il manque {count} siège pour une majorité",
+	"summary.missing_other": "Il manque {count} sièges pour une majorité",
+	"summary.status": "{seats} sièges sur 150. {majority}. Groupe néerlandophone : {nl}. Groupe francophone : {fr}.",
+
+	"group.nl": "Groupe néerlandophone",
+	"group.fr": "Groupe francophone",
+	"group.nl.short": "NL",
+	"group.fr.short": "FR",
+	"group.count": "{seats} sièges sur {size}, {needed} nécessaires",
+	"group.ok": "Majorité",
+	"group.missing": "Pas de majorité",
+
+	"conflicts.heading": "Exclusions mutuelles",
+	"conflicts.warning": "{a} et {b} ont exclu de gouverner ensemble ({kind}).",
+	"conflicts.kind.cordon-sanitaire": "cordon sanitaire",
+	"conflicts.kind.stated-refusal": "refus déclaré",
+	"conflicts.source": "Source",
+
+	"presets.heading": "Partir d'une coalition connue",
+	"presets.clear": "Vider la coalition",
+
+	"parties.heading": "Partis",
+	"party.seats_one": "{count} siège",
+	"party.seats_other": "{count} sièges",
+
+	"edit.toggle": "Modifier les sièges",
+	"edit.decrease": "Retirer un siège à {party} ({group})",
+	"edit.increase": "Ajouter un siège à {party} ({group})",
+	"edit.input": "Sièges de {party} ({group})",
+	"edit.reset": "Revenir au dernier sondage",
+	"edit.unallocated_one": "{count} siège n'est pas attribué.",
+	"edit.unallocated_other": "{count} sièges ne sont pas attribués.",
+	"edit.full": "Les 150 sièges sont attribués. Pour donner plus de sièges à un parti, retirez-en d'abord à un autre.",
+
+	"palette.toggle": "Mode daltonien",
+
+	"share.button": "Partager",
+	"share.copied": "Lien copié",
+	"share.failed": "La copie a échoué : utilisez la barre d'adresse pour partager cette page.",
+	"share.stale": "Ce lien a été créé avec un sondage plus ancien. Ses modifications de sièges ont été appliquées au sondage actuel.",
+
+	"method.link": "Méthode, sources et limites : GitHub",
+
+	"footer.licence": "Code sous licence MIT. Données de sondage issues de Wikipédia (CC BY-SA 4.0) et des sources qu'elle cite.",
+	"footer.logos": "Les logos appartiennent à leurs partis.",
+	"footer.independent": "Projet indépendant, sans lien avec un parti, un institut de sondage ou un média."
+}

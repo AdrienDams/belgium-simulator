@@ -1,0 +1,17 @@
+# Lockfile
+bun.lock
+
+# Generated output
+/build
+/.svelte-kit
+/test-results
+/playwright-report
+
+# Verbatim transcript: must never be reformatted
+LLM_PROMPTS.md
+
+# Saved upstream data used as test fixtures
+tools/poll-updater/test/fixtures/
+
+# Static assets (logos are stored exactly as downloaded)
+/static

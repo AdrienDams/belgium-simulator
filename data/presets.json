@@ -1,0 +1,32 @@
+[
+	{
+		"id": "arizona",
+		"parties": ["nva", "mr", "le", "vooruit", "cdv"],
+		"name": {
+			"en": "Arizona",
+			"fr": "Arizona",
+			"nl": "Arizona",
+			"de": "Arizona"
+		}
+	},
+	{
+		"id": "vivaldi",
+		"parties": ["ps", "mr", "ecolo", "cdv", "anders", "vooruit", "groen"],
+		"name": {
+			"en": "Vivaldi",
+			"fr": "Vivaldi",
+			"nl": "Vivaldi",
+			"de": "Vivaldi"
+		}
+	},
+	{
+		"id": "swedish",
+		"parties": ["nva", "mr", "cdv", "anders"],
+		"name": {
+			"en": "Swedish coalition",
+			"fr": "Suédoise",
+			"nl": "Zweedse coalitie",
+			"de": "Schwedische Koalition"
+		}
+	}
+]

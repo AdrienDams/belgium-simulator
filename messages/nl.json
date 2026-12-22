@@ -1,0 +1,85 @@
+{
+	"meta.title": "Belgische coalitiesimulator",
+	"meta.description": "Bouw je eigen meerderheid in de Belgische Kamer van volksvertegenwoordigers, vertrekkend van de laatste peiling.",
+
+	"skip.toMain": "Naar de simulator",
+
+	"header.title": "Coalitiesimulator",
+	"header.subtitle": "Bouw een meerderheid in de Kamer van volksvertegenwoordigers, met een zetelprojectie op basis van de laatste beschikbare peiling.",
+
+	"lang.label": "Taal",
+
+	"root.continue": "Verder in het Nederlands",
+
+	"error.title": "Pagina niet gevonden",
+	"error.back": "Terug naar de simulator",
+
+	"poll.summary": "Laatste peiling: {pollster} voor {clients}",
+	"poll.fieldwork": "Veldwerk: {dates}",
+	"poll.published": "Gepubliceerd op {date}",
+	"poll.publishedFallback": "Veldwerk afgerond op {date} (publicatiedatum niet gevonden)",
+	"poll.source": "Bron:",
+	"poll.wikipedia": "Peilingtabel op Wikipedia (gebruikte versie)",
+
+	"source.legend": "Zetelverdeling",
+	"source.calc": "Berekening van deze site",
+	"source.projection": "Projectie van {pollster}",
+	"source.projectionNote": "Zetelprojectie gepubliceerd door {pollster} op {date}.",
+	"source.noProjection": "Zetels berekend door deze site op basis van de peiling.",
+
+	"chamber.title": "Kamer van volksvertegenwoordigers, 150 zetels",
+	"chamber.description": "{coalition} zetels in de coalitie, {others} zetels erbuiten, {unallocated} niet toegewezen.",
+	"chamber.president": "Voorzitter",
+
+	"summary.heading": "Jouw coalitie",
+	"summary.reached": "Meerderheid bereikt",
+	"summary.none": "Geen meerderheid",
+	"summary.weak.nl": "Te weinig NL-zetels",
+	"summary.weak.fr": "Te weinig FR-zetels",
+	"summary.missing_one": "{count} zetel te kort voor een meerderheid",
+	"summary.missing_other": "{count} zetels te kort voor een meerderheid",
+	"summary.status": "{seats} zetels op 150. {majority}. Nederlandse taalgroep: {nl}. Franse taalgroep: {fr}.",
+
+	"group.nl": "Nederlandse taalgroep",
+	"group.fr": "Franse taalgroep",
+	"group.nl.short": "NL",
+	"group.fr.short": "FR",
+	"group.count": "{seats} van {size} zetels, {needed} nodig",
+	"group.ok": "Meerderheid",
+	"group.missing": "Geen meerderheid",
+
+	"conflicts.heading": "Wederzijdse uitsluitingen",
+	"conflicts.warning": "{a} en {b} hebben uitgesloten om samen te besturen ({kind}).",
+	"conflicts.kind.cordon-sanitaire": "cordon sanitaire",
+	"conflicts.kind.stated-refusal": "uitgesproken weigering",
+	"conflicts.source": "Bron",
+
+	"presets.heading": "Vertrek van een bekende coalitie",
+	"presets.clear": "Coalitie leegmaken",
+
+	"parties.heading": "Partijen",
+	"party.seats_one": "{count} zetel",
+	"party.seats_other": "{count} zetels",
+
+	"edit.toggle": "Zetels aanpassen",
+	"edit.decrease": "Eén zetel weghalen bij {party} ({group})",
+	"edit.increase": "Eén zetel toevoegen aan {party} ({group})",
+	"edit.input": "Zetels van {party} ({group})",
+	"edit.reset": "Terug naar de laatste peiling",
+	"edit.unallocated_one": "{count} zetel is niet toegewezen.",
+	"edit.unallocated_other": "{count} zetels zijn niet toegewezen.",
+	"edit.full": "Alle 150 zetels zijn toegewezen. Haal eerst zetels weg bij een andere partij om een partij meer zetels te geven.",
+
+	"palette.toggle": "Kleurenblindmodus",
+
+	"share.button": "Delen",
+	"share.copied": "Link gekopieerd",
+	"share.failed": "Kopiëren mislukt: gebruik de adresbalk om deze pagina te delen.",
+	"share.stale": "Deze link werd gemaakt met een oudere peiling. De zetelwijzigingen werden toegepast op de huidige peiling.",
+
+	"method.link": "Methode, bronnen en beperkingen: GitHub",
+
+	"footer.licence": "Code onder MIT-licentie. Peilingcijfers van Wikipedia (CC BY-SA 4.0) en de bronnen die het vermeldt.",
+	"footer.logos": "De partijlogo's zijn eigendom van de partijen.",
+	"footer.independent": "Een onafhankelijk project, niet verbonden aan een partij, peilingbureau of medium."
+}
