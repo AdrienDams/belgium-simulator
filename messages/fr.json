@@ -25,7 +25,7 @@
 	"source.calc": "Calcul de ce site",
 	"source.projection": "Projection de {pollster}",
 	"source.projectionNote": "Projection en sièges publiée par {pollster} le {date}.",
-	"source.noProjection": "Sièges calculés par ce site à partir du sondage.",
+	"source.noProjection": "Wikipédia ne donne pas encore de projection en sièges pour ce sondage. Ce site a donc calculé les sièges à partir des intentions de vote.",
 
 	"chamber.title": "Chambre des représentants, 150 sièges",
 	"chamber.description": "{coalition} sièges dans la coalition, {others} sièges en dehors, {unallocated} non attribués.",
@@ -47,12 +47,6 @@
 	"group.count": "{seats} sièges sur {size}, {needed} nécessaires",
 	"group.ok": "Majorité",
 	"group.missing": "Pas de majorité",
-
-	"conflicts.heading": "Exclusions mutuelles",
-	"conflicts.warning": "{a} et {b} ont exclu de gouverner ensemble ({kind}).",
-	"conflicts.kind.cordon-sanitaire": "cordon sanitaire",
-	"conflicts.kind.stated-refusal": "refus déclaré",
-	"conflicts.source": "Source",
 
 	"presets.heading": "Partir d'une coalition connue",
 	"presets.clear": "Vider la coalition",

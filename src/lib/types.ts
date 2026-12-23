@@ -1,4 +1,4 @@
-import type { Exclusion, Party, Poll, Preset } from '#core/schema.ts';
+import type { Party, Poll, Preset } from '#core/schema.ts';
 import type { SeatMap } from '#core/seat-map.ts';
 import type { SeatSource } from '#core/url-state.ts';
 
@@ -7,7 +7,6 @@ export interface SimulatorData {
 	/** Sorted left to right. */
 	parties: Party[];
 	presets: Preset[];
-	exclusions: Exclusion[];
 	poll: Poll;
 	/** Seats from this site's calculation (proportional swing). */
 	calc: SeatMap;

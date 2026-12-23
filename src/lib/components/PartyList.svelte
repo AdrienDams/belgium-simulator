@@ -80,7 +80,7 @@
 		onfocusin={focus}
 		onfocusout={blur}
 	>
-		{#each sim.data.parties as party (party.id)}
+		{#each sim.listedParties as party (party.id)}
 			<PartyCard {sim} {party} />
 		{/each}
 	</ul>

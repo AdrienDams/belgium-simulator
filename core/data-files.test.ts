@@ -1,11 +1,10 @@
 import { existsSync, readdirSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
-import exclusionsJson from '../data/exclusions.json';
 import presetsJson from '../data/presets.json';
 import { contrastRatio, inkOn } from './color';
 import { LOCALES } from './locales';
 import { COLOR_BLIND_PALETTE } from './palette';
-import { ExclusionsSchema, LocalizedSchema, PresetsSchema } from './schema';
+import { LocalizedSchema, PresetsSchema } from './schema';
 import { parties } from './test-fixtures';
 
 describe('data files', () => {
@@ -13,17 +12,16 @@ describe('data files', () => {
 		expect(Object.keys(LocalizedSchema.shape)).toEqual([...LOCALES]);
 	});
 
-	it('validate presets and exclusions against known parties', () => {
+	it('validate presets against known parties', () => {
 		const ids = new Set(parties.map((p) => p.id));
 		for (const preset of PresetsSchema.parse(presetsJson)) {
 			for (const id of preset.parties) expect(ids.has(id), `${preset.id}: ${id}`).toBe(true);
 		}
-		expect(() => ExclusionsSchema.parse(exclusionsJson)).not.toThrow();
 	});
 
 	it('lists every official colour on which white text falls short of 4.5:1', () => {
 		// The official colours are shown unchanged, even where white text on them is
-		// hard to read. The README lists these parties; a new one must be added on purpose.
+		// hard to read. A new party must be added to this list on purpose.
 		const lowContrast = parties
 			.filter((p) => contrastRatio(p.color, '#FFFFFF') < 4.5)
 			.map((p) => p.id);

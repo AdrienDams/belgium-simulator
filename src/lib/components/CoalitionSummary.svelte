@@ -4,7 +4,6 @@
 	import type { Simulator } from '#lib/state/simulator.svelte.ts';
 	import X from 'lucide-svelte/icons/x';
 	import Chamber from './Chamber.svelte';
-	import Conflicts from './Conflicts.svelte';
 	import EditStatus from './EditStatus.svelte';
 	import GroupMeters from './GroupMeters.svelte';
 	import MajorityMeter from './MajorityMeter.svelte';
@@ -58,6 +57,5 @@
 		<PaletteToggle />
 		<ShareButton {sim} />
 	</div>
-	<Conflicts {sim} />
 	<EditStatus {sim} />
 </section>

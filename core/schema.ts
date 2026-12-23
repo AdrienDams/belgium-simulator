@@ -138,14 +138,6 @@ export const PresetSchema = z.strictObject({
 });
 export const PresetsSchema = z.array(PresetSchema);
 
-export const ExclusionSchema = z.strictObject({
-	parties: z.tuple([id, id]),
-	kind: z.enum(['cordon-sanitaire', 'stated-refusal']),
-	note: LocalizedSchema.optional(),
-	source: z.url().optional()
-});
-export const ExclusionsSchema = z.array(ExclusionSchema);
-
 export const SourceSchema = z.strictObject({
 	url: z.url(),
 	title: text.optional(),
@@ -195,6 +187,5 @@ export type Party = z.infer<typeof PartySchema>;
 export type Constituency = z.infer<typeof ConstituencySchema>;
 export type Baseline = z.infer<typeof BaselineSchema>;
 export type Preset = z.infer<typeof PresetSchema>;
-export type Exclusion = z.infer<typeof ExclusionSchema>;
 export type Source = z.infer<typeof SourceSchema>;
 export type Poll = z.infer<typeof PollSchema>;

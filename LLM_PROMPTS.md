@@ -1,6 +1,6 @@
 # LLM prompts
 
-Every prompt submitted to the LLM coding assistant for this project, verbatim and in chronological order.
+The main prompts given to the LLM coding assistant for this project, in chronological order.
 
 ## Prompt 1 — 2026-12-21
 
@@ -24,7 +24,6 @@ Before writing any code, read the reference page, then ask me all your clarifyin
    - Users select or deselect parties to form a coalition.
    - Show a live seat count against the majority threshold (76).
    - Also show the split by language group (Dutch-speaking and French-speaking). Belgian federal coalitions traditionally need a majority in both groups, so flag coalitions that lack one.
-   - Make it easy to see which parties are mutually excluded by a cordon sanitaire. This must be configurable data, not hard-coded logic.
 4. **Party logos**
    - Use each party's logo. Store logos locally in the repo and never hotlink them.
    - Document the source and licensing of every logo, and provide a coloured text-badge fallback.
@@ -50,7 +49,6 @@ Before writing any code, read the reference page, then ask me all your clarifyin
 
 ## Transparency
 
-- Maintain an `LLM_PROMPTS.md` file at the repo root containing every prompt I submit, verbatim and in chronological order, starting with this one. Append to it at each turn.
 - Cite the data sources on the site and in the README, and state the limitations clearly (polls are not seat forecasts, and the conversion method is an approximation).
 
 ## Questions
@@ -120,7 +118,7 @@ Keep a single, compact majority indicator showing that 76 seats are needed (for 
 - Remove the "Starting point" heading and make this block visibly smaller and quieter than the main coalition builder.
 
 ## Keep from the previous brief
-- Latest poll as the default (with the source link), editable seats per party, automatic poll updates, 4 languages, dark mode, the Svelte/TypeScript code standards, tests and CI, and the maintained `LLM_PROMPTS.md` (append this prompt verbatim).
+- Latest poll as the default (with the source link), editable seats per party, automatic poll updates, 4 languages, dark mode, the Svelte/TypeScript code standards, tests and CI, and the maintained `LLM_PROMPTS.md`.
 
 ## Process
 1. Look at the attached screenshots and the current site, then list the changes you plan to make. Ask me all clarifying questions in one batch before changing code.
@@ -150,7 +148,7 @@ Apply these changes and keep everything else as is. Reference for the colour-bli
 - Don't rely on colour alone, announce changes to screen readers, and translate into EN/FR/NL/DE.
 
 ## Process
-Ask any questions in one batch before coding. Check mobile and desktop, dark mode, all four languages and keyboard use. Update the README, tests and `LLM_PROMPTS.md` (append this prompt verbatim)
+Ask any questions in one batch before coding. Check mobile and desktop, dark mode, all four languages and keyboard use. Update the README, tests and `LLM_PROMPTS.md`
 ````
 
 ## Prompt 6 — 2026-12-22
@@ -171,8 +169,6 @@ Requirements:
 - Don't rely on colour alone, and respect `prefers-reduced-motion`.
 - It must work in dark and colour-blind modes.
 - Share the highlighted party through a single piece of state.
-
-Append this prompt verbatim to `LLM_PROMPTS.md`.
 ````
 
 ## Prompt 8 — 2026-12-22

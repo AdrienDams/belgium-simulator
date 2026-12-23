@@ -1,5 +1,4 @@
 import { CHAMBER_SEATS, LANGUAGE_GROUPS, MAJORITY, type LanguageGroup } from './constants';
-import type { Exclusion } from './schema';
 import { groupTotals, totalSeats, type SeatMap } from './seat-map';
 
 export interface GroupStatus {
@@ -24,8 +23,6 @@ export interface CoalitionSummary {
 	 * It cannot be both: half of each group is at most 75 seats.
 	 */
 	weakGroup: LanguageGroup | null;
-	/** Exclusions whose two parties are both in the coalition. */
-	conflicts: Exclusion[];
 	allocated: number;
 	unallocated: number;
 }
@@ -37,8 +34,7 @@ export function majorityOf(size: number): number {
 
 export function summarizeCoalition(
 	seatMap: SeatMap,
-	coalition: readonly string[],
-	exclusions: readonly Exclusion[] = []
+	coalition: readonly string[]
 ): CoalitionSummary {
 	const members = new Set(coalition);
 	const sizes = groupTotals(seatMap);
@@ -69,7 +65,6 @@ export function summarizeCoalition(
 		missing: Math.max(0, MAJORITY - seats),
 		groups,
 		weakGroup: (hasMajority && LANGUAGE_GROUPS.find((g) => !groups[g].hasMajority)) || null,
-		conflicts: exclusions.filter((e) => members.has(e.parties[0]) && members.has(e.parties[1])),
 		allocated,
 		unallocated: CHAMBER_SEATS - allocated
 	};

@@ -25,7 +25,7 @@
 	"source.calc": "This site's calculation",
 	"source.projection": "{pollster}'s projection",
 	"source.projectionNote": "Seat projection published by {pollster} on {date}.",
-	"source.noProjection": "Seats calculated by this site from the poll.",
+	"source.noProjection": "Wikipedia lists no seat projection for this poll yet, so this site calculated the seats from its vote shares.",
 
 	"chamber.title": "Chamber of Representatives, 150 seats",
 	"chamber.description": "{coalition} seats in the coalition, {others} seats outside it, {unallocated} unallocated.",
@@ -47,12 +47,6 @@
 	"group.count": "{seats} of {size} seats, {needed} needed",
 	"group.ok": "Majority",
 	"group.missing": "No majority",
-
-	"conflicts.heading": "Mutual exclusions",
-	"conflicts.warning": "{a} and {b} have ruled out governing together ({kind}).",
-	"conflicts.kind.cordon-sanitaire": "cordon sanitaire",
-	"conflicts.kind.stated-refusal": "stated refusal",
-	"conflicts.source": "Source",
 
 	"presets.heading": "Start from a known coalition",
 	"presets.clear": "Clear coalition",

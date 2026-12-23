@@ -45,6 +45,27 @@ describe('Simulator', () => {
 		expect(sim.coalition).toEqual([]);
 	});
 
+	it('lists "Others" only when it has seats or is in the coalition', () => {
+		const lists = (sim: Simulator) => sim.listedParties.some((p) => p.id === 'others');
+		const none = { ...data, projection: null, defaultSource: 'calc' as const };
+		const sim = new Simulator(none);
+		expect(lists(sim)).toBe(false);
+		expect(sim.listedParties).toHaveLength(data.parties.length - 1);
+		sim.loadQuery('c=others');
+		expect(lists(sim)).toBe(true);
+		sim.clear();
+		expect(lists(sim)).toBe(false);
+
+		// A projection that gives it a seat: it stays listed when an edit takes that seat away.
+		const projection = structuredClone(data.calc);
+		projection.vb = { nl: projection.vb!.nl - 1, fr: 0 };
+		projection.others = { nl: 1, fr: 0 };
+		const projected = new Simulator({ ...data, projection, defaultSource: 'projection' });
+		expect(lists(projected)).toBe(true);
+		projected.setSeats('others', 'nl', 0);
+		expect(lists(projected)).toBe(true);
+	});
+
 	it('moves seats to the unallocated pool and back on reset', () => {
 		const sim = new Simulator(data);
 		const before = sim.seats.nva!.nl;

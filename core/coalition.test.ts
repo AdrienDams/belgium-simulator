@@ -1,6 +1,5 @@
 import { describe, expect, it } from 'vitest';
 import { majorityOf, summarizeCoalition } from './coalition';
-import type { Exclusion } from './schema';
 import type { SeatMap } from './seat-map';
 
 const seats: SeatMap = {
@@ -42,11 +41,5 @@ describe('summarizeCoalition', () => {
 		expect(summary.missing).toBe(36);
 		expect(summary.unallocated).toBe(10);
 		expect(summary.allocated).toBe(140);
-	});
-
-	it('flags exclusions only when both parties are in the coalition', () => {
-		const exclusions: Exclusion[] = [{ parties: ['a', 'c'], kind: 'cordon-sanitaire' }];
-		expect(summarizeCoalition(seats, ['a', 'b'], exclusions).conflicts).toEqual([]);
-		expect(summarizeCoalition(seats, ['a', 'c'], exclusions).conflicts).toEqual(exclusions);
 	});
 });

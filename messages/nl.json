@@ -25,7 +25,7 @@
 	"source.calc": "Berekening van deze site",
 	"source.projection": "Projectie van {pollster}",
 	"source.projectionNote": "Zetelprojectie gepubliceerd door {pollster} op {date}.",
-	"source.noProjection": "Zetels berekend door deze site op basis van de peiling.",
+	"source.noProjection": "Wikipedia vermeldt nog geen zetelprojectie voor deze peiling. Deze site heeft de zetels daarom berekend op basis van de stempercentages.",
 
 	"chamber.title": "Kamer van volksvertegenwoordigers, 150 zetels",
 	"chamber.description": "{coalition} zetels in de coalitie, {others} zetels erbuiten, {unallocated} niet toegewezen.",
@@ -47,12 +47,6 @@
 	"group.count": "{seats} van {size} zetels, {needed} nodig",
 	"group.ok": "Meerderheid",
 	"group.missing": "Geen meerderheid",
-
-	"conflicts.heading": "Wederzijdse uitsluitingen",
-	"conflicts.warning": "{a} en {b} hebben uitgesloten om samen te besturen ({kind}).",
-	"conflicts.kind.cordon-sanitaire": "cordon sanitaire",
-	"conflicts.kind.stated-refusal": "uitgesproken weigering",
-	"conflicts.source": "Bron",
 
 	"presets.heading": "Vertrek van een bekende coalitie",
 	"presets.clear": "Coalitie leegmaken",

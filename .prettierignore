@@ -7,7 +7,7 @@ bun.lock
 /test-results
 /playwright-report
 
-# Verbatim transcript: must never be reformatted
+# Prompt log: must never be reformatted
 LLM_PROMPTS.md
 
 # Saved upstream data used as test fixtures

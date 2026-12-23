@@ -155,11 +155,14 @@ test.describe('coalition', () => {
 		await expect(page).toHaveURL(/\/en\/$/);
 	});
 
-	test('lets you select "Others" even without seats', async ({ page }) => {
-		await page.goto('en/');
-		const others = party(page, 'Others');
-		await others.click();
-		await expect(others).toHaveAttribute('aria-pressed', 'true');
+	test('lists "Others" only when it has seats', async ({ page }) => {
+		// This site's calculation never gives "Others" a seat.
+		await page.goto('en/?src=calc');
+		await expect(party(page, 'N-VA')).toBeVisible();
+		await expect(party(page, 'Others')).toHaveCount(0);
+
+		await page.goto('en/?s=' + seatLink({ nva: [80, 0], mr: [0, 60], others: [0, 10] }));
+		await expect(party(page, 'Others')).toBeVisible();
 	});
 });
 
@@ -555,9 +558,9 @@ test.describe('accessibility', () => {
 	}
 
 	test('has no detectable accessibility violations', async ({ page }) => {
-		// White text on several official party colours falls short of 4.5:1. They are shown as is
-		// (see the README), so the party badges are left out of this check. The
-		// colour-blind palette below is checked in full.
+		// White text on several official party colours falls short of 4.5:1. They are shown as is, so
+		// the party badges are left out of this check. The colour-blind palette below is checked in
+		// full.
 		expect(await violations(page, ['[data-party-chip]', '[data-party-mark]'])).toEqual([]);
 	});
 

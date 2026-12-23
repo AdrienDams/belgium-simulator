@@ -3,13 +3,11 @@ import { seatMapFromProjection } from './projection';
 import {
 	BaselineSchema,
 	ConstituenciesSchema,
-	ExclusionsSchema,
 	PartiesSchema,
 	PollSchema,
 	PresetsSchema,
 	type Baseline,
 	type Constituency,
-	type Exclusion,
 	type Party,
 	type Poll,
 	type Preset
@@ -24,7 +22,6 @@ export interface RawDataset {
 	constituencies: unknown;
 	baseline: unknown;
 	presets: unknown;
-	exclusions: unknown;
 	poll: unknown;
 }
 
@@ -34,7 +31,6 @@ export interface Dataset {
 	constituencies: Constituency[];
 	baseline: Baseline;
 	presets: Preset[];
-	exclusions: Exclusion[];
 	poll: Poll;
 }
 
@@ -66,9 +62,8 @@ export function parseDataset(raw: RawDataset): Dataset {
 	const constituencies = check(issues, 'constituencies', ConstituenciesSchema, raw.constituencies);
 	const baseline = check(issues, 'baseline', BaselineSchema, raw.baseline);
 	const presets = check(issues, 'presets', PresetsSchema, raw.presets);
-	const exclusions = check(issues, 'exclusions', ExclusionsSchema, raw.exclusions);
 	const poll = check(issues, 'poll', PollSchema, raw.poll);
-	if (!parties || !constituencies || !baseline || !presets || !exclusions || !poll) {
+	if (!parties || !constituencies || !baseline || !presets || !poll) {
 		throw new DatasetError(issues);
 	}
 
@@ -96,12 +91,6 @@ export function parseDataset(raw: RawDataset): Dataset {
 			issues.push(`baseline: unknown constituency "${id}"`);
 	}
 	for (const preset of presets) preset.parties.forEach((id) => unknown(`presets.${preset.id}`, id));
-	for (const exclusion of exclusions) {
-		exclusion.parties.forEach((id) => unknown('exclusions', id));
-		if (exclusion.parties[0] === exclusion.parties[1]) {
-			issues.push(`exclusions: a party cannot exclude itself (${exclusion.parties[0]})`);
-		}
-	}
 	issues.push(...pollIssues(poll, { parties, constituencies, baseline }).map((i) => `poll: ${i}`));
 	if (issues.length > 0) throw new DatasetError(issues);
 
@@ -110,7 +99,6 @@ export function parseDataset(raw: RawDataset): Dataset {
 		constituencies,
 		baseline,
 		presets,
-		exclusions,
 		poll
 	};
 }

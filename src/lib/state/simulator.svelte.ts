@@ -40,7 +40,7 @@ export class Simulator {
 		this.defaults = $derived(
 			this.source === 'projection' && data.projection ? data.projection : data.calc
 		);
-		this.summary = $derived(summarizeCoalition(this.seats, this.coalition, data.exclusions));
+		this.summary = $derived(summarizeCoalition(this.seats, this.coalition));
 		this.modified = $derived(!seatMapsEqual(this.seats, this.defaults));
 		this.unallocated = $derived(unallocatedSeats(this.seats));
 		this.source = data.defaultSource;
@@ -53,6 +53,17 @@ export class Simulator {
 
 	party(id: string): Party | undefined {
 		return this.data.parties.find((p) => p.id === id);
+	}
+
+	/**
+	 * The parties to list. "Others" is left out while it has no seats, unless it is in the coalition
+	 * (from a shared link) or an edit took its seats, so that it can still be removed or restored.
+	 */
+	get listedParties(): Party[] {
+		return this.data.parties.filter(
+			({ id, isOthers }) =>
+				!isOthers || this.has(id) || this.seatsOf(id) > 0 || partySeats(this.defaults, id) > 0
+		);
 	}
 
 	seatsOf(id: string): number {

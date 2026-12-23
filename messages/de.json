@@ -25,7 +25,7 @@
 	"source.calc": "Berechnung dieser Seite",
 	"source.projection": "Projektion von {pollster}",
 	"source.projectionNote": "Sitzprojektion, veröffentlicht von {pollster} am {date}.",
-	"source.noProjection": "Sitze von dieser Seite aus der Umfrage berechnet.",
+	"source.noProjection": "Wikipedia führt für diese Umfrage noch keine Sitzprojektion auf. Diese Seite hat die Sitze daher aus den Stimmenanteilen berechnet.",
 
 	"chamber.title": "Abgeordnetenkammer, 150 Sitze",
 	"chamber.description": "{coalition} Sitze in der Koalition, {others} Sitze außerhalb, {unallocated} nicht vergeben.",
@@ -47,12 +47,6 @@
 	"group.count": "{seats} von {size} Sitzen, {needed} nötig",
 	"group.ok": "Mehrheit",
 	"group.missing": "Keine Mehrheit",
-
-	"conflicts.heading": "Gegenseitige Ausschlüsse",
-	"conflicts.warning": "{a} und {b} haben eine gemeinsame Regierung ausgeschlossen ({kind}).",
-	"conflicts.kind.cordon-sanitaire": "Cordon sanitaire",
-	"conflicts.kind.stated-refusal": "erklärte Ablehnung",
-	"conflicts.source": "Quelle",
 
 	"presets.heading": "Mit einer bekannten Koalition starten",
 	"presets.clear": "Koalition leeren",

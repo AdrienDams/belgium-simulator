@@ -1,6 +1,5 @@
 import baseline from '#data/baseline-2024.json';
 import constituencies from '#data/constituencies.json';
-import exclusions from '#data/exclusions.json';
 import parties from '#data/parties.json';
 import poll from '#data/poll.json';
 import presets from '#data/presets.json';
@@ -15,12 +14,11 @@ let cached: SimulatorData | undefined;
  */
 export function simulatorData(): SimulatorData {
 	if (cached) return cached;
-	const dataset = parseDataset({ parties, constituencies, baseline, presets, exclusions, poll });
+	const dataset = parseDataset({ parties, constituencies, baseline, presets, poll });
 	const scenarios = computeSeatScenarios(dataset);
 	cached = {
 		parties: dataset.parties,
 		presets: dataset.presets,
-		exclusions: dataset.exclusions,
 		poll: dataset.poll,
 		calc: scenarios.calc.seats,
 		projection: scenarios.projection,
