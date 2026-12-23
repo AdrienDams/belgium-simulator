@@ -9,17 +9,7 @@ const base = (process.env.BASE_PATH ?? '') as '' | `/${string}`;
 export default defineConfig({
 	plugins: [
 		tailwindcss(),
-		sveltekit({
-			adapter: adapter({ fallback: '404.html' }),
-			paths: { base },
-			prerender: {
-				handleHttpError: 'fail',
-				handleMissingId: 'fail'
-			}
-		})
+		sveltekit({ adapter: adapter({ fallback: '404.html' }), paths: { base } })
 	],
-	test: {
-		include: ['core/**/*.test.ts', 'tools/**/*.test.ts', 'src/**/*.test.ts'],
-		environment: 'node'
-	}
+	test: { include: ['{core,src,tools}/**/*.test.ts'] }
 });

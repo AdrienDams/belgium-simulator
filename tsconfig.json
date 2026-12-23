@@ -2,9 +2,7 @@
 	"extends": "$app/tsconfig",
 	"compilerOptions": {
 		"strict": true,
-		"noUncheckedIndexedAccess": true,
-		"noImplicitOverride": true,
-		"sourceMap": true
+		"noUncheckedIndexedAccess": true
 	},
 	"include": ["src", "core", "tools", "e2e", "*"],
 	"exclude": ["build", ".svelte-kit"]

@@ -1,20 +1,6 @@
-# Lockfile
 bun.lock
-
-# Generated output
-/build
-/.svelte-kit
-/test-results
-/playwright-report
-
-# Prompt log: must never be reformatted
-LLM_PROMPTS.md
-
-# Saved upstream data used as test fixtures
-tools/poll-updater/test/fixtures/
-
-# Static assets (logos are stored exactly as downloaded)
 /static
-
-# Written by the poll updater
-data/poll.json
+# Never reformatted: the prompt log, the saved Wikipedia page and the poll the updater writes.
+LLM_PROMPTS.md
+/tools/poll-updater/test/fixtures
+/data/poll.json

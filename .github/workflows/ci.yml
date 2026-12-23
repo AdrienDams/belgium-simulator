@@ -8,12 +8,6 @@ on:
   # Called by update-poll.yml after it commits new data: pushes made with GITHUB_TOKEN do not
   # trigger other workflows, so the deployment has to be requested explicitly.
   workflow_call:
-    inputs:
-      ref:
-        description: Git ref to check out
-        type: string
-        required: false
-        default: ''
 
 permissions:
   contents: read
@@ -22,17 +16,17 @@ concurrency:
   group: ci-${{ github.workflow }}-${{ github.ref }}
   cancel-in-progress: ${{ github.event_name == 'pull_request' }}
 
-env:
-  BASE_PATH: /belgium-simulator
-
 jobs:
-  check:
-    name: Lint, type-check and unit tests
+  test:
+    name: Test and build
     runs-on: ubuntu-latest
+    env:
+      BASE_PATH: /belgium-simulator
     steps:
       - uses: actions/checkout@v5
         with:
-          ref: ${{ inputs.ref || github.ref }}
+          # The latest commit of the branch: it includes the poll that update-poll.yml just committed.
+          ref: ${{ github.ref }}
       - uses: actions/setup-node@v5
         with:
           node-version: 24
@@ -41,20 +35,8 @@ jobs:
       - run: bun run lint
       - run: bun run check
       - run: bun run test
-
-  e2e:
-    name: End-to-end tests
-    runs-on: ubuntu-latest
-    steps:
-      - uses: actions/checkout@v5
-        with:
-          ref: ${{ inputs.ref || github.ref }}
-      - uses: actions/setup-node@v5
-        with:
-          node-version: 24
-      - uses: oven-sh/setup-bun@v2
-      - run: bun install --frozen-lockfile
       - run: bunx playwright install --with-deps chromium
+      # Also builds the site that is deployed below.
       - run: bun run test:e2e
       - if: failure()
         uses: actions/upload-artifact@v4
@@ -64,36 +46,21 @@ jobs:
             playwright-report/
             test-results/
           retention-days: 7
-
-  build:
-    name: Build
-    needs: [check, e2e]
-    runs-on: ubuntu-latest
-    steps:
-      - uses: actions/checkout@v5
-        with:
-          ref: ${{ inputs.ref || github.ref }}
-      - uses: actions/setup-node@v5
-        with:
-          node-version: 24
-      - uses: oven-sh/setup-bun@v2
-      - run: bun install --frozen-lockfile
-      - run: bun run build
+          if-no-files-found: ignore
       - uses: actions/upload-pages-artifact@v4
         with:
           path: build
 
   deploy:
     name: Deploy to GitHub Pages
-    if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
-    needs: build
+    if: github.ref == 'refs/heads/main'
+    needs: test
     runs-on: ubuntu-latest
     permissions:
       pages: write
       id-token: write
     concurrency:
       group: pages
-      cancel-in-progress: false
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
