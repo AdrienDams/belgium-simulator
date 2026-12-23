@@ -1,4 +1,4 @@
-import { catalogues } from '#lib/server/messages.ts';
+import { catalogues } from '#lib/messages.ts';
 import type { LayoutServerLoad } from './$types';
 
 /** Each page ships only the catalogue of its own language. */

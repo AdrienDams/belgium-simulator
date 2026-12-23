@@ -1,17 +1,12 @@
 <script lang="ts">
 	import { CHAMBER_SEATS, MAJORITY } from '#core/constants.ts';
-	import { partyVars } from '#lib/party-colors.ts';
-	import type { Simulator } from '#lib/state/simulator.svelte.ts';
+	import { partyColors } from '#lib/party-colors.ts';
+	import type { Simulator } from '#lib/simulator.svelte.ts';
 	import Check from 'lucide-svelte/icons/check';
 
 	let { sim }: { sim: Simulator } = $props();
 
-	const members = $derived(
-		sim.data.parties
-			.filter((p) => sim.has(p.id))
-			.map((p) => ({ party: p, seats: sim.seatsOf(p.id) }))
-			.filter((m) => m.seats > 0)
-	);
+	const members = $derived(sim.partiesIn(sim.coalition).filter((p) => sim.seatsOf(p.id) > 0));
 	const pct = (seats: number) => `${(seats / CHAMBER_SEATS) * 100}%`;
 </script>
 
@@ -31,14 +26,14 @@
 		{MAJORITY}
 	</span>
 	<div class="flex h-4 bg-surface-800">
-		{#each members as member (member.party.id)}
+		{#each members as party (party.id)}
 			<span
 				class={[
 					'party h-full border-r border-surface-950 bg-(--party) transition-[width] duration-300',
-					member.party.colorBlind.hatched && 'party-hatch'
+					party.colorBlind.hatched && 'party-hatch'
 				]}
-				style={partyVars(member.party)}
-				style:width={pct(member.seats)}
+				style={partyColors(party)}
+				style:width={pct(sim.seatsOf(party.id))}
 			></span>
 		{/each}
 	</div>

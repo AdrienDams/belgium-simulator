@@ -2,12 +2,12 @@
 	import { goto } from '$app/navigation';
 	import { resolve } from '$app/paths';
 	import { LOCALE_NAMES, LOCALES, type Locale } from '#core/locales.ts';
-	import { locale, t } from '#lib/i18n/index.ts';
-	import { storeLocale } from '#lib/i18n/preference.ts';
+	import { locale, t } from '#lib/i18n.ts';
+	import { LANGUAGE_KEY, store } from '#lib/storage.ts';
 
 	/** Remembers the choice and keeps the current coalition (query string) when switching. */
 	function choose(event: MouseEvent, lang: Locale) {
-		storeLocale(lang);
+		store(LANGUAGE_KEY, lang);
 		if (event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey)
 			return;
 		event.preventDefault();

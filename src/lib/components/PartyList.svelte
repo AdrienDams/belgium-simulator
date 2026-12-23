@@ -1,43 +1,14 @@
 <script lang="ts">
-	import { t } from '#lib/i18n/index.ts';
-	import type { Simulator } from '#lib/state/simulator.svelte.ts';
+	import { t } from '#lib/i18n.ts';
+	import type { Simulator } from '#lib/simulator.svelte.ts';
 	import Pencil from 'lucide-svelte/icons/pencil';
 	import RotateCcw from 'lucide-svelte/icons/rotate-ccw';
 	import PartyCard from './PartyCard.svelte';
 
 	let { sim }: { sim: Simulator } = $props();
 
-	/** The party of the card that contains `target`, if any. */
-	function partyOf(target: EventTarget | null): string | null {
-		return target instanceof Element
-			? (target.closest<HTMLElement>('[data-party-id]')?.dataset.partyId ?? null)
-			: null;
-	}
-
-	// A mouse or pen over a card highlights its party in the chamber. In the gap between the two
-	// columns the highlight stays, so that it does not flicker. A tap only selects the party: touch
-	// screens have no hover, and the chamber may be scrolled out of view.
-	function point(event: PointerEvent) {
-		const id = partyOf(event.target);
-		if (event.pointerType !== 'touch' && id) sim.highlighted = id;
-	}
-
 	function leave(event: PointerEvent) {
 		if (event.pointerType !== 'touch') sim.highlighted = null;
-	}
-
-	// Keyboard focus does the same, but not the focus that a mouse click gives a button.
-	function focus(event: FocusEvent) {
-		if (event.target instanceof Element && event.target.matches(':focus-visible')) {
-			sim.highlighted = partyOf(event.target);
-		}
-	}
-
-	function blur(event: FocusEvent) {
-		const list = event.currentTarget as HTMLElement;
-		const next = event.relatedTarget;
-		const stays = next instanceof Node && list.contains(next);
-		if (!stays && sim.highlighted === partyOf(event.target)) sim.highlighted = null;
 	}
 </script>
 
@@ -70,15 +41,12 @@
 			</button>
 		</div>
 	</div>
-	{#if sim.editing && sim.unallocated === 0}
+	{#if sim.editing && sim.summary.unallocated === 0}
 		<p class="mt-2 text-sm muted">{t('edit.full')}</p>
 	{/if}
 	<ul
 		class="mt-3 grid border-t border-surface-800 sm:grid-cols-2 sm:gap-x-6"
-		onpointerover={point}
 		onpointerleave={leave}
-		onfocusin={focus}
-		onfocusout={blur}
 	>
 		{#each sim.listedParties as party (party.id)}
 			<PartyCard {sim} {party} />

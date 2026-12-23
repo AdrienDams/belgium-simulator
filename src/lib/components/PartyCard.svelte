@@ -1,10 +1,11 @@
 <script lang="ts">
+	import { asset } from '$app/paths';
+	import type { AssetPath } from '$app/types';
 	import type { Party } from '#core/schema.ts';
-	import { pick, tn } from '#lib/i18n/index.ts';
-	import { partyVars } from '#lib/party-colors.ts';
-	import type { Simulator } from '#lib/state/simulator.svelte.ts';
+	import { pick, tn } from '#lib/i18n.ts';
+	import { partyColors } from '#lib/party-colors.ts';
+	import type { Simulator } from '#lib/simulator.svelte.ts';
 	import Check from 'lucide-svelte/icons/check';
-	import PartyMark from './PartyMark.svelte';
 	import SeatStepper from './SeatStepper.svelte';
 
 	let { sim, party }: { sim: Simulator; party: Party } = $props();
@@ -13,8 +14,24 @@
 	const total = $derived(sim.seatsOf(party.id));
 	const short = $derived(pick(party.short));
 	const name = $derived(pick(party.name));
-	// Pointed at here or in the chamber (see PartyList and Chamber): a ring around this card.
 	const highlighted = $derived(sim.highlighted === party.id);
+
+	// A mouse or pen over this card, or keyboard focus in it, highlights the party in the chamber. The
+	// list ends the hover, so that the gap between its two columns does not make it flicker. A tap
+	// only selects the party: the chamber may be scrolled out of view.
+	function enter(event: PointerEvent) {
+		if (event.pointerType !== 'touch') sim.highlighted = party.id;
+	}
+
+	function focus(event: FocusEvent) {
+		// Not the focus that a mouse click gives a button.
+		if ((event.target as Element).matches(':focus-visible')) sim.highlighted = party.id;
+	}
+
+	function blur(event: FocusEvent & { currentTarget: HTMLElement }) {
+		const stays = event.currentTarget.contains(event.relatedTarget as Node | null);
+		if (highlighted && !stays) sim.highlighted = null;
+	}
 </script>
 
 <li
@@ -24,8 +41,11 @@
 		selected && 'bg-surface-800',
 		highlighted ? 'highlighted outline-surface-200' : 'outline-transparent'
 	]}
-	style={partyVars(party)}
+	style={partyColors(party)}
 	style:box-shadow={selected ? 'inset 3px 0 0 var(--party)' : undefined}
+	onpointerenter={enter}
+	onfocusin={focus}
+	onfocusout={blur}
 >
 	<button
 		type="button"
@@ -36,7 +56,25 @@
 			!selected && 'hover:bg-surface-900'
 		]}
 	>
-		<PartyMark {party} />
+		<!-- Decorative: the party's name is written next to its logo. -->
+		{#if party.logo}
+			<span class="flex h-10 w-20 shrink-0 items-center justify-center rounded-sm bg-white p-1.5">
+				<img
+					src={asset(party.logo.file as AssetPath)}
+					alt=""
+					class="max-h-full max-w-full object-contain"
+					decoding="async"
+				/>
+			</span>
+		{:else}
+			<span
+				aria-hidden="true"
+				class="flex h-10 w-20 shrink-0 items-center justify-center rounded-sm bg-(--party) text-sm leading-none font-bold text-(color:--party-ink)"
+				data-party-mark
+			>
+				<span class="trim-cap">{short}</span>
+			</span>
+		{/if}
 		<span class="min-w-0 flex-1 truncate font-semibold">
 			{short}{#if name !== short}<span class="sr-only">, {name}</span>{/if}
 		</span>

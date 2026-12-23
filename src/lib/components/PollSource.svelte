@@ -1,7 +1,6 @@
 <script lang="ts">
-	import type { SeatSource } from '#core/url-state.ts';
-	import { date, dateRange, list, t } from '#lib/i18n/index.ts';
-	import type { Simulator } from '#lib/state/simulator.svelte.ts';
+	import { date, dateRange, list, t } from '#lib/i18n.ts';
+	import type { SeatSource, Simulator } from '#lib/simulator.svelte.ts';
 
 	let { sim }: { sim: Simulator } = $props();
 
@@ -18,11 +17,9 @@
 		<br />
 		{t('poll.fieldwork', { dates: dateRange(poll.fieldwork.start, poll.fieldwork.end) })}
 		<span aria-hidden="true"> · </span>
-		{#if poll.published.basis === 'article'}
-			{t('poll.published', { date: date(poll.published.date) })}
-		{:else}
-			{t('poll.publishedFallback', { date: date(poll.published.date) })}
-		{/if}
+		{poll.published
+			? t('poll.published', { date: date(poll.published) })
+			: t('poll.publishedFallback', { date: date(poll.fieldwork.end) })}
 	</p>
 
 	{#if poll.projection}
@@ -49,7 +46,7 @@
 				<p>
 					{t('source.projectionNote', {
 						pollster: poll.pollster,
-						date: date(poll.projection.published.date)
+						date: date(poll.projection.published)
 					})}
 				</p>
 			{/if}
@@ -58,10 +55,8 @@
 		<p>{t('source.noProjection')}</p>
 	{/if}
 
-	<!-- Only the Wikipedia revision the data was read from. The articles it cites are kept in
-	     data/poll.json, where they give the publication date, but are not listed. -->
 	<p>
 		{t('poll.source')}
-		<a href={poll.wikipedia.url} rel="external">{t('poll.wikipedia')}</a>
+		<a href={poll.wikipedia} rel="external">{t('poll.wikipedia')}</a>
 	</p>
 </div>

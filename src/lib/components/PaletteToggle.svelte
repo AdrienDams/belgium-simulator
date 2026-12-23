@@ -1,18 +1,21 @@
 <script lang="ts">
 	import { onMount } from 'svelte';
-	import { t } from '#lib/i18n/index.ts';
-	import { isColorBlind, setColorBlind } from '#lib/palette.ts';
+	import { t } from '#lib/i18n.ts';
+	import { PALETTE_KEY, store } from '#lib/storage.ts';
 
-	// The switch is drawn from <html data-palette> (the `colour-blind:` variant), so it already looks
-	// right before the page is interactive. `on` keeps aria-checked in step.
+	// The choice is the `data-palette` attribute of <html>, which app.html sets from the storage before
+	// the first paint. The switch is drawn from it (the `colour-blind:` variant), so it looks right
+	// before the page is interactive. `on` keeps aria-checked in step.
 	let on = $state(false);
 	onMount(() => {
-		on = isColorBlind();
+		on = document.documentElement.dataset.palette === 'colour-blind';
 	});
 
 	function toggle() {
 		on = !on;
-		setColorBlind(on);
+		const palette = on ? 'colour-blind' : 'official';
+		document.documentElement.dataset.palette = palette;
+		store(PALETTE_KEY, palette);
 	}
 </script>
 

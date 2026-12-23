@@ -1,16 +1,16 @@
 <script lang="ts">
 	import type { LanguageGroup } from '#core/constants.ts';
 	import type { Party } from '#core/schema.ts';
-	import { maxSeatsFor } from '#core/seat-pool.ts';
-	import { pick, t } from '#lib/i18n/index.ts';
-	import type { Simulator } from '#lib/state/simulator.svelte.ts';
+	import { maxSeats } from '#core/seats.ts';
+	import { pick, t } from '#lib/i18n.ts';
+	import type { Simulator } from '#lib/simulator.svelte.ts';
 	import Minus from 'lucide-svelte/icons/minus';
 	import Plus from 'lucide-svelte/icons/plus';
 
 	let { sim, party, group }: { sim: Simulator; party: Party; group: LanguageGroup } = $props();
 
 	const value = $derived(sim.seats[party.id]?.[group] ?? 0);
-	const max = $derived(maxSeatsFor(sim.seats, party.id, group));
+	const max = $derived(maxSeats(sim.seats, party.id, group));
 	const labels = $derived({ party: pick(party.short), group: t(`group.${group}`) });
 
 	function commit(input: HTMLInputElement) {
@@ -48,7 +48,7 @@
 		type="button"
 		class="btn-icon size-9 preset-tonal btn-icon-sm"
 		aria-label={t('edit.increase', labels)}
-		disabled={sim.unallocated <= 0}
+		disabled={value >= max}
 		onclick={() => sim.setSeats(party.id, group, value + 1)}
 	>
 		<Plus size={16} />

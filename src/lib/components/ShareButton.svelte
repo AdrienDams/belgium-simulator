@@ -1,6 +1,6 @@
 <script lang="ts">
-	import { t } from '#lib/i18n/index.ts';
-	import type { Simulator } from '#lib/state/simulator.svelte.ts';
+	import { t } from '#lib/i18n.ts';
+	import type { Simulator } from '#lib/simulator.svelte.ts';
 	import Check from 'lucide-svelte/icons/check';
 	import Link from 'lucide-svelte/icons/link';
 

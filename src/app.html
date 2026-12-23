@@ -7,7 +7,7 @@
 		<meta name="theme-color" content="#121212" />
 		<link rel="icon" href="%sveltekit.assets%/favicon.svg" type="image/svg+xml" />
 		<script>
-			// Applies the saved colour-blind palette before the first paint (see src/lib/palette.ts).
+			// Applies the saved colour-blind palette before the first paint (see src/lib/components/PaletteToggle.svelte).
 			try {
 				if (localStorage.getItem('belgium-simulator.palette') === 'colour-blind') {
 					document.documentElement.dataset.palette = 'colour-blind';

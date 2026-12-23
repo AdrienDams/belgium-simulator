@@ -1,10 +1,10 @@
 <script lang="ts">
 	import type { LanguageGroup } from '#core/constants.ts';
-	import { t, tn } from '#lib/i18n/index.ts';
-	import type { Simulator } from '#lib/state/simulator.svelte.ts';
+	import { t, tn } from '#lib/i18n.ts';
+	import type { Simulator } from '#lib/simulator.svelte.ts';
+	import RotateCcw from 'lucide-svelte/icons/rotate-ccw';
 	import X from 'lucide-svelte/icons/x';
 	import Chamber from './Chamber.svelte';
-	import EditStatus from './EditStatus.svelte';
 	import GroupMeters from './GroupMeters.svelte';
 	import MajorityMeter from './MajorityMeter.svelte';
 	import PaletteToggle from './PaletteToggle.svelte';
@@ -44,7 +44,7 @@
 		<button
 			type="button"
 			class="btn preset-outlined-surface-500 btn-sm"
-			onclick={() => sim.clear()}
+			onclick={() => sim.setCoalition([])}
 			disabled={sim.coalition.length === 0}
 		>
 			<X size={16} />{t('presets.clear')}
@@ -57,5 +57,20 @@
 		<PaletteToggle />
 		<ShareButton {sim} />
 	</div>
-	<EditStatus {sim} />
+	{#if sim.modified}
+		<div
+			class="flex flex-wrap items-center justify-between gap-x-4 gap-y-2 border-t border-surface-800 pt-4 text-sm"
+		>
+			{#if summary.unallocated > 0}
+				<p class="tabular-nums">{tn('edit.unallocated', summary.unallocated)}</p>
+			{/if}
+			<button
+				type="button"
+				class="btn preset-outlined-surface-500 btn-sm"
+				onclick={() => sim.reset()}
+			>
+				<RotateCcw size={16} />{t('edit.reset')}
+			</button>
+		</div>
+	{/if}
 </section>

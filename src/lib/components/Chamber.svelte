@@ -1,72 +1,37 @@
 <script lang="ts">
-	import { assignSeats, chamberLayout, nearestSeat } from '#core/chamber-layout.ts';
+	import { nearestSeat, SEAT_RADIUS, SEATS, VIEW_BOX } from '#core/chamber-layout.ts';
 	import { CHAMBER_SEATS } from '#core/constants.ts';
-	import { partySeats } from '#core/seat-map.ts';
-	import { t } from '#lib/i18n/index.ts';
-	import { colorBlindColors, partyVars } from '#lib/party-colors.ts';
-	import type { Simulator } from '#lib/state/simulator.svelte.ts';
+	import { t } from '#lib/i18n.ts';
+	import { partyColors } from '#lib/party-colors.ts';
+	import type { Simulator } from '#lib/simulator.svelte.ts';
 	import MajorityIcon from './MajorityIcon.svelte';
 
 	let { sim }: { sim: Simulator } = $props();
 
-	const uid = $props.id();
-	const layout = chamberLayout();
-	const { viewBox: box, desk, floorRadius: floor } = layout;
-	/** Vertical centre of the majority status: under the seat total, above the President's desk. */
-	const STATUS_Y = 3.4;
-	const statusTop = `${((STATUS_Y - box.y) / box.height) * 100}%`;
-
-	const patternId = (id: string) => `${uid}-hatch-${id}`;
-	/** Hatching for the parties that share their colour in the colour-blind palette. */
-	const patterns = $derived(
-		sim.data.parties
-			.filter((p) => p.colorBlind.hatched)
-			.map((p) => ({ id: patternId(p.id), ...colorBlindColors(p) }))
+	const summary = $derived(sim.summary);
+	/** One entry per allocated seat, filled from left to right. */
+	const occupants = $derived(
+		sim.data.parties.flatMap((party) => Array.from({ length: sim.seatsOf(party.id) }, () => party))
 	);
-	const parties = $derived(
-		new Map(
-			sim.data.parties.map((p) => [
-				p.id,
-				{
-					hatched: p.colorBlind.hatched,
-					style: p.colorBlind.hatched
-						? `${partyVars(p)}; --party-pattern: url(#${patternId(p.id)})`
-						: partyVars(p)
-				}
-			])
-		)
-	);
-	/** Party id (or null when unallocated) for each seat, filled left to right in chamber order. */
-	const assignment = $derived(
-		assignSeats(
-			CHAMBER_SEATS,
-			sim.data.parties.map((p) => ({ id: p.id, seats: partySeats(sim.seats, p.id) }))
-		)
-	);
-	// Only the coalition's seats are filled. The others show their party's colour faintly, so that
-	// the chamber looks empty until a party is picked.
 	const seats = $derived(
-		layout.seats.map((seat, i) => {
-			const id = assignment[i] ?? null;
-			const party = id === null ? undefined : parties.get(id);
-			return { ...seat, id, party, active: id !== null && sim.has(id) };
+		SEATS.map((seat, i) => {
+			const party = occupants[i];
+			return { ...seat, party, active: party !== undefined && sim.has(party.id) };
 		})
 	);
-	const summary = $derived(sim.summary);
 
 	let svg: SVGSVGElement;
 
 	/**
-	 * The party of the seat nearest to the pointer, or null (unallocated seat, middle of the floor).
-	 * The nearest seat rather than the one under the pointer: the gaps between seats would make
-	 * the highlight flicker, and a seat is a small target for a finger.
+	 * The party of the seat nearest to the pointer, if any. The nearest seat rather than the one under
+	 * the pointer: the gaps between seats would make the highlight flicker, and a seat is a small
+	 * target for a finger.
 	 */
-	function partyAt(event: MouseEvent): string | null {
+	function partyAt(event: PointerEvent): string | null {
 		const matrix = svg.getScreenCTM();
 		if (!matrix) return null;
 		const { x, y } = new DOMPoint(event.clientX, event.clientY).matrixTransform(matrix.inverse());
-		const seat = nearestSeat(layout.seats, x, y);
-		return seat === -1 ? null : (assignment[seat] ?? null);
+		return occupants[nearestSeat(x, y)]?.id ?? null;
 	}
 
 	// A mouse or pen highlights the party it points at. Touch screens have no hover: there, a tap on
@@ -79,26 +44,29 @@
 		if (event.pointerType !== 'touch') sim.highlighted = null;
 	}
 
-	/** Where the current touch started; null once it moved too far, or turned into a scroll. */
-	let touch: { x: number; y: number } | null = null;
+	/** Where the current touch started; null when there is none, or once it turned into a scroll. */
+	let touch: PointerEvent | null = null;
 
 	// From pointer events rather than click: iOS sends no click for a tap on a non-clickable element.
 	function press(event: PointerEvent) {
-		touch = event.pointerType === 'touch' ? { x: event.clientX, y: event.clientY } : null;
+		touch = event.pointerType === 'touch' ? event : null;
 	}
 
-	function tap(event: PointerEvent) {
-		if (event.pointerType !== 'touch' || !touch) return;
-		const moved = Math.hypot(event.clientX - touch.x, event.clientY - touch.y);
+	function release(event: PointerEvent) {
+		if (!touch) return;
+		const moved = Math.hypot(event.clientX - touch.clientX, event.clientY - touch.clientY);
 		touch = null;
 		if (moved > 10) return;
-		const inside = event.target instanceof Node && svg.contains(event.target);
-		const id = inside ? partyAt(event) : null;
+		const id = svg.contains(event.target as Node) ? partyAt(event) : null;
 		sim.highlighted = id === sim.highlighted ? null : id;
 	}
 </script>
 
-<svelte:document onpointerdown={press} onpointerup={tap} onpointercancel={() => (touch = null)} />
+<svelte:document
+	onpointerdown={press}
+	onpointerup={release}
+	onpointercancel={() => (touch = null)}
+/>
 
 <figure>
 	<!-- svelte-ignore a11y_no_static_element_interactions (the pointer handlers only highlight;
@@ -106,64 +74,64 @@
 	<div class="chamber mx-auto w-full" onpointermove={point} onpointerleave={leave}>
 		<svg
 			bind:this={svg}
-			viewBox="{box.x} {box.y} {box.width} {box.height}"
+			viewBox={VIEW_BOX}
 			role="img"
-			aria-labelledby="{uid}-title {uid}-desc"
+			aria-labelledby="chamber-title chamber-description"
 			class="block h-auto w-full"
 		>
-			<title id="{uid}-title">{t('chamber.title')}</title>
-			<desc id="{uid}-desc">
+			<title id="chamber-title">{t('chamber.title')}</title>
+			<desc id="chamber-description">
 				{t('chamber.description', {
 					coalition: summary.seats,
-					others: summary.allocated - summary.seats,
+					others: summary.others,
 					unallocated: summary.unallocated
 				})}
 			</desc>
 
 			<defs>
-				{#each patterns as pattern (pattern.id)}
+				<!-- Hatching for the parties that share their colour in the colour-blind palette. -->
+				{#each sim.data.parties.filter((p) => p.colorBlind.hatched) as { id, colorBlind } (id)}
 					<pattern
-						id={pattern.id}
+						id="hatch-{id}"
 						width="1.6"
 						height="1.6"
 						patternUnits="userSpaceOnUse"
 						patternTransform="rotate(45)"
 					>
-						<rect width="1.6" height="1.6" fill={pattern.color} />
-						<rect width="0.6" height="1.6" fill={pattern.ink} fill-opacity="0.55" />
+						<rect width="1.6" height="1.6" fill={colorBlind.color} />
+						<rect width="0.6" height="1.6" fill={colorBlind.ink} fill-opacity="0.55" />
 					</pattern>
 				{/each}
 			</defs>
 
-			<path
-				d="M {-floor} {desk.y + desk.height} V 0 A {floor} {floor} 0 0 1 {floor} 0 V {desk.y +
-					desk.height} Z"
-				class="fill-surface-900"
-			/>
+			<!-- The floor. -->
+			<path d="M -25.1 12.5 V 0 A 25.1 25.1 0 0 1 25.1 0 V 12.5 Z" class="fill-surface-900" />
 
+			<!-- Only the coalition's seats are filled. The others show their party's colour faintly, so
+			     that the chamber looks empty until a party is picked. -->
 			{#each seats as seat, i (i)}
 				{#if seat.party}
 					<circle
 						cx={seat.x}
 						cy={seat.y}
-						r={layout.seatRadius}
-						data-party={seat.id}
-						style={seat.party.style}
+						r={SEAT_RADIUS}
+						data-party={seat.party.id}
+						style="{partyColors(seat.party)}; --party-pattern: url(#hatch-{seat.party.id})"
 						fill-opacity={seat.active ? 1 : 0.16}
 						stroke-opacity={seat.active ? 0.4 : 0.6}
 						stroke-width={seat.active ? 0.35 : 0.5}
 						class={[
 							'party seat',
 							seat.active && 'active',
-							seat.party.hatched && 'hatched',
-							seat.id === sim.highlighted && 'highlighted'
+							seat.party.colorBlind.hatched && 'hatched',
+							seat.party.id === sim.highlighted && 'highlighted'
 						]}
 					/>
 				{:else}
 					<circle
 						cx={seat.x}
 						cy={seat.y}
-						r={layout.seatRadius - 0.2}
+						r={SEAT_RADIUS - 0.2}
 						fill="none"
 						stroke-dasharray="1.1 0.8"
 						stroke-width="0.45"
@@ -173,10 +141,10 @@
 			{/each}
 
 			<rect
-				x={desk.x}
-				y={desk.y}
-				width={desk.width}
-				height={desk.height}
+				x="-9"
+				y="7"
+				width="18"
+				height="5.5"
 				rx="1.2"
 				class="fill-surface-700 stroke-surface-500"
 				stroke-width="0.4"
@@ -195,7 +163,6 @@
 		<p
 			data-majority-status
 			class="status absolute left-1/2 flex -translate-x-1/2 -translate-y-1/2 items-center gap-[0.3em] leading-none font-semibold whitespace-nowrap text-surface-100"
-			style:top={statusTop}
 		>
 			<MajorityIcon {summary} size="1.15em" />
 			{#if summary.weakGroup}
@@ -245,6 +212,8 @@
 	/* Scales with the diagram, like the seat total, so that the longest status ("Meerderheid
 	   bereikt") stays inside the floor. */
 	.status {
+		/* Under the seat total and above the desk: y = 3.4 in the diagram's coordinates. */
+		top: calc((3.4 + 75.9) / 102.4 * 100%);
 		font-size: clamp(0.625rem, 3.2cqw, 0.9375rem);
 	}
 

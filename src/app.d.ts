@@ -1,5 +1,5 @@
 import type { Locale } from '#core/locales.ts';
-import type { Messages } from '#lib/i18n/types.ts';
+import type { Messages } from '#lib/messages.ts';
 
 // See https://svelte.dev/docs/kit/types#app.d.ts
 declare global {

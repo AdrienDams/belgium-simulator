@@ -1,5 +1,5 @@
 <script lang="ts">
-	import type { CoalitionSummary } from '#core/coalition.ts';
+	import type { CoalitionSummary } from '#core/seats.ts';
 	import Check from 'lucide-svelte/icons/check';
 	import TriangleAlert from 'lucide-svelte/icons/triangle-alert';
 	import X from 'lucide-svelte/icons/x';

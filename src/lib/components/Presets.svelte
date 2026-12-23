@@ -1,8 +1,8 @@
 <script lang="ts">
-	import { pick, t } from '#lib/i18n/index.ts';
-	import type { Simulator } from '#lib/state/simulator.svelte.ts';
+	import { pick, t } from '#lib/i18n.ts';
+	import { partyColors } from '#lib/party-colors.ts';
+	import type { Simulator } from '#lib/simulator.svelte.ts';
 	import ChevronRight from 'lucide-svelte/icons/chevron-right';
-	import PartyChip from './PartyChip.svelte';
 
 	let { sim }: { sim: Simulator } = $props();
 
@@ -10,7 +10,7 @@
 		sim.data.presets.map((preset) => ({
 			preset,
 			active: sim.isPreset(preset),
-			parties: preset.parties.flatMap((id) => sim.party(id) ?? [])
+			parties: preset.parties.map((id) => sim.data.parties.find((p) => p.id === id)!)
 		}))
 	);
 </script>
@@ -33,7 +33,7 @@
 				<button
 					type="button"
 					aria-pressed={active}
-					onclick={() => sim.applyPreset(preset)}
+					onclick={() => sim.setCoalition(preset.parties)}
 					class={[
 						'grid w-full gap-x-3 gap-y-1.5 px-2 py-2 text-left text-sm transition-colors sm:grid-cols-[9rem_1fr] sm:items-center',
 						active ? 'bg-surface-800' : 'hover:bg-surface-900'
@@ -44,7 +44,14 @@
 					</span>
 					<span class="flex flex-wrap gap-1">
 						{#each parties as party (party.id)}
-							<PartyChip {party} />
+							<!-- Every badge has the same size, wide enough for the longest label ("PVDA-PTB"). -->
+							<span
+								class="party inline-flex h-5 w-13 shrink-0 items-center justify-center rounded-sm bg-(--party) text-[0.65625rem] leading-none font-semibold text-(color:--party-ink)"
+								style={partyColors(party)}
+								data-party-chip
+							>
+								<span class="trim-cap">{pick(party.short)}</span>
+							</span>
 						{/each}
 					</span>
 				</button>

@@ -62,7 +62,7 @@
 
 @layer components {
 	/*
-	 * An element showing a party colour sets the custom properties from partyVars() inline and has
+	 * An element showing a party colour sets the custom properties from partyColors() inline and has
 	 * this class. Its styles, and its children's, then use var(--party) and var(--party-ink).
 	 */
 	.party {

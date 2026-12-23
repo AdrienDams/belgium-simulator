@@ -7,8 +7,8 @@
 	import PollSource from '#lib/components/PollSource.svelte';
 	import Presets from '#lib/components/Presets.svelte';
 	import StatusBar from '#lib/components/StatusBar.svelte';
-	import { locale, t } from '#lib/i18n/index.ts';
-	import { Simulator } from '#lib/state/simulator.svelte.ts';
+	import { locale, t } from '#lib/i18n.ts';
+	import { Simulator } from '#lib/simulator.svelte.ts';
 
 	let { data } = $props();
 
@@ -17,7 +17,7 @@
 
 	let ready = $state(false);
 	onMount(() => {
-		sim.loadQuery(location.search);
+		sim.loadQuery(new URLSearchParams(location.search));
 		ready = true;
 	});
 
@@ -54,4 +54,4 @@
 	</div>
 </div>
 
-<StatusBar {sim} watch="summary" />
+<StatusBar {sim} />

@@ -1,30 +1,26 @@
 <script lang="ts">
 	import { onMount } from 'svelte';
 	import { CHAMBER_SEATS, LANGUAGE_GROUPS } from '#core/constants.ts';
-	import { t } from '#lib/i18n/index.ts';
-	import type { Simulator } from '#lib/state/simulator.svelte.ts';
+	import { t } from '#lib/i18n.ts';
+	import type { Simulator } from '#lib/simulator.svelte.ts';
 	import Check from 'lucide-svelte/icons/check';
 	import Minus from 'lucide-svelte/icons/minus';
 	import MajorityIcon from './MajorityIcon.svelte';
 
-	let { sim, watch }: { sim: Simulator; watch: string } = $props();
+	let { sim }: { sim: Simulator } = $props();
 
 	// Shown on small screens while the summary panel is scrolled out of view.
 	let visible = $state(false);
 	onMount(() => {
-		const target = document.getElementById(watch);
-		if (!target) return;
 		const observer = new IntersectionObserver(([entry]) => {
 			visible = !entry?.isIntersecting;
 		});
-		observer.observe(target);
+		observer.observe(document.getElementById('summary')!);
 		return () => observer.disconnect();
 	});
 
 	const summary = $derived(sim.summary);
-	const groups = $derived(
-		LANGUAGE_GROUPS.map((group) => ({ group, status: summary.groups[group] }))
-	);
+	const groups = $derived(LANGUAGE_GROUPS.map((group) => ({ group, ...summary.groups[group] })));
 </script>
 
 <!-- Repeats the summary for sighted users on small screens; screen readers get it from the summary itself. -->
@@ -41,16 +37,13 @@
 			<MajorityIcon {summary} size={18} />
 		</span>
 		<span class="flex gap-4 text-sm tabular-nums">
-			{#each groups as { group, status } (group)}
+			{#each groups as { group, seats, size, hasMajority } (group)}
 				<span
-					class={[
-						'flex items-center gap-1',
-						status.hasMajority ? 'text-surface-50' : 'text-surface-200'
-					]}
+					class={['flex items-center gap-1', hasMajority ? 'text-surface-50' : 'text-surface-200']}
 				>
 					<span class="font-semibold">{t(`group.${group}.short`)}</span>
-					{status.seats}/{status.size}
-					{#if status.hasMajority}<Check size={14} strokeWidth={3} />{:else}<Minus
+					{seats}/{size}
+					{#if hasMajority}<Check size={14} strokeWidth={3} />{:else}<Minus
 							size={14}
 							class="text-surface-400"
 						/>{/if}

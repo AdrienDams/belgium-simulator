@@ -1,5 +1,5 @@
 import { LOCALE_NAMES, LOCALES } from '#core/locales.ts';
-import { catalogues } from '#lib/server/messages.ts';
+import { catalogues } from '#lib/messages.ts';
 import type { PageServerLoad } from './$types';
 
 export const load: PageServerLoad = () => ({
