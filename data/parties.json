@@ -422,6 +422,7 @@
 			"de": "Vlaams Belang"
 		},
 		"color": "#FFE500",
+		"ink": "#000000",
 		"colorSource": {
 			"url": "https://www.vlaamsbelang.org/",
 			"note": "The yellow of the party logo on vlaamsbelang.org, also \"--color2\" in its stylesheet.",

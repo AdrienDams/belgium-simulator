@@ -20,6 +20,8 @@ export const PartiesSchema = z.array(
 		name: localized,
 		/** The party's official colour, used as is, also behind white text. */
 		color,
+		/** Colour of the text on it, when not white. */
+		ink: color.optional(),
 		/** Where the colour comes from. Only "Others", which has no official colour, has no URL. */
 		colorSource: z.strictObject({
 			url: z.url().optional(),

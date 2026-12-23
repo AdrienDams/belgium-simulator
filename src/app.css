@@ -60,7 +60,7 @@
 	 */
 	.party {
 		--party: var(--party-official);
-		--party-ink: #ffffff;
+		--party-ink: var(--party-official-ink);
 	}
 
 	:where([data-palette='colour-blind']) .party {

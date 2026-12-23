@@ -254,7 +254,7 @@ test.describe('accessibility', () => {
 
 	// White text on several official party colours falls short of 4.5:1. They are shown as is, so the
 	// party badges are only checked in the colour-blind mode.
-	const excluded = { official: ['[data-party-chip]', '[data-party-mark]'], 'colour-blind': [] };
+	const excluded = { official: ['[data-party-chip]'], 'colour-blind': [] };
 	for (const [palette, selectors] of Object.entries(excluded)) {
 		test(`has no detectable violations with the ${palette} palette`, async ({ page }) => {
 			await page.addInitScript(

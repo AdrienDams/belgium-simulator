@@ -69,10 +69,9 @@
 		{:else}
 			<span
 				aria-hidden="true"
-				class="flex h-10 w-20 shrink-0 items-center justify-center rounded-sm bg-(--party) text-sm leading-none font-bold text-(color:--party-ink)"
-				data-party-mark
+				class="flex h-10 w-20 shrink-0 items-center justify-center rounded-sm bg-(--party) text-center text-sm leading-none font-bold text-(color:--party-ink)"
 			>
-				<span class="trim-cap">{short}</span>
+				<span class="trim-cap">{name}</span>
 			</span>
 		{/if}
 		<span class="min-w-0 flex-1 truncate font-semibold">
