@@ -1,11 +1,21 @@
+<div align="center">
+
+<img src="static/favicon.svg" alt="" width="96" height="96">
+
 # Belgian coalition simulator
+
+[![CI](https://github.com/AdrienDams/belgium-simulator/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/AdrienDams/belgium-simulator/actions/workflows/ci.yml)
+[![Update poll](https://github.com/AdrienDams/belgium-simulator/actions/workflows/update-poll.yml/badge.svg?branch=main)](https://github.com/AdrienDams/belgium-simulator/actions/workflows/update-poll.yml)
+[![Licence: MIT](https://img.shields.io/badge/licence-MIT-blue.svg)](LICENSE)
+[![Built with SvelteKit](https://img.shields.io/badge/built%20with-SvelteKit-ff3e00?logo=svelte&logoColor=white)](https://svelte.dev/docs/kit)
+
+</div>
 
 Build your own majority in the Belgian Chamber of Representatives, starting from the latest poll.
 
 **Live site:** <https://adriendams.github.io/belgium-simulator/>
 
-- The default seats come from the latest federal poll. But you can edit the seat counts yourself.
-- A colour-blind mode switches the party colours to a colour-blind-safe palette.
+The default seats come from the latest federal poll. But you can edit the seat counts yourself.
 
 The site is static: it is built with SvelteKit and served by GitHub Pages. A weekly GitHub Actions job fetches the latest poll, validates it, commits it and redeploys the site.
 
@@ -38,10 +48,6 @@ The code is in `core/swing.ts` and `core/dhondt.ts`. The unit tests reproduce th
 - **Presets** (`data/presets.json`): past federal governments (Arizona, Vivaldi, Swedish coalition).
 
 The publication date is that of the earliest article Wikipedia cites for the poll. When no article date is available, the site uses the fieldwork end date and says so.
-
-### Colour-blind mode
-
-The switch under the language-group bars replaces the official colours with the [Okabe-Ito palette](https://jfly.uni-koeln.de/color/).
 
 ## Limitations
 
@@ -97,7 +103,6 @@ Notes:
 - **Data is validated at build time.** `src/lib/server/simulator-data.ts` loads every data file, which is parsed with zod. An invalid file fails the build instead of shipping a broken page. The validation library is not shipped to the browser.
 - **i18n.** The project uses a small typed module rather than a library. Each page ships only its own catalogue. Message keys are type-checked against `messages/en.json`, and a unit test checks that every catalogue has the same keys and placeholders.
 - **Imports.** The project uses Node subpath imports (`#lib/…`, `#core/…`, `#data/…`, `#messages/…`), declared in `package.json`.
-- **Theme.** Tailwind CSS 4. `src/app.css` defines the neutral greys and the few shared styles. The only colours on the page are the party colours and the red ✕, amber ⚠ and green ✓ of the majority status.
 - **Fonts.** Newsreader for headlines, Source Sans 3 for the interface and numbers. Both are under the SIL Open Font License, installed from the Fontsource packages and served with the site, not from a font CDN.
 
 ## Poll updater
