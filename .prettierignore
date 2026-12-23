@@ -15,3 +15,6 @@ tools/poll-updater/test/fixtures/
 
 # Static assets (logos are stored exactly as downloaded)
 /static
+
+# Written by the poll updater
+data/poll.json

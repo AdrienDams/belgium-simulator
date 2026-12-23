@@ -11,6 +11,7 @@
 	},
 	"constituencies": {
 		"antwerp": {
+			"region": "flanders",
 			"votes": {
 				"pvda-ptb": 125257,
 				"groen": 90370,
@@ -32,6 +33,7 @@
 			}
 		},
 		"east-flanders": {
+			"region": "flanders",
 			"votes": {
 				"pvda-ptb": 75942,
 				"groen": 103722,
@@ -53,6 +55,7 @@
 			}
 		},
 		"west-flanders": {
+			"region": "flanders",
 			"votes": {
 				"pvda-ptb": 44129,
 				"groen": 45502,
@@ -74,6 +77,7 @@
 			}
 		},
 		"flemish-brabant": {
+			"region": "flanders",
 			"votes": {
 				"pvda-ptb": 57600,
 				"groen": 57395,
@@ -95,6 +99,7 @@
 			}
 		},
 		"limburg": {
+			"region": "flanders",
 			"votes": {
 				"pvda-ptb": 52303,
 				"groen": 27619,
@@ -115,6 +120,7 @@
 			}
 		},
 		"brussels": {
+			"region": "brussels",
 			"votes": {
 				"pvda-ptb": 86927,
 				"ecolo": 58645,
@@ -136,6 +142,7 @@
 			}
 		},
 		"hainaut": {
+			"region": "wallonia",
 			"votes": {
 				"pvda-ptb": 103339,
 				"ecolo": 36750,
@@ -154,6 +161,7 @@
 			}
 		},
 		"liege": {
+			"region": "wallonia",
 			"votes": {
 				"pvda-ptb": 91188,
 				"ecolo": 49936,
@@ -173,6 +181,7 @@
 			}
 		},
 		"namur": {
+			"region": "wallonia",
 			"votes": {
 				"pvda-ptb": 31463,
 				"ecolo": 22014,
@@ -191,6 +200,7 @@
 			}
 		},
 		"walloon-brabant": {
+			"region": "wallonia",
 			"votes": {
 				"pvda-ptb": 20221,
 				"ecolo": 23587,
@@ -208,6 +218,7 @@
 			}
 		},
 		"luxembourg": {
+			"region": "wallonia",
 			"votes": {
 				"ecolo": 13506,
 				"ps": 29488,

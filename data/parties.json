@@ -20,12 +20,12 @@
 			"retrieved": "2026-12-22"
 		},
 		"colorBlind": {
-			"color": "vermillion",
+			"color": "#D55E00",
+			"ink": "#000000",
 			"hatched": true
 		},
 		"groups": ["nl", "fr"],
 		"brusselsGroup": "fr",
-		"order": 1,
 		"pollLabels": ["PVDA", "PTB", "PVDA/PTB", "PVDA-PTB", "PTB-PVDA"],
 		"logo": {
 			"file": "logos/pvda-ptb.svg",
@@ -58,12 +58,12 @@
 			"retrieved": "2026-12-22"
 		},
 		"colorBlind": {
-			"color": "yellow",
+			"color": "#F0E442",
+			"ink": "#000000",
 			"hatched": true
 		},
 		"groups": ["fr"],
 		"brusselsGroup": "fr",
-		"order": 2,
 		"pollLabels": ["Eco", "Ecolo"],
 		"logo": {
 			"file": "logos/ecolo.svg",
@@ -95,12 +95,12 @@
 			"retrieved": "2026-12-22"
 		},
 		"colorBlind": {
-			"color": "bluishGreen",
+			"color": "#009E73",
+			"ink": "#000000",
 			"hatched": false
 		},
 		"groups": ["nl"],
 		"brusselsGroup": "nl",
-		"order": 3,
 		"pollLabels": ["Groen"],
 		"logo": {
 			"file": "logos/groen.svg",
@@ -132,12 +132,12 @@
 			"retrieved": "2026-12-22"
 		},
 		"colorBlind": {
-			"color": "vermillion",
+			"color": "#D55E00",
+			"ink": "#000000",
 			"hatched": false
 		},
 		"groups": ["fr"],
 		"brusselsGroup": "fr",
-		"order": 4,
 		"pollLabels": ["PS"],
 		"logo": {
 			"file": "logos/ps.svg",
@@ -169,12 +169,12 @@
 			"retrieved": "2026-12-22"
 		},
 		"colorBlind": {
-			"color": "orange",
+			"color": "#E69F00",
+			"ink": "#000000",
 			"hatched": true
 		},
 		"groups": ["nl"],
 		"brusselsGroup": "nl",
-		"order": 5,
 		"pollLabels": ["Vooruit"],
 		"logo": {
 			"file": "logos/vooruit.svg",
@@ -206,12 +206,12 @@
 			"retrieved": "2026-12-22"
 		},
 		"colorBlind": {
-			"color": "reddishPurple",
+			"color": "#CC79A7",
+			"ink": "#000000",
 			"hatched": false
 		},
 		"groups": ["fr"],
 		"brusselsGroup": "fr",
-		"order": 6,
 		"pollLabels": ["DéFI", "DeFI"],
 		"logo": {
 			"file": "logos/defi.svg",
@@ -243,12 +243,12 @@
 			"retrieved": "2026-12-22"
 		},
 		"colorBlind": {
-			"color": "bluishGreen",
+			"color": "#009E73",
+			"ink": "#000000",
 			"hatched": true
 		},
 		"groups": ["fr"],
 		"brusselsGroup": "fr",
-		"order": 7,
 		"pollLabels": ["LE", "Les Engagés"],
 		"logo": {
 			"file": "logos/le.svg",
@@ -280,12 +280,12 @@
 			"retrieved": "2026-12-22"
 		},
 		"colorBlind": {
-			"color": "orange",
+			"color": "#E69F00",
+			"ink": "#000000",
 			"hatched": false
 		},
 		"groups": ["nl"],
 		"brusselsGroup": "nl",
-		"order": 8,
 		"pollLabels": ["CD&V"],
 		"logo": {
 			"file": "logos/cdv.svg",
@@ -317,12 +317,12 @@
 			"retrieved": "2026-12-22"
 		},
 		"colorBlind": {
-			"color": "skyBlue",
+			"color": "#56B4E9",
+			"ink": "#000000",
 			"hatched": false
 		},
 		"groups": ["nl"],
 		"brusselsGroup": "nl",
-		"order": 9,
 		"pollLabels": ["Anders", "Open Vld"],
 		"logo": {
 			"file": "logos/anders.svg",
@@ -354,12 +354,12 @@
 			"retrieved": "2026-12-22"
 		},
 		"colorBlind": {
-			"color": "blue",
+			"color": "#0072B2",
+			"ink": "#FFFFFF",
 			"hatched": false
 		},
 		"groups": ["fr"],
 		"brusselsGroup": "fr",
-		"order": 10,
 		"pollLabels": ["MR"],
 		"logo": {
 			"file": "logos/mr.svg",
@@ -391,12 +391,12 @@
 			"retrieved": "2026-12-22"
 		},
 		"colorBlind": {
-			"color": "yellow",
+			"color": "#F0E442",
+			"ink": "#000000",
 			"hatched": false
 		},
 		"groups": ["nl"],
 		"brusselsGroup": "nl",
-		"order": 11,
 		"pollLabels": ["N-VA"],
 		"logo": {
 			"file": "logos/nva.svg",
@@ -428,12 +428,12 @@
 			"retrieved": "2026-12-22"
 		},
 		"colorBlind": {
-			"color": "blue",
+			"color": "#0072B2",
+			"ink": "#FFFFFF",
 			"hatched": true
 		},
 		"groups": ["nl"],
 		"brusselsGroup": "nl",
-		"order": 12,
 		"pollLabels": ["VB", "Vlaams Belang"],
 		"logo": null,
 		"logoNote": "No freely licensed version of the logo exists on Wikimedia Commons (the English Wikipedia copy is non-free), so a text badge is shown."
@@ -457,13 +457,12 @@
 			"note": "No official colour: a neutral grey chosen by this site."
 		},
 		"colorBlind": {
-			"color": "grey",
+			"color": "#A0A0A0",
+			"ink": "#000000",
 			"hatched": false
 		},
 		"groups": ["nl", "fr"],
 		"brusselsGroup": "fr",
-		"order": 13,
-		"isOthers": true,
 		"pollLabels": ["Others", "TFA", "Team Fouad Ahidar"],
 		"logo": null
 	}

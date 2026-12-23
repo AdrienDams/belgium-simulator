@@ -1,61 +1,45 @@
 {
-	"schemaVersion": 1,
 	"id": "ipsos-2026-12-16",
 	"pollster": "Ipsos",
-	"clients": ["Le Soir", "RTL TVI", "Het Laatste Nieuws", "VTM"],
-	"fieldwork": { "start": "2026-12-12", "end": "2026-12-16" },
-	"published": { "date": "2026-12-18", "basis": "article" },
-	"regions": {
+	"clients": [
+		"Le Soir",
+		"RTL TVI",
+		"Het Laatste Nieuws",
+		"VTM"
+	],
+	"fieldwork": {
+		"start": "2026-12-12",
+		"end": "2026-12-16"
+	},
+	"published": "2026-12-18",
+	"shares": {
 		"flanders": {
-			"sampleSize": 1000,
-			"shares": {
-				"nva": 22.2,
-				"vb": 30,
-				"vooruit": 16.3,
-				"cdv": 13,
-				"anders": 3.8,
-				"pvda-ptb": 6.9,
-				"groen": 6.6,
-				"others": 1.2
-			},
-			"sources": []
+			"nva": 22.2,
+			"vb": 30,
+			"vooruit": 16.3,
+			"cdv": 13,
+			"anders": 3.8,
+			"pvda-ptb": 6.9,
+			"groen": 6.6,
+			"others": 1.2
 		},
 		"wallonia": {
-			"sampleSize": 1000,
-			"shares": {
-				"mr": 21.6,
-				"ps": 28.1,
-				"le": 14.8,
-				"pvda-ptb": 24.5,
-				"ecolo": 7.2,
-				"others": 3.8
-			},
-			"sources": []
+			"mr": 21.6,
+			"ps": 28.1,
+			"le": 14.8,
+			"pvda-ptb": 24.5,
+			"ecolo": 7.2,
+			"others": 3.8
 		},
 		"brussels": {
-			"sampleSize": 561,
-			"shares": { "mr": 16.6, "ps": 15.9, "pvda-ptb": 24, "ecolo": 7.7, "le": 10.7, "defi": 5.4 },
-			"sources": [
-				{
-					"url": "https://bx1.be/categories/politique/grand-barometre-le-ptb-reste-largement-en-tete-a-bruxelles-le-mr-passe-devant-le-ps/",
-					"title": "Grand Baromètre : le PTB reste largement en tête à Bruxelles, le MR passe devant le PS",
-					"publisher": "BX1",
-					"date": "2026-12-19"
-				},
-				{
-					"url": "https://www.rtl.be/actu/belgique/politique/si-revotait-aujourdhui-voici-quels-partis-gagneraient-les-elections-le-ptb/2026-12-18/article/810414",
-					"title": "Si on revotait aujourd’hui, voici quels partis gagneraient les élections : le PTB continue sa percée spectaculaire, un parti est puni",
-					"publisher": "RTL Info",
-					"date": "2026-12-18"
-				}
-			]
+			"mr": 16.6,
+			"ps": 15.9,
+			"pvda-ptb": 24,
+			"ecolo": 7.7,
+			"le": 10.7,
+			"defi": 5.4
 		}
 	},
 	"projection": null,
-	"wikipedia": {
-		"title": "Opinion polling for the 2029 Belgian elections",
-		"revisionId": 1392667863,
-		"url": "https://en.wikipedia.org/w/index.php?title=Opinion_polling_for_the_2029_Belgian_elections&oldid=1392667863"
-	},
-	"retrievedAt": "2026-12-21T14:15:51.030Z"
+	"wikipedia": "https://en.wikipedia.org/w/index.php?title=Opinion_polling_for_the_2029_Belgian_elections&oldid=1392667863"
 }
