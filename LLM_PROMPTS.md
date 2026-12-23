@@ -176,3 +176,17 @@ Requirements:
 ````text
 Remove Bourguignone and tripartite classique
 ````
+
+## Prompt 9 — 2026-12-23
+
+````text
+# Task: Simplify the codebase
+
+The code is much larger than this app needs. Simplify it as much as possible while keeping every current feature and behaviour.
+
+- Remove dead code, unused dependencies, duplicated logic, needless abstractions, and over-engineered config and tests.
+- Prefer plain, readable code that a human can easily follow and change: few files, short functions, clear names, and little indirection.
+- Don't lose functionality. Before and after, check the main flows (seats, coalitions, poll update, languages, dark and colour-blind modes), and keep only the tests that protect real logic.
+
+First list what you plan to remove or merge and ask me any questions in one batch. Then make the changes in small commits, report the lines of code before and after, and append this prompt to `LLM_PROMPTS.md`
+````

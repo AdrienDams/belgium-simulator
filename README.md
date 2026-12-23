@@ -32,13 +32,12 @@ The code is in `core/swing.ts` and `core/dhondt.ts`. The unit tests reproduce th
 
 ## Data sources
 
-- **Polls** (`data/poll.json`): from Wikipedia, [Opinion polling for the 2029 Belgian elections](https://en.wikipedia.org/wiki/Opinion_polling_for_the_2029_Belgian_elections) (CC BY-SA 4.0), read with the MediaWiki API. The page revision is recorded in the file.
-- **2024 results** (`data/baseline-2024.json`): from the FPS Interior, [official results of 9 June 2024](https://elections.fgov.be/elections-du-9-juin-2024-tableaux-des-resultats). The source spreadsheet, `CK_CEListes_2024.xlsx`, and its sha256 are recorded in the file.
-- **Constituencies** (`data/constituencies.json`): 150 seats in 11 constituencies, using the 2024 apportionment.
+- **Polls** (`data/poll.json`): from Wikipedia, [Opinion polling for the 2029 Belgian elections](https://en.wikipedia.org/wiki/Opinion_polling_for_the_2029_Belgian_elections) (CC BY-SA 4.0), read with the MediaWiki API. The link to the page revision is recorded in the file.
+- **2024 results** (`data/baseline-2024.json`): from the FPS Interior, [official results of 9 June 2024](https://elections.fgov.be/elections-du-9-juin-2024-tableaux-des-resultats). The source spreadsheet, `CK_CEListes_2024.xlsx`, and its sha256 are recorded in the file. The site keeps the 2024 apportionment: 150 seats in 11 constituencies.
 - **Parties, colours and logos** (`data/parties.json`, `static/logos/`): the logos belong to their parties. The source of each colour is recorded in the file.
 - **Presets** (`data/presets.json`): past federal governments (Arizona, Vivaldi, Swedish coalition).
 
-The cited articles are kept in `data/poll.json` but not linked from the site. When no article date is available, the site uses the fieldwork end date and says so.
+The publication date is that of the earliest article Wikipedia cites for the poll. When no article date is available, the site uses the fieldwork end date and says so.
 
 ### Colour-blind mode
 
@@ -76,8 +75,8 @@ bun run dev          # development server on http://localhost:5173/
 ### Architecture
 
 ```
-core/                 Pure TypeScript, no framework: schemas, D'Hondt, swing, coalition summary,
-                      seat pool, URL encoding, chamber layout, data validation. Fully unit-tested.
+core/                 Pure TypeScript, no framework: data schemas and validation, D'Hondt, swing,
+                      seat counts and coalition summary, chamber layout.
 data/                 JSON data files, validated against core/schema.ts at build time.
 messages/             UI strings, one flat JSON catalogue per language (en is the reference).
 src/
@@ -85,48 +84,47 @@ src/
     +page.svelte      "/" redirects to the saved language, then the browser language, then English.
     [lang=lang]/      The simulator, prerendered once per language (/en/, /fr/, /nl/, /de/).
   lib/
+    simulator.svelte.ts   The state of the page: seats, coalition and share links.
+    i18n.ts           Messages, plurals and dates in the current language.
     components/       Svelte 5 components (chamber diagram, meters, party cards, …).
-    state/            Simulator class (runes) holding the coalition and seats; delegates to core/.
-    i18n/             Typed message lookup, plurals and date/number formatting (Intl).
-    server/           Build-time only: loads and validates the data, computes both seat scenarios.
-tools/poll-updater/   The weekly poll updater (wikitext parser, selection, validation, CLI).
+    server/           Build-time only: loads and validates the data, computes both seat counts.
+tools/poll-updater/   The weekly poll updater.
 e2e/                  Playwright tests.
 ```
 
 Notes:
 
-- **Data is validated at build time.** `src/lib/server/dataset.ts` parses every data file with zod and checks the links between them. An invalid file fails the build instead of shipping a broken page. The validation library is not shipped to the browser.
+- **Data is validated at build time.** `src/lib/server/simulator-data.ts` loads every data file, which is parsed with zod. An invalid file fails the build instead of shipping a broken page. The validation library is not shipped to the browser.
 - **i18n.** The project uses a small typed module rather than a library. Each page ships only its own catalogue. Message keys are type-checked against `messages/en.json`, and a unit test checks that every catalogue has the same keys and placeholders.
 - **Imports.** The project uses Node subpath imports (`#lib/…`, `#core/…`, `#data/…`, `#messages/…`), declared in `package.json`.
-- **Theme.** Tailwind CSS 4 and Skeleton. `src/app.css` replaces the "mint" theme's colours with neutral greys, so the only colours on the page are the party colours and the red ✕, amber ⚠ and green ✓ of the majority status.
+- **Theme.** Tailwind CSS 4. `src/app.css` defines the neutral greys and the few shared styles. The only colours on the page are the party colours and the red ✕, amber ⚠ and green ✓ of the majority status.
 - **Fonts.** Newsreader for headlines, Source Sans 3 for the interface and numbers. Both are under the SIL Open Font License, installed from the Fontsource packages and served with the site, not from a font CDN.
 
 ## Poll updater
 
 `.github/workflows/update-poll.yml` runs every Monday at 06:00 UTC, and can also be started by hand from the Actions tab. It:
 
-1. fetches the Wikipedia polling page with the MediaWiki API, following redirects (`tools/poll-updater/src/fetch.ts`);
-2. parses the Flanders, Wallonia, Brussels and seat projection tables (`wikitext.ts`, `polls.ts`). Column headers are mapped to parties through `pollLabels` in `data/parties.json`;
-3. selects the latest complete poll and the projection from the same pollster and fieldwork, if any (`select.ts`);
-4. validates the poll against the schema and sanity checks: dates, known parties, regional shares that do not exceed 100%, and a 150-seat projection (`core/validate-poll.ts`). It refuses a poll older than the current one (`update.ts`);
+1. fetches the Wikipedia polling page with the MediaWiki API, following redirects (`tools/poll-updater/src/main.ts`);
+2. parses the Flanders, Wallonia, Brussels and seat projection tables (`wikitext.ts`). Column headers are mapped to parties through `pollLabels` in `data/parties.json`;
+3. selects the latest complete poll and the projection from the same pollster and fieldwork, if any (`polls.ts`);
+4. validates the poll against the schema and sanity checks: dates, known parties, regional shares that do not exceed 100%, and a 150-seat projection (`core/validate-poll.ts`). It refuses a poll older than the current one;
 5. writes `data/poll.json` only if something changed. The unit tests and the build then run before the file is committed as `chore(data): update poll to <id>`;
 6. calls the CI workflow, which tests and deploys the site.
 
-**Failures are visible and harmless.** On any fetch, parsing or validation problem, the updater exits with an error annotation and a job summary. It writes nothing. GitHub reports the failed scheduled run, and the site keeps the last good poll. A common cause is a new column header on Wikipedia: the error says which header is unknown. Add it to the right party's `pollLabels`.
+**Failures are visible and harmless.** On any fetch, parsing or validation problem, the updater exits with an error annotation. It writes nothing. GitHub reports the failed scheduled run, and the site keeps the last good poll. A common cause is a new column header on Wikipedia: the error says which header is unknown. Add it to the right party's `pollLabels`.
 
 The updater has no dependency on the front end. It has its own fixture-based tests: `tools/poll-updater/test/fixtures/` holds a verbatim copy of the page (see the README there for attribution).
 
 ```sh
-bun run update-poll                                   # fetch and update data/poll.json
-bun run update-poll -- --dry-run                      # fetch and validate, write nothing
-bun run update-poll -- --fixture tools/poll-updater/test/fixtures/polling-2029-rev1392667863.wikitext
+bun run update-poll                # fetch and update data/poll.json
+bun run update-poll -- --dry-run   # fetch and validate, write nothing
 ```
 
 The updater identifies itself to Wikipedia with the User-Agent `belgium-simulator (https://github.com/AdrienDams/belgium-simulator)`.
 
 ## Deployment
 
-`.github/workflows/ci.yml` runs lint, type-check and unit tests, then the end-to-end tests and the build, on every push and pull request. On `main`, it deploys `build/` to GitHub Pages.
+`.github/workflows/ci.yml` runs lint, type-check, unit tests and end-to-end tests on every push and pull request. The end-to-end tests build the site; on `main`, that build is deployed to GitHub Pages.
 
 ## Licence
 
