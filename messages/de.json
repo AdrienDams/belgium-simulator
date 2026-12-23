@@ -29,7 +29,6 @@
 
 	"chamber.title": "Abgeordnetenkammer, 150 Sitze",
 	"chamber.description": "{coalition} Sitze in der Koalition, {others} Sitze außerhalb, {unallocated} nicht vergeben.",
-	"chamber.president": "Präsident",
 
 	"summary.heading": "Ihre Koalition",
 	"summary.reached": "Mehrheit erreicht",

@@ -140,18 +140,6 @@
 				{/if}
 			{/each}
 
-			<rect
-				x="-9"
-				y="7"
-				width="18"
-				height="5.5"
-				rx="1.2"
-				class="fill-surface-700 stroke-surface-500"
-				stroke-width="0.4"
-			>
-				<title>{t('chamber.president')}</title>
-			</rect>
-
 			<g aria-hidden="true" class="tabular-nums" text-anchor="middle">
 				<text x="0" y="-8.5" font-size="15" font-weight="700" class="fill-surface-50">
 					{summary.seats}
@@ -212,8 +200,8 @@
 	/* Scales with the diagram, like the seat total, so that the longest status ("Meerderheid
 	   bereikt") stays inside the floor. */
 	.status {
-		/* Under the seat total and above the desk: y = 3.4 in the diagram's coordinates. */
-		top: calc((3.4 + 75.9) / 102.4 * 100%);
+		/* Under the seat total: y = 6.4 in the diagram's coordinates. */
+		top: calc((6.4 + 75.9) / 102.4 * 100%);
 		font-size: clamp(0.625rem, 3.2cqw, 0.9375rem);
 	}
 

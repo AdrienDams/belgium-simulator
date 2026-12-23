@@ -29,7 +29,6 @@
 
 	"chamber.title": "Chambre des représentants, 150 sièges",
 	"chamber.description": "{coalition} sièges dans la coalition, {others} sièges en dehors, {unallocated} non attribués.",
-	"chamber.president": "Président",
 
 	"summary.heading": "Votre coalition",
 	"summary.reached": "Majorité atteinte",

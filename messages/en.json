@@ -29,7 +29,6 @@
 
 	"chamber.title": "Chamber of Representatives, 150 seats",
 	"chamber.description": "{coalition} seats in the coalition, {others} seats outside it, {unallocated} unallocated.",
-	"chamber.president": "President",
 
 	"summary.heading": "Your coalition",
 	"summary.reached": "Majority reached",

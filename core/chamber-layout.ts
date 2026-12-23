@@ -25,7 +25,7 @@ const AISLE_WIDTH = 6;
 const END_SPACING = 7.2;
 
 export const SEAT_RADIUS = 2.9;
-/** The `viewBox` that fits the seats and the President's desk. */
+/** The `viewBox` that fits the seats. */
 export const VIEW_BOX = '-75.9 -75.9 151.8 102.4';
 
 /** The 150 seats, from left to right as seen from the President's chair. */
