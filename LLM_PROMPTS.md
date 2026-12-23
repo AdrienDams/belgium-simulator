@@ -55,57 +55,12 @@ Before writing any code, read the reference page, then ask me all your clarifyin
 
 ## Questions
 
-Ask me anything that is unclear or underspecified, including but not limited to: poll source, seat-conversion method, regional parliaments, party list and thresholds, logo licensing, theme behaviour, repo name and base URL.
+Ask me anything that is unclear or underspecified, including but not limited to: poll source, seat-conversion method, regional parliaments, party list and thresholds, logo licensing, theme behaviour, repo name and base URL. Be sure the website looks good on a laptop and on a smatphone.
 
- Don't make any commits, I will review it first.
+Don't make any commits, I will review it first.
 ````
 
-## Prompt 2 — 2026-12-21
-
-````text
-1. Like this one https://github.com/nwrenger/smart-o-mat which is not mine, mine is https://github.com/future-forests/prediction-webpage
-2. Sounds good. Public repo, https://github.com/AdrienDams/belgium-simulator
-3. defaults
-4. defaults
-5. c (only do for federal election)
-6. Yes
-7. b)
-8. Latest only
-9. Weekly, every monday
-10. A
-11. OK
-12. defaults
-13. Others should be selectable even if 0 seat, it might change in the future
-14. defaults
-15. no cordon
-16. allow them
-17. A chamber that looks like the one in belgium, Shareable URL, preset colations 
-18. Only federal
-19. a)
-20. 1)
-21. defaults
-22. No
-````
-
-## Prompt 3 — 2026-12-21
-
-````text
-Go
-````
-
-## Prompt 4 — 2026-12-21
-
-````text
-I am going to loose network pause
-````
-
-## Prompt 5 — 2026-12-22
-
-````text
-Can you continue? Also be sure the website looks good on a laptop and on a smatphone
-````
-
-## Prompt 6 — 2026-12-22
+## Prompt 2 — 2026-12-22
 
 ````text
 Can you check the code that have been written since the last commit to be sure it is concise, not extra code have been written (no reference to LLM or to the prompt that have been given, check https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb ), it is coherent with the rest of the code, produced the desired output and is ready for publication.
@@ -113,49 +68,15 @@ Can you check the code that have been written since the last commit to be sure i
 Also give me a one line commit message
 ````
 
-## Prompt 7 — 2026-12-22
+## Prompt 3 — 2026-12-22
 
 ````text
-I don't need the adding language, there won't be any languages added.
-
-How can I have a look on my computer before publishing it?
+Few simplifications:
+- I don't need the adding language, there won't be any languages added.
+- Don't put too much efforts with the logo credits, just say one line they are from the parties, I don't want a full section about it
 ````
 
-## Prompt 8 — 2026-12-22
-
-````text
-(base) damseaux-a@MacBook-Pro:~/Documents/projects/belgium-simulator$ BASE_PATH=/belgium-simulator npx bun run preview
-⠙
-$ vite preview
-error when starting preview server:
-  Plugin: vite:command-lock
-  Error: Found another Vite preview process for this project at http://localhost:4173/belgium-simulator (PID 54576).
-  Pass --bypass-lock to bypass this check.
-      at scanCommandLocks (file:///Users/damseaux-a/Documents/projects/belgium-simulator/node_modules/vite/dist/node/cli.js:751:9)
-      at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
-      at async Object.publish (file:///Users/damseaux-a/Documents/projects/belgium-simulator/node_modules/vite/dist/node/cli.js:818:4)
-      at async BasicMinimalPluginContext.configureServer (file:///Users/damseaux-a/Documents/projects/belgium-simulator/node_modules/vite/dist/node/cli.js:862:3)
-      at async preview (file:///Users/damseaux-a/Documents/projects/belgium-simulator/node_modules/vite/dist/node/chunks/node.js:37152:92)
-      at async CAC.<anonymous> (file:///Users/damseaux-a/Documents/projects/belgium-simulator/node_modules/vite/dist/node/cli.js:1076:18) {
-    plugin: 'vite:command-lock',
-    hook: 'configurePreviewServer'
-  }
-error: script "preview" exited with code 1
-````
-
-## Prompt 9 — 2026-12-22
-
-````text
-Don't put too much efforts with the logo credits, just say one line they are from the parties, I don't want a full section about it
-````
-
-## Prompt 10 — 2026-12-22
-
-````text
-Make this easier to read for human on markdown
-````
-
-## Prompt 11 — 2026-12-22
+## Prompt 4 — 2026-12-22
 
 ````text
 # Task: Redesign the existing website
@@ -208,19 +129,7 @@ Keep a single, compact majority indicator showing that 76 seats are needed (for 
 4. Update the README, tests and `LLM_PROMPTS.md`.
 ````
 
-## Prompt 12 — 2026-12-22
-
-````text
-1. b)
-2. Party becomes a coloured rectangle only below the coalition (see image)
-3. PVDA-PTB for everything, LE is good
-4. a
-5. Remove "Starting point" from the second image
-6. I will do the first commit myself later
-7. Newsreader is good
-````
-
-## Prompt 13 — 2026-12-22
+## Prompt 5 — 2026-12-22
 
 ````text
 # Task: Refine the coalition simulator
@@ -244,19 +153,13 @@ Apply these changes and keep everything else as is. Reference for the colour-bli
 Ask any questions in one batch before coding. Check mobile and desktop, dark mode, all four languages and keyboard use. Update the README, tests and `LLM_PROMPTS.md` (append this prompt verbatim)
 ````
 
-## Prompt 14 — 2026-12-22
+## Prompt 6 — 2026-12-22
 
 ````text
 Can you change the favicon logo so all colours have a white line around, not only black. And make it more symmetrical
 ````
 
-## Prompt 15 — 2026-12-22
-
-````text
-make a small reference to LLM_PROMPTS.md in the README
-````
-
-## Prompt 16 — 2026-12-22
+## Prompt 7 — 2026-12-22
 
 ````text
 # Task: Hover highlighting in the chamber chart
@@ -272,50 +175,8 @@ Requirements:
 Append this prompt verbatim to `LLM_PROMPTS.md`.
 ````
 
-## Prompt 17 — 2026-12-22
-
-````text
-- Why this is added in the source? I thought wikipedia is the only source used. "Grand Baromètre : le PTB reste largement en tête à Bruxelles, le MR passe devant le PS (BX1, 19 décembre 2026)
-Si on revotait aujourd’hui, voici quels partis gagneraient les élections : le PTB continue sa percée spectaculaire, un parti est puni (RTL Info, 18 décembre 2026)"
-- Make "Partir d'une coalition connue" uncollpase by default
-````
-
-## Prompt 18 — 2026-12-22
-
-````text
-Show only the Wikipedia link
-````
-
-## Prompt 19 — 2026-12-22
-
-````text
-Don't make the rest darker when hovering
-````
-
-## Prompt 20 — 2026-12-22
-
-_Attached: a screenshot of the chamber with no party selected, every seat in full colour._
-
-````text
-It is confusing because it looks like it's already filled
-````
-
-## Prompt 21 — 2026-12-22
+## Prompt 8 — 2026-12-22
 
 ````text
 Remove Bourguignone and tripartite classique
-````
-
-## Prompt 22 — 2026-12-22
-
-````text
-Can you add a bit more text to the "Build a majority in the Belgian Chamber of Representatives" that explains whickly how the seats are made
-````
-
-## Prompt 23 — 2026-12-22
-
-````text
-Can you check the code that have been written since the last commit to be sure it is concise, not extra code have been written (no reference to LLM or to the prompt that have been given, check https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb ), it is coherent with the rest of the code, produced the desired output and is ready for publication.
-
-Also give me a one line commit message
 ````
