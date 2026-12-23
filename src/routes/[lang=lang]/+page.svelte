@@ -6,7 +6,6 @@
 	import PartyList from '#lib/components/PartyList.svelte';
 	import PollSource from '#lib/components/PollSource.svelte';
 	import Presets from '#lib/components/Presets.svelte';
-	import StatusBar from '#lib/components/StatusBar.svelte';
 	import { locale, t } from '#lib/i18n.ts';
 	import { Simulator } from '#lib/simulator.svelte.ts';
 
@@ -39,7 +38,8 @@
 	{/if}
 
 	<div class="grid gap-10 lg:grid-cols-[minmax(0,5fr)_minmax(0,6fr)] lg:items-start lg:gap-14">
-		<!-- On large screens the coalition stays in view while parties are picked on the right. -->
+		<!-- On large screens the coalition stays in view while parties are picked on the right. On small
+		     screens only the chamber does (see Chamber.svelte). -->
 		<div class="lg:sticky lg:top-6">
 			<CoalitionSummary {sim} />
 		</div>
@@ -53,5 +53,3 @@
 		</div>
 	</div>
 </div>
-
-<StatusBar {sim} />

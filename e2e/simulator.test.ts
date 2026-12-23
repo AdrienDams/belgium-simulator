@@ -282,7 +282,7 @@ test.describe('layout', () => {
 				await page.goto(`${lang}/${WEAK_NL}`);
 				await expect(status(page).locator('.lucide-triangle-alert')).toBeVisible();
 				await page.locator('button:has(.lucide-pencil)').click();
-				const problems = await page.evaluate(() => {
+				const findProblems = () => {
 					const found: string[] = [];
 					const overlap = (a: Element, b: Element) => {
 						const [p, q] = [a.getBoundingClientRect(), b.getBoundingClientRect()];
@@ -301,19 +301,50 @@ test.describe('layout', () => {
 					if (overlap(title!, nav!)) found.push('the title overlaps the language links');
 					if (all('#summary circle').some((seat) => overlap(seat, status!)))
 						found.push('the majority status overlaps a seat');
+					const chamber = document.querySelector('.chamber')!;
+					if (chamber.scrollWidth > chamber.clientWidth) found.push('the chamber overflows');
 					return found;
-				});
-				expect(problems, `at ${width}px`).toEqual([]);
+				};
+				await page.evaluate(() => window.scrollTo(0, 0));
+				await expect(page.locator('.pinned')).toHaveCount(0);
+				expect(await page.evaluate(findProblems), `at ${width}px`).toEqual([]);
+				if (width >= 1024) continue;
+				await page.evaluate(() => window.scrollTo(0, 10_000));
+				await expect(page.locator('.pinned')).toHaveCount(1);
+				expect(await page.evaluate(findProblems), `at ${width}px, scrolled`).toEqual([]);
 			}
 		});
 	}
 
-	test('keeps the result in view on small screens', async ({ page, isMobile }) => {
-		test.skip(!isMobile, 'only used on small screens');
+	test('keeps a smaller chamber in view on small screens', async ({ page, isMobile }) => {
+		test.skip(!isMobile, 'only on small screens');
 		await page.goto('en/');
-		const bar = page.locator('div[aria-hidden="true"].fixed');
-		await expect(bar).not.toBeInViewport();
-		await party(page, 'VB').scrollIntoViewIfNeeded();
-		await expect(bar).toBeInViewport();
+		const chamber = page.locator('.chamber');
+		const meters = page.locator('[data-majority-marker]');
+		const box = async () => (await chamber.locator('svg[role="img"]').boundingBox())!;
+		const full = await box();
+
+		const scrollTo = (y: number) => page.evaluate((y) => window.scrollTo(0, y), y);
+		await scrollTo(10_000);
+		await expect(chamber).toHaveClass(/\bpinned\b/);
+		await expect(chamber).toBeInViewport({ ratio: 1 });
+		await expect(meters).not.toBeInViewport();
+		const small = await box();
+		expect(small.height).toBeLessThan(full.height / 2);
+
+		// It follows the choice of parties and stays where it is, whatever the length of the status.
+		await party(page, 'VB').tap();
+		await expect(chamber.locator('circle.active')).toHaveCount(await seatsOf(party(page, 'VB')));
+		for (const query of [MAJORITY, WEAK_NL]) {
+			await page.goto(`en/${query}`);
+			await scrollTo(10_000);
+			await expect(chamber).toHaveClass(/\bpinned\b/);
+			expect(await box()).toEqual(small);
+		}
+
+		// Back at the top, the chamber has its full size and its place in the page again.
+		await scrollTo(0);
+		await expect(chamber).not.toHaveClass(/\bpinned\b/);
+		expect(await box()).toEqual(full);
 	});
 });

@@ -4,10 +4,13 @@
 	import TriangleAlert from 'lucide-svelte/icons/triangle-alert';
 	import X from 'lucide-svelte/icons/x';
 
-	let { summary, size = 16 }: { summary: CoalitionSummary; size?: number | string } = $props();
+	let { summary }: { summary: CoalitionSummary } = $props();
+
+	/** Scales with the text next to it. */
+	const size = '1.15em';
 </script>
 
-<!-- Decorative: the status is always written next to it, or in the summary. -->
+<!-- Decorative: the status is always written next to it. -->
 {#if !summary.hasMajority}
 	<X {size} strokeWidth={3} aria-hidden="true" class="shrink-0 text-(--status-no)" />
 {:else if summary.weakGroup}

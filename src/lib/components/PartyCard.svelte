@@ -18,7 +18,7 @@
 
 	// A mouse or pen over this card, or keyboard focus in it, highlights the party in the chamber. The
 	// list ends the hover, so that the gap between its two columns does not make it flicker. A tap
-	// only selects the party: the chamber may be scrolled out of view.
+	// only selects the party, which already fills its seats in the chamber.
 	function enter(event: PointerEvent) {
 		if (event.pointerType !== 'touch') sim.highlighted = party.id;
 	}

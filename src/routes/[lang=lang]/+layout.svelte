@@ -55,7 +55,7 @@
 	{@render children()}
 </main>
 
-<footer class="mt-16 border-t border-surface-800 pb-24 lg:pb-0">
+<footer class="mt-16 border-t border-surface-800">
 	<div class="mx-auto max-w-6xl space-y-1 px-4 py-8 text-xs text-surface-300 sm:px-6">
 		<p class="pb-2">
 			<a href="{REPO_URL}#readme" rel="external" class="inline-flex items-center gap-1.5 py-1">

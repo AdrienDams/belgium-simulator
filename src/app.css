@@ -89,6 +89,13 @@
 		text-size-adjust: 100%;
 	}
 
+	/* Keeps a focused control clear of the pinned chamber (see Chamber.svelte). */
+	@media (width < 64rem) {
+		html {
+			scroll-padding-top: 8rem;
+		}
+	}
+
 	body {
 		min-height: 100dvh;
 		color: var(--color-surface-50);
