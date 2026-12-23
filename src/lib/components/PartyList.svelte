@@ -21,7 +21,7 @@
 			{#if sim.editing}
 				<button
 					type="button"
-					class="btn preset-outlined-surface-500 btn-sm"
+					class="button button-outlined"
 					onclick={() => sim.reset()}
 					disabled={!sim.modified}
 				>
@@ -31,10 +31,7 @@
 			<button
 				type="button"
 				aria-pressed={sim.editing}
-				class={[
-					'btn btn-sm',
-					sim.editing ? 'preset-filled-primary-500' : 'preset-outlined-surface-500'
-				]}
+				class={['button', sim.editing ? 'button-filled' : 'button-outlined']}
 				onclick={() => (sim.editing = !sim.editing)}
 			>
 				<Pencil size={16} />{t('edit.toggle')}

@@ -43,7 +43,7 @@
 		</h2>
 		<button
 			type="button"
-			class="btn preset-outlined-surface-500 btn-sm"
+			class="button button-outlined"
 			onclick={() => sim.setCoalition([])}
 			disabled={sim.coalition.length === 0}
 		>
@@ -64,11 +64,7 @@
 			{#if summary.unallocated > 0}
 				<p class="tabular-nums">{tn('edit.unallocated', summary.unallocated)}</p>
 			{/if}
-			<button
-				type="button"
-				class="btn preset-outlined-surface-500 btn-sm"
-				onclick={() => sim.reset()}
-			>
+			<button type="button" class="button button-outlined" onclick={() => sim.reset()}>
 				<RotateCcw size={16} />{t('edit.reset')}
 			</button>
 		</div>

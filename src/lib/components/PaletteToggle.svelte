@@ -24,7 +24,7 @@
 	role="switch"
 	aria-checked={on}
 	onclick={toggle}
-	class="flex min-h-9 items-center gap-2 rounded-(--radius-base) px-2 text-sm text-surface-200 transition-colors hover:bg-surface-800 hover:text-surface-50"
+	class="flex min-h-9 items-center gap-2 rounded-sm px-2 text-sm text-surface-200 transition-colors hover:bg-surface-800 hover:text-surface-50"
 >
 	<span
 		aria-hidden="true"

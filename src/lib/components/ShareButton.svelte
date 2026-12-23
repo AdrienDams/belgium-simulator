@@ -26,7 +26,7 @@
 <div class="relative">
 	<button
 		type="button"
-		class="flex min-h-9 items-center gap-1.5 rounded-(--radius-base) px-2 text-sm text-surface-200 transition-colors hover:bg-surface-800 hover:text-surface-50"
+		class="flex min-h-9 items-center gap-1.5 rounded-sm px-2 text-sm text-surface-200 transition-colors hover:bg-surface-800 hover:text-surface-50"
 		onclick={copy}
 	>
 		{#if status === 'copied'}<Check size={14} />{:else}<Link size={14} />{/if}

@@ -26,7 +26,7 @@
 	</span>
 	<button
 		type="button"
-		class="btn-icon size-9 preset-tonal btn-icon-sm"
+		class="button button-icon"
 		aria-label={t('edit.decrease', labels)}
 		disabled={value <= 0}
 		onclick={() => sim.setSeats(party.id, group, value - 1)}
@@ -42,11 +42,11 @@
 		{value}
 		aria-label={t('edit.input', labels)}
 		onchange={(event) => commit(event.currentTarget)}
-		class="input h-9 w-12 px-1 text-center tabular-nums"
+		class="h-9 w-12 rounded-sm bg-surface-950 px-1 text-center text-base leading-none tabular-nums inset-ring inset-ring-surface-700 outline-transparent focus:inset-ring-primary"
 	/>
 	<button
 		type="button"
-		class="btn-icon size-9 preset-tonal btn-icon-sm"
+		class="button button-icon"
 		aria-label={t('edit.increase', labels)}
 		disabled={value >= max}
 		onclick={() => sim.setSeats(party.id, group, value + 1)}

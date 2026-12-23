@@ -1,9 +1,4 @@
 @import 'tailwindcss';
-@import '@skeletonlabs/skeleton';
-@import '@skeletonlabs/skeleton/themes/mint';
-
-/* The site is dark only: `class="dark"` is set on <html> in app.html. */
-@custom-variant dark (&:where(.dark, .dark *));
 
 /* The colour-blind palette is on: app.html sets the attribute from the saved choice before the first paint. */
 @custom-variant colour-blind (&:where([data-palette='colour-blind'], [data-palette='colour-blind'] *));
@@ -12,39 +7,37 @@
 	/* Self-hosted (Fontsource packages, imported in +layout.svelte). */
 	--font-sans: 'Source Sans 3 Variable', system-ui, -apple-system, 'Segoe UI', Arial, sans-serif;
 	--font-serif: 'Newsreader Variable', Georgia, 'Times New Roman', serif;
-}
 
-/* Neutral greys instead of the mint greens: the party colours are the only colour on the page. */
-[data-theme='mint'] {
-	--typo-base--font-family: var(--font-sans);
-	--radius-base: 0.25rem;
-	--radius-container: 0.375rem;
+	/* Tailwind's sizes, 6.7 % larger. */
+	--text-xs: calc(0.75rem * 1.067);
+	--text-xs--line-height: calc(1 / 0.75 * 1.067);
+	--text-sm: calc(0.875rem * 1.067);
+	--text-sm--line-height: calc(1.25 / 0.875 * 1.067);
+	--text-base: calc(1rem * 1.067);
+	--text-base--line-height: calc(1.5 * 1.067);
+	--text-lg: calc(1.125rem * 1.067);
+	--text-lg--line-height: calc(1.75 / 1.125 * 1.067);
+	--text-2xl: calc(1.5rem * 1.067);
+	--text-2xl--line-height: calc(2 / 1.5 * 1.067);
+	--text-3xl: calc(1.875rem * 1.067);
+	--text-4xl: calc(2.25rem * 1.067);
+	--text-5xl: calc(3rem * 1.067);
 
+	/* Neutral greys: the party colours are the only colour on the page. */
 	--color-surface-50: #f4f4f4;
 	--color-surface-100: #dedede;
 	--color-surface-200: #bdbdbd;
 	--color-surface-300: #a0a0a0;
 	--color-surface-400: #7d7d7d;
 	--color-surface-500: #5c5c5c;
-	--color-surface-600: #474747;
 	--color-surface-700: #363636;
 	--color-surface-800: #262626;
 	--color-surface-900: #1b1b1b;
 	--color-surface-950: #121212;
-
-	--color-primary-50: #ffffff;
-	--color-primary-100: #fbfbfb;
-	--color-primary-200: #f7f7f7;
-	--color-primary-300: #f2f2f2;
-	--color-primary-400: #ececec;
-	--color-primary-500: #e6e6e6;
-	--color-primary-600: #bdbdbd;
-	--color-primary-700: #9a9a9a;
-	--color-primary-800: #6e6e6e;
-	--color-primary-900: #3d3d3d;
-	--color-primary-950: #262626;
-	--color-primary-contrast-dark: #121212;
-	--color-primary-contrast-light: #ffffff;
+	/* Filled buttons and the ring of a focused field. */
+	--color-primary: #e6e6e6;
+	--color-warning-300: oklch(90.53% 0.06 90.71);
+	--color-warning-500: oklch(84.13% 0.09 90.55);
 }
 
 /* Majority status icons (✕, ⚠ and ✓): the shape carries the meaning, the colour repeats it. */
@@ -87,6 +80,10 @@
 
 @layer base {
 	html {
+		color-scheme: dark;
+		scrollbar-width: thin;
+		scrollbar-color: var(--color-surface-700) transparent;
+		-webkit-tap-highlight-color: rgb(from var(--color-surface-950) r g b / 30%);
 		background-color: var(--color-surface-950);
 		-webkit-text-size-adjust: 100%;
 		text-size-adjust: 100%;
@@ -96,6 +93,15 @@
 		min-height: 100dvh;
 		color: var(--color-surface-50);
 		line-height: 1.5;
+	}
+
+	::selection {
+		background-color: rgb(from var(--color-primary) r g b / 50%);
+	}
+
+	:disabled {
+		cursor: not-allowed;
+		opacity: 0.5;
 	}
 
 	:focus-visible {
@@ -124,6 +130,29 @@
 			scroll-behavior: auto !important;
 		}
 	}
+}
+
+/* A button with an icon and a label, outlined or filled, or with only an icon. */
+@utility button {
+	@apply inline-flex items-center justify-center gap-2 rounded-sm text-sm leading-none whitespace-nowrap transition hover:enabled:brightness-75;
+	padding: 0.4043rem 0.6543rem;
+
+	& > svg {
+		width: 1em;
+		height: 1em;
+	}
+}
+
+@utility button-outlined {
+	@apply border border-surface-500;
+}
+
+@utility button-filled {
+	@apply bg-primary text-surface-950;
+}
+
+@utility button-icon {
+	@apply size-9 bg-surface-50/10 p-0;
 }
 
 @utility muted {
